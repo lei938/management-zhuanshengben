@@ -11210,6 +11210,7174 @@
       ],
       "difficulty": 3,
       "source": "原创情境仿真题"
+    },
+    {
+      "id": "extra-01-01-s",
+      "chapterId": "ch1",
+      "type": "single",
+      "stem": "管理活动的核心是？",
+      "options": [
+        {
+          "key": "A",
+          "text": "协调组织资源以实现目标"
+        },
+        {
+          "key": "B",
+          "text": "单纯制定规章制度"
+        },
+        {
+          "key": "C",
+          "text": "只关注个人绩效"
+        },
+        {
+          "key": "D",
+          "text": "完全替代专业劳动"
+        }
+      ],
+      "answer": "A",
+      "explanation": "管理通过计划、组织、领导和控制协调资源，推动组织目标实现。",
+      "tags": [
+        "管理的本质是协调资源实现组织目标",
+        "新增强化题"
+      ],
+      "difficulty": 2,
+      "source": "原创补充练习｜管理学核心知识点"
+    },
+    {
+      "id": "extra-01-01-j",
+      "chapterId": "ch1",
+      "type": "judge",
+      "stem": "判断：管理的本质是协调资源实现组织目标：协调组织资源以实现目标。",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": "A",
+      "explanation": "管理通过计划、组织、领导和控制协调资源，推动组织目标实现。",
+      "tags": [
+        "管理的本质是协调资源实现组织目标",
+        "判断辨析"
+      ],
+      "difficulty": 2,
+      "source": "原创补充练习｜管理学核心知识点"
+    },
+    {
+      "id": "extra-01-02-s",
+      "chapterId": "ch1",
+      "type": "single",
+      "stem": "管理的载体通常是？",
+      "options": [
+        {
+          "key": "A",
+          "text": "组织"
+        },
+        {
+          "key": "B",
+          "text": "个人情绪"
+        },
+        {
+          "key": "C",
+          "text": "自然环境"
+        },
+        {
+          "key": "D",
+          "text": "市场价格"
+        }
+      ],
+      "answer": "A",
+      "explanation": "管理活动通常依托组织展开，组织为分工协作提供载体。",
+      "tags": [
+        "管理的本质是协调资源实现组织目标",
+        "新增强化题"
+      ],
+      "difficulty": 2,
+      "source": "原创补充练习｜管理学核心知识点"
+    },
+    {
+      "id": "extra-01-02-j",
+      "chapterId": "ch1",
+      "type": "judge",
+      "stem": "判断：管理的本质是协调资源实现组织目标：个人情绪。",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": "B",
+      "explanation": "该表述混淆了相关概念。正确理解是：组织。管理活动通常依托组织展开，组织为分工协作提供载体。",
+      "tags": [
+        "管理的本质是协调资源实现组织目标",
+        "判断辨析"
+      ],
+      "difficulty": 2,
+      "source": "原创补充练习｜管理学核心知识点"
+    },
+    {
+      "id": "extra-01-03-s",
+      "chapterId": "ch1",
+      "type": "single",
+      "stem": "管理具有哪种基本属性？",
+      "options": [
+        {
+          "key": "A",
+          "text": "自然属性和社会属性"
+        },
+        {
+          "key": "B",
+          "text": "只有自然属性"
+        },
+        {
+          "key": "C",
+          "text": "只有社会属性"
+        },
+        {
+          "key": "D",
+          "text": "只有技术属性"
+        }
+      ],
+      "answer": "A",
+      "explanation": "管理既受生产力和协作规律影响，也受社会制度、文化和关系影响。",
+      "tags": [
+        "管理的本质是协调资源实现组织目标",
+        "新增强化题"
+      ],
+      "difficulty": 2,
+      "source": "原创补充练习｜管理学核心知识点"
+    },
+    {
+      "id": "extra-01-03-j",
+      "chapterId": "ch1",
+      "type": "judge",
+      "stem": "判断：管理的本质是协调资源实现组织目标：自然属性和社会属性。",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": "A",
+      "explanation": "管理既受生产力和协作规律影响，也受社会制度、文化和关系影响。",
+      "tags": [
+        "管理的本质是协调资源实现组织目标",
+        "判断辨析"
+      ],
+      "difficulty": 2,
+      "source": "原创补充练习｜管理学核心知识点"
+    },
+    {
+      "id": "extra-01-04-s",
+      "chapterId": "ch1",
+      "type": "single",
+      "stem": "管理的基本职能通常不包括？",
+      "options": [
+        {
+          "key": "A",
+          "text": "投机"
+        },
+        {
+          "key": "B",
+          "text": "计划"
+        },
+        {
+          "key": "C",
+          "text": "组织"
+        },
+        {
+          "key": "D",
+          "text": "控制"
+        }
+      ],
+      "answer": "A",
+      "explanation": "计划、组织、领导、控制是管理的基本职能，创新常被视为重要职能或贯穿其中。",
+      "tags": [
+        "管理的本质是协调资源实现组织目标",
+        "新增强化题"
+      ],
+      "difficulty": 2,
+      "source": "原创补充练习｜管理学核心知识点"
+    },
+    {
+      "id": "extra-01-04-j",
+      "chapterId": "ch1",
+      "type": "judge",
+      "stem": "判断：管理的本质是协调资源实现组织目标：计划。",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": "B",
+      "explanation": "该表述混淆了相关概念。正确理解是：投机。计划、组织、领导、控制是管理的基本职能，创新常被视为重要职能或贯穿其中。",
+      "tags": [
+        "管理的本质是协调资源实现组织目标",
+        "判断辨析"
+      ],
+      "difficulty": 2,
+      "source": "原创补充练习｜管理学核心知识点"
+    },
+    {
+      "id": "extra-01-05-s",
+      "chapterId": "ch1",
+      "type": "single",
+      "stem": "管理效率主要强调？",
+      "options": [
+        {
+          "key": "A",
+          "text": "投入与产出的关系"
+        },
+        {
+          "key": "B",
+          "text": "目标是否受欢迎"
+        },
+        {
+          "key": "C",
+          "text": "组织规模大小"
+        },
+        {
+          "key": "D",
+          "text": "员工数量多少"
+        }
+      ],
+      "answer": "A",
+      "explanation": "效率关注资源利用和投入产出关系；效果关注目标实现程度。",
+      "tags": [
+        "管理的本质是协调资源实现组织目标",
+        "新增强化题"
+      ],
+      "difficulty": 2,
+      "source": "原创补充练习｜管理学核心知识点"
+    },
+    {
+      "id": "extra-01-05-j",
+      "chapterId": "ch1",
+      "type": "judge",
+      "stem": "判断：管理的本质是协调资源实现组织目标：投入与产出的关系。",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": "A",
+      "explanation": "效率关注资源利用和投入产出关系；效果关注目标实现程度。",
+      "tags": [
+        "管理的本质是协调资源实现组织目标",
+        "判断辨析"
+      ],
+      "difficulty": 2,
+      "source": "原创补充练习｜管理学核心知识点"
+    },
+    {
+      "id": "extra-01-06-s",
+      "chapterId": "ch1",
+      "type": "single",
+      "stem": "管理有效性通常包括？",
+      "options": [
+        {
+          "key": "A",
+          "text": "效率与效果"
+        },
+        {
+          "key": "B",
+          "text": "权力与地位"
+        },
+        {
+          "key": "C",
+          "text": "规模与利润率"
+        },
+        {
+          "key": "D",
+          "text": "制度与文化"
+        }
+      ],
+      "answer": "A",
+      "explanation": "有效管理既要正确实现目标，也要合理利用资源。",
+      "tags": [
+        "管理的本质是协调资源实现组织目标",
+        "新增强化题"
+      ],
+      "difficulty": 2,
+      "source": "原创补充练习｜管理学核心知识点"
+    },
+    {
+      "id": "extra-01-06-j",
+      "chapterId": "ch1",
+      "type": "judge",
+      "stem": "判断：管理的本质是协调资源实现组织目标：权力与地位。",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": "B",
+      "explanation": "该表述混淆了相关概念。正确理解是：效率与效果。有效管理既要正确实现目标，也要合理利用资源。",
+      "tags": [
+        "管理的本质是协调资源实现组织目标",
+        "判断辨析"
+      ],
+      "difficulty": 2,
+      "source": "原创补充练习｜管理学核心知识点"
+    },
+    {
+      "id": "extra-01-07-s",
+      "chapterId": "ch1",
+      "type": "single",
+      "stem": "管理者的层级通常分为？",
+      "options": [
+        {
+          "key": "A",
+          "text": "高层、中层、基层"
+        },
+        {
+          "key": "B",
+          "text": "内层、中层、外层"
+        },
+        {
+          "key": "C",
+          "text": "决策层、市场层、财务层"
+        },
+        {
+          "key": "D",
+          "text": "正式层、非正式层、临时层"
+        }
+      ],
+      "answer": "A",
+      "explanation": "常见管理层级包括高层、中层和基层管理者。",
+      "tags": [
+        "管理的本质是协调资源实现组织目标",
+        "新增强化题"
+      ],
+      "difficulty": 2,
+      "source": "原创补充练习｜管理学核心知识点"
+    },
+    {
+      "id": "extra-01-07-j",
+      "chapterId": "ch1",
+      "type": "judge",
+      "stem": "判断：管理的本质是协调资源实现组织目标：高层、中层、基层。",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": "A",
+      "explanation": "常见管理层级包括高层、中层和基层管理者。",
+      "tags": [
+        "管理的本质是协调资源实现组织目标",
+        "判断辨析"
+      ],
+      "difficulty": 2,
+      "source": "原创补充练习｜管理学核心知识点"
+    },
+    {
+      "id": "extra-01-08-s",
+      "chapterId": "ch1",
+      "type": "single",
+      "stem": "基层管理者更直接关注？",
+      "options": [
+        {
+          "key": "A",
+          "text": "一线作业和日常执行"
+        },
+        {
+          "key": "B",
+          "text": "组织长期战略"
+        },
+        {
+          "key": "C",
+          "text": "跨行业宏观政策"
+        },
+        {
+          "key": "D",
+          "text": "董事会治理"
+        }
+      ],
+      "answer": "A",
+      "explanation": "基层管理者直接指导一线员工，确保日常任务落实。",
+      "tags": [
+        "管理的本质是协调资源实现组织目标",
+        "新增强化题"
+      ],
+      "difficulty": 2,
+      "source": "原创补充练习｜管理学核心知识点"
+    },
+    {
+      "id": "extra-01-08-j",
+      "chapterId": "ch1",
+      "type": "judge",
+      "stem": "判断：管理的本质是协调资源实现组织目标：组织长期战略。",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": "B",
+      "explanation": "该表述混淆了相关概念。正确理解是：一线作业和日常执行。基层管理者直接指导一线员工，确保日常任务落实。",
+      "tags": [
+        "管理的本质是协调资源实现组织目标",
+        "判断辨析"
+      ],
+      "difficulty": 2,
+      "source": "原创补充练习｜管理学核心知识点"
+    },
+    {
+      "id": "extra-02-01-s",
+      "chapterId": "ch2",
+      "type": "single",
+      "stem": "科学管理理论的代表人物是？",
+      "options": [
+        {
+          "key": "A",
+          "text": "泰罗"
+        },
+        {
+          "key": "B",
+          "text": "法约尔"
+        },
+        {
+          "key": "C",
+          "text": "韦伯"
+        },
+        {
+          "key": "D",
+          "text": "梅奥"
+        }
+      ],
+      "answer": "A",
+      "explanation": "泰罗强调工作定额、标准化和科学选择与培训工人。",
+      "tags": [
+        "泰罗、法约尔、韦伯与现代管理理论",
+        "新增强化题"
+      ],
+      "difficulty": 2,
+      "source": "原创补充练习｜管理学核心知识点"
+    },
+    {
+      "id": "extra-02-01-j",
+      "chapterId": "ch2",
+      "type": "judge",
+      "stem": "判断：泰罗、法约尔、韦伯与现代管理理论：泰罗。",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": "A",
+      "explanation": "泰罗强调工作定额、标准化和科学选择与培训工人。",
+      "tags": [
+        "泰罗、法约尔、韦伯与现代管理理论",
+        "判断辨析"
+      ],
+      "difficulty": 2,
+      "source": "原创补充练习｜管理学核心知识点"
+    },
+    {
+      "id": "extra-02-02-s",
+      "chapterId": "ch2",
+      "type": "single",
+      "stem": "法约尔提出的管理职能不包括？",
+      "options": [
+        {
+          "key": "A",
+          "text": "营销"
+        },
+        {
+          "key": "B",
+          "text": "计划"
+        },
+        {
+          "key": "C",
+          "text": "组织"
+        },
+        {
+          "key": "D",
+          "text": "指挥"
+        }
+      ],
+      "answer": "A",
+      "explanation": "法约尔提出计划、组织、指挥、协调、控制等管理职能。",
+      "tags": [
+        "泰罗、法约尔、韦伯与现代管理理论",
+        "新增强化题"
+      ],
+      "difficulty": 2,
+      "source": "原创补充练习｜管理学核心知识点"
+    },
+    {
+      "id": "extra-02-02-j",
+      "chapterId": "ch2",
+      "type": "judge",
+      "stem": "判断：泰罗、法约尔、韦伯与现代管理理论：计划。",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": "B",
+      "explanation": "该表述混淆了相关概念。正确理解是：营销。法约尔提出计划、组织、指挥、协调、控制等管理职能。",
+      "tags": [
+        "泰罗、法约尔、韦伯与现代管理理论",
+        "判断辨析"
+      ],
+      "difficulty": 2,
+      "source": "原创补充练习｜管理学核心知识点"
+    },
+    {
+      "id": "extra-02-03-s",
+      "chapterId": "ch2",
+      "type": "single",
+      "stem": "韦伯理想的行政组织以什么为基础？",
+      "options": [
+        {
+          "key": "A",
+          "text": "理性合法权威"
+        },
+        {
+          "key": "B",
+          "text": "个人魅力"
+        },
+        {
+          "key": "C",
+          "text": "传统世袭"
+        },
+        {
+          "key": "D",
+          "text": "私人关系"
+        }
+      ],
+      "answer": "A",
+      "explanation": "韦伯强调法理型权威、规章制度、职位分工和层级体系。",
+      "tags": [
+        "泰罗、法约尔、韦伯与现代管理理论",
+        "新增强化题"
+      ],
+      "difficulty": 2,
+      "source": "原创补充练习｜管理学核心知识点"
+    },
+    {
+      "id": "extra-02-03-j",
+      "chapterId": "ch2",
+      "type": "judge",
+      "stem": "判断：泰罗、法约尔、韦伯与现代管理理论：理性合法权威。",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": "A",
+      "explanation": "韦伯强调法理型权威、规章制度、职位分工和层级体系。",
+      "tags": [
+        "泰罗、法约尔、韦伯与现代管理理论",
+        "判断辨析"
+      ],
+      "difficulty": 2,
+      "source": "原创补充练习｜管理学核心知识点"
+    },
+    {
+      "id": "extra-02-04-s",
+      "chapterId": "ch2",
+      "type": "single",
+      "stem": "霍桑试验推动了哪一学派的发展？",
+      "options": [
+        {
+          "key": "A",
+          "text": "人际关系学派"
+        },
+        {
+          "key": "B",
+          "text": "科学管理学派"
+        },
+        {
+          "key": "C",
+          "text": "行政组织学派"
+        },
+        {
+          "key": "D",
+          "text": "权变学派"
+        }
+      ],
+      "answer": "A",
+      "explanation": "霍桑研究使研究者重视社会关系、群体规范和员工心理因素。",
+      "tags": [
+        "泰罗、法约尔、韦伯与现代管理理论",
+        "新增强化题"
+      ],
+      "difficulty": 2,
+      "source": "原创补充练习｜管理学核心知识点"
+    },
+    {
+      "id": "extra-02-04-j",
+      "chapterId": "ch2",
+      "type": "judge",
+      "stem": "判断：泰罗、法约尔、韦伯与现代管理理论：科学管理学派。",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": "B",
+      "explanation": "该表述混淆了相关概念。正确理解是：人际关系学派。霍桑研究使研究者重视社会关系、群体规范和员工心理因素。",
+      "tags": [
+        "泰罗、法约尔、韦伯与现代管理理论",
+        "判断辨析"
+      ],
+      "difficulty": 2,
+      "source": "原创补充练习｜管理学核心知识点"
+    },
+    {
+      "id": "extra-02-05-s",
+      "chapterId": "ch2",
+      "type": "single",
+      "stem": "法约尔的统一指挥原则要求？",
+      "options": [
+        {
+          "key": "A",
+          "text": "每位员工原则上只接受一位直接上级指挥"
+        },
+        {
+          "key": "B",
+          "text": "所有员工接受多个上级指挥"
+        },
+        {
+          "key": "C",
+          "text": "所有决策由员工投票"
+        },
+        {
+          "key": "D",
+          "text": "管理者不得授权"
+        }
+      ],
+      "answer": "A",
+      "explanation": "统一指挥旨在避免多头领导造成命令冲突。",
+      "tags": [
+        "泰罗、法约尔、韦伯与现代管理理论",
+        "新增强化题"
+      ],
+      "difficulty": 2,
+      "source": "原创补充练习｜管理学核心知识点"
+    },
+    {
+      "id": "extra-02-05-j",
+      "chapterId": "ch2",
+      "type": "judge",
+      "stem": "判断：泰罗、法约尔、韦伯与现代管理理论：每位员工原则上只接受一位直接上级指挥。",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": "A",
+      "explanation": "统一指挥旨在避免多头领导造成命令冲突。",
+      "tags": [
+        "泰罗、法约尔、韦伯与现代管理理论",
+        "判断辨析"
+      ],
+      "difficulty": 2,
+      "source": "原创补充练习｜管理学核心知识点"
+    },
+    {
+      "id": "extra-02-06-s",
+      "chapterId": "ch2",
+      "type": "single",
+      "stem": "韦伯官僚制强调？",
+      "options": [
+        {
+          "key": "A",
+          "text": "明确分工和正式规则"
+        },
+        {
+          "key": "B",
+          "text": "完全依赖私人关系"
+        },
+        {
+          "key": "C",
+          "text": "取消层级结构"
+        },
+        {
+          "key": "D",
+          "text": "以临时协商代替制度"
+        }
+      ],
+      "answer": "A",
+      "explanation": "官僚制依靠明确职责、层级、规则和非人格化管理。",
+      "tags": [
+        "泰罗、法约尔、韦伯与现代管理理论",
+        "新增强化题"
+      ],
+      "difficulty": 2,
+      "source": "原创补充练习｜管理学核心知识点"
+    },
+    {
+      "id": "extra-02-06-j",
+      "chapterId": "ch2",
+      "type": "judge",
+      "stem": "判断：泰罗、法约尔、韦伯与现代管理理论：完全依赖私人关系。",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": "B",
+      "explanation": "该表述混淆了相关概念。正确理解是：明确分工和正式规则。官僚制依靠明确职责、层级、规则和非人格化管理。",
+      "tags": [
+        "泰罗、法约尔、韦伯与现代管理理论",
+        "判断辨析"
+      ],
+      "difficulty": 2,
+      "source": "原创补充练习｜管理学核心知识点"
+    },
+    {
+      "id": "extra-02-07-s",
+      "chapterId": "ch2",
+      "type": "single",
+      "stem": "权变理论的核心观点是？",
+      "options": [
+        {
+          "key": "A",
+          "text": "不存在适用于所有情境的唯一最佳管理方式"
+        },
+        {
+          "key": "B",
+          "text": "所有组织都应采用同一结构"
+        },
+        {
+          "key": "C",
+          "text": "管理只由领导个性决定"
+        },
+        {
+          "key": "D",
+          "text": "制度越多管理越好"
+        }
+      ],
+      "answer": "A",
+      "explanation": "权变理论强调管理方式应与环境、任务和组织条件相匹配。",
+      "tags": [
+        "泰罗、法约尔、韦伯与现代管理理论",
+        "新增强化题"
+      ],
+      "difficulty": 2,
+      "source": "原创补充练习｜管理学核心知识点"
+    },
+    {
+      "id": "extra-02-07-j",
+      "chapterId": "ch2",
+      "type": "judge",
+      "stem": "判断：泰罗、法约尔、韦伯与现代管理理论：不存在适用于所有情境的唯一最佳管理方式。",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": "A",
+      "explanation": "权变理论强调管理方式应与环境、任务和组织条件相匹配。",
+      "tags": [
+        "泰罗、法约尔、韦伯与现代管理理论",
+        "判断辨析"
+      ],
+      "difficulty": 2,
+      "source": "原创补充练习｜管理学核心知识点"
+    },
+    {
+      "id": "extra-02-08-s",
+      "chapterId": "ch2",
+      "type": "single",
+      "stem": "系统管理观点把组织看作？",
+      "options": [
+        {
+          "key": "A",
+          "text": "相互联系、与环境交换的开放系统"
+        },
+        {
+          "key": "B",
+          "text": "封闭且静止的机器"
+        },
+        {
+          "key": "C",
+          "text": "彼此无关的部门集合"
+        },
+        {
+          "key": "D",
+          "text": "只由管理者构成的系统"
+        }
+      ],
+      "answer": "A",
+      "explanation": "组织由相互依赖的子系统构成，并与外部环境持续交换。",
+      "tags": [
+        "泰罗、法约尔、韦伯与现代管理理论",
+        "新增强化题"
+      ],
+      "difficulty": 2,
+      "source": "原创补充练习｜管理学核心知识点"
+    },
+    {
+      "id": "extra-02-08-j",
+      "chapterId": "ch2",
+      "type": "judge",
+      "stem": "判断：泰罗、法约尔、韦伯与现代管理理论：封闭且静止的机器。",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": "B",
+      "explanation": "该表述混淆了相关概念。正确理解是：相互联系、与环境交换的开放系统。组织由相互依赖的子系统构成，并与外部环境持续交换。",
+      "tags": [
+        "泰罗、法约尔、韦伯与现代管理理论",
+        "判断辨析"
+      ],
+      "difficulty": 2,
+      "source": "原创补充练习｜管理学核心知识点"
+    },
+    {
+      "id": "extra-03-01-s",
+      "chapterId": "ch3",
+      "type": "single",
+      "stem": "决策的核心是？",
+      "options": [
+        {
+          "key": "A",
+          "text": "在多个可行方案中作出选择"
+        },
+        {
+          "key": "B",
+          "text": "简单收集信息"
+        },
+        {
+          "key": "C",
+          "text": "只执行上级命令"
+        },
+        {
+          "key": "D",
+          "text": "避免承担任何风险"
+        }
+      ],
+      "answer": "A",
+      "explanation": "决策是在目标约束下比较方案并作出选择的过程。",
+      "tags": [
+        "决策类型、程序、准则与影响因素",
+        "新增强化题"
+      ],
+      "difficulty": 2,
+      "source": "原创补充练习｜管理学核心知识点"
+    },
+    {
+      "id": "extra-03-01-j",
+      "chapterId": "ch3",
+      "type": "judge",
+      "stem": "判断：决策类型、程序、准则与影响因素：在多个可行方案中作出选择。",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": "A",
+      "explanation": "决策是在目标约束下比较方案并作出选择的过程。",
+      "tags": [
+        "决策类型、程序、准则与影响因素",
+        "判断辨析"
+      ],
+      "difficulty": 2,
+      "source": "原创补充练习｜管理学核心知识点"
+    },
+    {
+      "id": "extra-03-02-s",
+      "chapterId": "ch3",
+      "type": "single",
+      "stem": "程序化决策适用于？",
+      "options": [
+        {
+          "key": "A",
+          "text": "重复出现、结构清晰的问题"
+        },
+        {
+          "key": "B",
+          "text": "全新且高度不确定的问题"
+        },
+        {
+          "key": "C",
+          "text": "组织战略转型"
+        },
+        {
+          "key": "D",
+          "text": "无法识别的问题"
+        }
+      ],
+      "answer": "A",
+      "explanation": "程序化决策可依靠既定规则和标准程序处理常规问题。",
+      "tags": [
+        "决策类型、程序、准则与影响因素",
+        "新增强化题"
+      ],
+      "difficulty": 2,
+      "source": "原创补充练习｜管理学核心知识点"
+    },
+    {
+      "id": "extra-03-02-j",
+      "chapterId": "ch3",
+      "type": "judge",
+      "stem": "判断：决策类型、程序、准则与影响因素：全新且高度不确定的问题。",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": "B",
+      "explanation": "该表述混淆了相关概念。正确理解是：重复出现、结构清晰的问题。程序化决策可依靠既定规则和标准程序处理常规问题。",
+      "tags": [
+        "决策类型、程序、准则与影响因素",
+        "判断辨析"
+      ],
+      "difficulty": 2,
+      "source": "原创补充练习｜管理学核心知识点"
+    },
+    {
+      "id": "extra-03-03-s",
+      "chapterId": "ch3",
+      "type": "single",
+      "stem": "非程序化决策通常针对？",
+      "options": [
+        {
+          "key": "A",
+          "text": "新颖、复杂且缺乏明确规则的问题"
+        },
+        {
+          "key": "B",
+          "text": "每天重复的报销审批"
+        },
+        {
+          "key": "C",
+          "text": "标准化库存补货"
+        },
+        {
+          "key": "D",
+          "text": "固定流程考勤"
+        }
+      ],
+      "answer": "A",
+      "explanation": "非程序化决策需要判断、创造性和较多信息分析。",
+      "tags": [
+        "决策类型、程序、准则与影响因素",
+        "新增强化题"
+      ],
+      "difficulty": 2,
+      "source": "原创补充练习｜管理学核心知识点"
+    },
+    {
+      "id": "extra-03-03-j",
+      "chapterId": "ch3",
+      "type": "judge",
+      "stem": "判断：决策类型、程序、准则与影响因素：新颖、复杂且缺乏明确规则的问题。",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": "A",
+      "explanation": "非程序化决策需要判断、创造性和较多信息分析。",
+      "tags": [
+        "决策类型、程序、准则与影响因素",
+        "判断辨析"
+      ],
+      "difficulty": 2,
+      "source": "原创补充练习｜管理学核心知识点"
+    },
+    {
+      "id": "extra-03-04-s",
+      "chapterId": "ch3",
+      "type": "single",
+      "stem": "确定型决策的特点是？",
+      "options": [
+        {
+          "key": "A",
+          "text": "方案结果及其发生条件较明确"
+        },
+        {
+          "key": "B",
+          "text": "结果完全不可预测"
+        },
+        {
+          "key": "C",
+          "text": "只有一个方案"
+        },
+        {
+          "key": "D",
+          "text": "不存在目标"
+        }
+      ],
+      "answer": "A",
+      "explanation": "确定型决策中决策者对方案结果有较充分把握。",
+      "tags": [
+        "决策类型、程序、准则与影响因素",
+        "新增强化题"
+      ],
+      "difficulty": 2,
+      "source": "原创补充练习｜管理学核心知识点"
+    },
+    {
+      "id": "extra-03-04-j",
+      "chapterId": "ch3",
+      "type": "judge",
+      "stem": "判断：决策类型、程序、准则与影响因素：结果完全不可预测。",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": "B",
+      "explanation": "该表述混淆了相关概念。正确理解是：方案结果及其发生条件较明确。确定型决策中决策者对方案结果有较充分把握。",
+      "tags": [
+        "决策类型、程序、准则与影响因素",
+        "判断辨析"
+      ],
+      "difficulty": 2,
+      "source": "原创补充练习｜管理学核心知识点"
+    },
+    {
+      "id": "extra-03-05-s",
+      "chapterId": "ch3",
+      "type": "single",
+      "stem": "风险型决策通常意味着？",
+      "options": [
+        {
+          "key": "A",
+          "text": "存在多个可能结果且概率可估计"
+        },
+        {
+          "key": "B",
+          "text": "所有结果都确定"
+        },
+        {
+          "key": "C",
+          "text": "概率完全无法估计"
+        },
+        {
+          "key": "D",
+          "text": "决策者不需要信息"
+        }
+      ],
+      "answer": "A",
+      "explanation": "风险型决策能够估计不同结果发生的概率。",
+      "tags": [
+        "决策类型、程序、准则与影响因素",
+        "新增强化题"
+      ],
+      "difficulty": 2,
+      "source": "原创补充练习｜管理学核心知识点"
+    },
+    {
+      "id": "extra-03-05-j",
+      "chapterId": "ch3",
+      "type": "judge",
+      "stem": "判断：决策类型、程序、准则与影响因素：存在多个可能结果且概率可估计。",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": "A",
+      "explanation": "风险型决策能够估计不同结果发生的概率。",
+      "tags": [
+        "决策类型、程序、准则与影响因素",
+        "判断辨析"
+      ],
+      "difficulty": 2,
+      "source": "原创补充练习｜管理学核心知识点"
+    },
+    {
+      "id": "extra-03-06-s",
+      "chapterId": "ch3",
+      "type": "single",
+      "stem": "决策过程的合理顺序通常是？",
+      "options": [
+        {
+          "key": "A",
+          "text": "识别问题、确定目标、拟定方案、评价选择、实施反馈"
+        },
+        {
+          "key": "B",
+          "text": "先实施再识别问题"
+        },
+        {
+          "key": "C",
+          "text": "先评价结果再确定目标"
+        },
+        {
+          "key": "D",
+          "text": "只拟定方案不实施"
+        }
+      ],
+      "answer": "A",
+      "explanation": "决策通常从识别问题开始，经过方案比较、选择、实施和反馈。",
+      "tags": [
+        "决策类型、程序、准则与影响因素",
+        "新增强化题"
+      ],
+      "difficulty": 2,
+      "source": "原创补充练习｜管理学核心知识点"
+    },
+    {
+      "id": "extra-03-06-j",
+      "chapterId": "ch3",
+      "type": "judge",
+      "stem": "判断：决策类型、程序、准则与影响因素：先实施再识别问题。",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": "B",
+      "explanation": "该表述混淆了相关概念。正确理解是：识别问题、确定目标、拟定方案、评价选择、实施反馈。决策通常从识别问题开始，经过方案比较、选择、实施和反馈。",
+      "tags": [
+        "决策类型、程序、准则与影响因素",
+        "判断辨析"
+      ],
+      "difficulty": 2,
+      "source": "原创补充练习｜管理学核心知识点"
+    },
+    {
+      "id": "extra-03-07-s",
+      "chapterId": "ch3",
+      "type": "single",
+      "stem": "有限理性决策强调？",
+      "options": [
+        {
+          "key": "A",
+          "text": "信息、时间和认知能力存在限制"
+        },
+        {
+          "key": "B",
+          "text": "决策者掌握全部信息"
+        },
+        {
+          "key": "C",
+          "text": "决策总能实现绝对最优"
+        },
+        {
+          "key": "D",
+          "text": "决策不受环境影响"
+        }
+      ],
+      "answer": "A",
+      "explanation": "有限理性下，决策者往往寻求满意解而非绝对最优解。",
+      "tags": [
+        "决策类型、程序、准则与影响因素",
+        "新增强化题"
+      ],
+      "difficulty": 2,
+      "source": "原创补充练习｜管理学核心知识点"
+    },
+    {
+      "id": "extra-03-07-j",
+      "chapterId": "ch3",
+      "type": "judge",
+      "stem": "判断：决策类型、程序、准则与影响因素：信息、时间和认知能力存在限制。",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": "A",
+      "explanation": "有限理性下，决策者往往寻求满意解而非绝对最优解。",
+      "tags": [
+        "决策类型、程序、准则与影响因素",
+        "判断辨析"
+      ],
+      "difficulty": 2,
+      "source": "原创补充练习｜管理学核心知识点"
+    },
+    {
+      "id": "extra-03-08-s",
+      "chapterId": "ch3",
+      "type": "single",
+      "stem": "群体决策的潜在缺点是？",
+      "options": [
+        {
+          "key": "A",
+          "text": "可能出现从众和责任分散"
+        },
+        {
+          "key": "B",
+          "text": "必然比个人决策慢且错误"
+        },
+        {
+          "key": "C",
+          "text": "完全没有信息优势"
+        },
+        {
+          "key": "D",
+          "text": "无法产生多样观点"
+        }
+      ],
+      "answer": "A",
+      "explanation": "群体决策可能受群体压力、从众和责任分散影响。",
+      "tags": [
+        "决策类型、程序、准则与影响因素",
+        "新增强化题"
+      ],
+      "difficulty": 2,
+      "source": "原创补充练习｜管理学核心知识点"
+    },
+    {
+      "id": "extra-03-08-j",
+      "chapterId": "ch3",
+      "type": "judge",
+      "stem": "判断：决策类型、程序、准则与影响因素：必然比个人决策慢且错误。",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": "B",
+      "explanation": "该表述混淆了相关概念。正确理解是：可能出现从众和责任分散。群体决策可能受群体压力、从众和责任分散影响。",
+      "tags": [
+        "决策类型、程序、准则与影响因素",
+        "判断辨析"
+      ],
+      "difficulty": 2,
+      "source": "原创补充练习｜管理学核心知识点"
+    },
+    {
+      "id": "extra-04-01-s",
+      "chapterId": "ch4",
+      "type": "single",
+      "stem": "PEST分析中的P代表？",
+      "options": [
+        {
+          "key": "A",
+          "text": "政治法律环境"
+        },
+        {
+          "key": "B",
+          "text": "产品环境"
+        },
+        {
+          "key": "C",
+          "text": "人员环境"
+        },
+        {
+          "key": "D",
+          "text": "生产环境"
+        }
+      ],
+      "answer": "A",
+      "explanation": "PEST通常分析政治、经济、社会和技术宏观环境。",
+      "tags": [
+        "PEST、SWOT、理性决策与决策方法",
+        "新增强化题"
+      ],
+      "difficulty": 2,
+      "source": "原创补充练习｜管理学核心知识点"
+    },
+    {
+      "id": "extra-04-01-j",
+      "chapterId": "ch4",
+      "type": "judge",
+      "stem": "判断：PEST、SWOT、理性决策与决策方法：政治法律环境。",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": "A",
+      "explanation": "PEST通常分析政治、经济、社会和技术宏观环境。",
+      "tags": [
+        "PEST、SWOT、理性决策与决策方法",
+        "判断辨析"
+      ],
+      "difficulty": 2,
+      "source": "原创补充练习｜管理学核心知识点"
+    },
+    {
+      "id": "extra-04-02-s",
+      "chapterId": "ch4",
+      "type": "single",
+      "stem": "SWOT中的W表示？",
+      "options": [
+        {
+          "key": "A",
+          "text": "劣势"
+        },
+        {
+          "key": "B",
+          "text": "优势"
+        },
+        {
+          "key": "C",
+          "text": "机会"
+        },
+        {
+          "key": "D",
+          "text": "威胁"
+        }
+      ],
+      "answer": "A",
+      "explanation": "SWOT分别为优势、劣势、机会和威胁。",
+      "tags": [
+        "PEST、SWOT、理性决策与决策方法",
+        "新增强化题"
+      ],
+      "difficulty": 2,
+      "source": "原创补充练习｜管理学核心知识点"
+    },
+    {
+      "id": "extra-04-02-j",
+      "chapterId": "ch4",
+      "type": "judge",
+      "stem": "判断：PEST、SWOT、理性决策与决策方法：优势。",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": "B",
+      "explanation": "该表述混淆了相关概念。正确理解是：劣势。SWOT分别为优势、劣势、机会和威胁。",
+      "tags": [
+        "PEST、SWOT、理性决策与决策方法",
+        "判断辨析"
+      ],
+      "difficulty": 2,
+      "source": "原创补充练习｜管理学核心知识点"
+    },
+    {
+      "id": "extra-04-03-s",
+      "chapterId": "ch4",
+      "type": "single",
+      "stem": "SWOT分析中的机会和威胁主要属于？",
+      "options": [
+        {
+          "key": "A",
+          "text": "外部环境因素"
+        },
+        {
+          "key": "B",
+          "text": "内部资源因素"
+        },
+        {
+          "key": "C",
+          "text": "员工个人因素"
+        },
+        {
+          "key": "D",
+          "text": "组织流程因素"
+        }
+      ],
+      "answer": "A",
+      "explanation": "机会与威胁来自组织外部环境，优势与劣势属于内部因素。",
+      "tags": [
+        "PEST、SWOT、理性决策与决策方法",
+        "新增强化题"
+      ],
+      "difficulty": 2,
+      "source": "原创补充练习｜管理学核心知识点"
+    },
+    {
+      "id": "extra-04-03-j",
+      "chapterId": "ch4",
+      "type": "judge",
+      "stem": "判断：PEST、SWOT、理性决策与决策方法：外部环境因素。",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": "A",
+      "explanation": "机会与威胁来自组织外部环境，优势与劣势属于内部因素。",
+      "tags": [
+        "PEST、SWOT、理性决策与决策方法",
+        "判断辨析"
+      ],
+      "difficulty": 2,
+      "source": "原创补充练习｜管理学核心知识点"
+    },
+    {
+      "id": "extra-04-04-s",
+      "chapterId": "ch4",
+      "type": "single",
+      "stem": "波士顿矩阵主要依据哪两个维度？",
+      "options": [
+        {
+          "key": "A",
+          "text": "市场增长率和相对市场占有率"
+        },
+        {
+          "key": "B",
+          "text": "利润率和员工人数"
+        },
+        {
+          "key": "C",
+          "text": "产品质量和价格"
+        },
+        {
+          "key": "D",
+          "text": "政治风险和技术水平"
+        }
+      ],
+      "answer": "A",
+      "explanation": "波士顿矩阵用市场增长率和相对市场占有率划分业务类型。",
+      "tags": [
+        "PEST、SWOT、理性决策与决策方法",
+        "新增强化题"
+      ],
+      "difficulty": 2,
+      "source": "原创补充练习｜管理学核心知识点"
+    },
+    {
+      "id": "extra-04-04-j",
+      "chapterId": "ch4",
+      "type": "judge",
+      "stem": "判断：PEST、SWOT、理性决策与决策方法：利润率和员工人数。",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": "B",
+      "explanation": "该表述混淆了相关概念。正确理解是：市场增长率和相对市场占有率。波士顿矩阵用市场增长率和相对市场占有率划分业务类型。",
+      "tags": [
+        "PEST、SWOT、理性决策与决策方法",
+        "判断辨析"
+      ],
+      "difficulty": 2,
+      "source": "原创补充练习｜管理学核心知识点"
+    },
+    {
+      "id": "extra-04-05-s",
+      "chapterId": "ch4",
+      "type": "single",
+      "stem": "决策树适合用于？",
+      "options": [
+        {
+          "key": "A",
+          "text": "描述多阶段决策及其概率和收益"
+        },
+        {
+          "key": "B",
+          "text": "测量员工满意度"
+        },
+        {
+          "key": "C",
+          "text": "确定组织文化类型"
+        },
+        {
+          "key": "D",
+          "text": "绘制正式组织结构"
+        }
+      ],
+      "answer": "A",
+      "explanation": "决策树以树状结构表示方案、事件概率及结果收益。",
+      "tags": [
+        "PEST、SWOT、理性决策与决策方法",
+        "新增强化题"
+      ],
+      "difficulty": 2,
+      "source": "原创补充练习｜管理学核心知识点"
+    },
+    {
+      "id": "extra-04-05-j",
+      "chapterId": "ch4",
+      "type": "judge",
+      "stem": "判断：PEST、SWOT、理性决策与决策方法：描述多阶段决策及其概率和收益。",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": "A",
+      "explanation": "决策树以树状结构表示方案、事件概率及结果收益。",
+      "tags": [
+        "PEST、SWOT、理性决策与决策方法",
+        "判断辨析"
+      ],
+      "difficulty": 2,
+      "source": "原创补充练习｜管理学核心知识点"
+    },
+    {
+      "id": "extra-04-06-s",
+      "chapterId": "ch4",
+      "type": "single",
+      "stem": "头脑风暴法强调？",
+      "options": [
+        {
+          "key": "A",
+          "text": "先自由提出想法，暂缓批评"
+        },
+        {
+          "key": "B",
+          "text": "立即否定不成熟观点"
+        },
+        {
+          "key": "C",
+          "text": "只允许领导发言"
+        },
+        {
+          "key": "D",
+          "text": "只选择第一个方案"
+        }
+      ],
+      "answer": "A",
+      "explanation": "头脑风暴鼓励畅所欲言，先扩展方案数量，再评价筛选。",
+      "tags": [
+        "PEST、SWOT、理性决策与决策方法",
+        "新增强化题"
+      ],
+      "difficulty": 2,
+      "source": "原创补充练习｜管理学核心知识点"
+    },
+    {
+      "id": "extra-04-06-j",
+      "chapterId": "ch4",
+      "type": "judge",
+      "stem": "判断：PEST、SWOT、理性决策与决策方法：立即否定不成熟观点。",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": "B",
+      "explanation": "该表述混淆了相关概念。正确理解是：先自由提出想法，暂缓批评。头脑风暴鼓励畅所欲言，先扩展方案数量，再评价筛选。",
+      "tags": [
+        "PEST、SWOT、理性决策与决策方法",
+        "判断辨析"
+      ],
+      "difficulty": 2,
+      "source": "原创补充练习｜管理学核心知识点"
+    },
+    {
+      "id": "extra-04-07-s",
+      "chapterId": "ch4",
+      "type": "single",
+      "stem": "德尔菲法的典型特点是？",
+      "options": [
+        {
+          "key": "A",
+          "text": "专家匿名、多轮征询并反馈汇总"
+        },
+        {
+          "key": "B",
+          "text": "专家集中面对面辩论"
+        },
+        {
+          "key": "C",
+          "text": "由单一领导直接决定"
+        },
+        {
+          "key": "D",
+          "text": "完全依赖历史数据"
+        }
+      ],
+      "answer": "A",
+      "explanation": "德尔菲法通过匿名、多轮问卷减少权威和从众影响。",
+      "tags": [
+        "PEST、SWOT、理性决策与决策方法",
+        "新增强化题"
+      ],
+      "difficulty": 2,
+      "source": "原创补充练习｜管理学核心知识点"
+    },
+    {
+      "id": "extra-04-07-j",
+      "chapterId": "ch4",
+      "type": "judge",
+      "stem": "判断：PEST、SWOT、理性决策与决策方法：专家匿名、多轮征询并反馈汇总。",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": "A",
+      "explanation": "德尔菲法通过匿名、多轮问卷减少权威和从众影响。",
+      "tags": [
+        "PEST、SWOT、理性决策与决策方法",
+        "判断辨析"
+      ],
+      "difficulty": 2,
+      "source": "原创补充练习｜管理学核心知识点"
+    },
+    {
+      "id": "extra-04-08-s",
+      "chapterId": "ch4",
+      "type": "single",
+      "stem": "理性决策通常要求？",
+      "options": [
+        {
+          "key": "A",
+          "text": "明确目标并比较备选方案的成本收益"
+        },
+        {
+          "key": "B",
+          "text": "只凭直觉立即行动"
+        },
+        {
+          "key": "C",
+          "text": "忽略约束条件"
+        },
+        {
+          "key": "D",
+          "text": "不进行方案评价"
+        }
+      ],
+      "answer": "A",
+      "explanation": "理性决策强调目标明确、信息分析和备选方案比较。",
+      "tags": [
+        "PEST、SWOT、理性决策与决策方法",
+        "新增强化题"
+      ],
+      "difficulty": 2,
+      "source": "原创补充练习｜管理学核心知识点"
+    },
+    {
+      "id": "extra-04-08-j",
+      "chapterId": "ch4",
+      "type": "judge",
+      "stem": "判断：PEST、SWOT、理性决策与决策方法：只凭直觉立即行动。",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": "B",
+      "explanation": "该表述混淆了相关概念。正确理解是：明确目标并比较备选方案的成本收益。理性决策强调目标明确、信息分析和备选方案比较。",
+      "tags": [
+        "PEST、SWOT、理性决策与决策方法",
+        "判断辨析"
+      ],
+      "difficulty": 2,
+      "source": "原创补充练习｜管理学核心知识点"
+    },
+    {
+      "id": "extra-05-01-s",
+      "chapterId": "ch5",
+      "type": "single",
+      "stem": "计划工作的首要任务通常是？",
+      "options": [
+        {
+          "key": "A",
+          "text": "明确目标"
+        },
+        {
+          "key": "B",
+          "text": "立即分配奖金"
+        },
+        {
+          "key": "C",
+          "text": "制定惩罚制度"
+        },
+        {
+          "key": "D",
+          "text": "扩大组织规模"
+        }
+      ],
+      "answer": "A",
+      "explanation": "计划以目标为起点，明确要实现什么结果。",
+      "tags": [
+        "计划、目标管理、滚动计划与PDCA",
+        "新增强化题"
+      ],
+      "difficulty": 2,
+      "source": "原创补充练习｜管理学核心知识点"
+    },
+    {
+      "id": "extra-05-01-j",
+      "chapterId": "ch5",
+      "type": "judge",
+      "stem": "判断：计划、目标管理、滚动计划与PDCA：明确目标。",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": "A",
+      "explanation": "计划以目标为起点，明确要实现什么结果。",
+      "tags": [
+        "计划、目标管理、滚动计划与PDCA",
+        "判断辨析"
+      ],
+      "difficulty": 2,
+      "source": "原创补充练习｜管理学核心知识点"
+    },
+    {
+      "id": "extra-05-02-s",
+      "chapterId": "ch5",
+      "type": "single",
+      "stem": "目标管理的核心是？",
+      "options": [
+        {
+          "key": "A",
+          "text": "上下级共同确定目标并进行绩效评价"
+        },
+        {
+          "key": "B",
+          "text": "完全由上级单方面设定目标"
+        },
+        {
+          "key": "C",
+          "text": "只考核出勤"
+        },
+        {
+          "key": "D",
+          "text": "取消绩效反馈"
+        }
+      ],
+      "answer": "A",
+      "explanation": "目标管理强调目标参与制定、目标分解和结果评价。",
+      "tags": [
+        "计划、目标管理、滚动计划与PDCA",
+        "新增强化题"
+      ],
+      "difficulty": 2,
+      "source": "原创补充练习｜管理学核心知识点"
+    },
+    {
+      "id": "extra-05-02-j",
+      "chapterId": "ch5",
+      "type": "judge",
+      "stem": "判断：计划、目标管理、滚动计划与PDCA：完全由上级单方面设定目标。",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": "B",
+      "explanation": "该表述混淆了相关概念。正确理解是：上下级共同确定目标并进行绩效评价。目标管理强调目标参与制定、目标分解和结果评价。",
+      "tags": [
+        "计划、目标管理、滚动计划与PDCA",
+        "判断辨析"
+      ],
+      "difficulty": 2,
+      "source": "原创补充练习｜管理学核心知识点"
+    },
+    {
+      "id": "extra-05-03-s",
+      "chapterId": "ch5",
+      "type": "single",
+      "stem": "滚动计划法的特点是？",
+      "options": [
+        {
+          "key": "A",
+          "text": "根据执行情况和环境变化定期修订计划"
+        },
+        {
+          "key": "B",
+          "text": "计划制定后永不调整"
+        },
+        {
+          "key": "C",
+          "text": "只制定一天的计划"
+        },
+        {
+          "key": "D",
+          "text": "只适用于个人生活"
+        }
+      ],
+      "answer": "A",
+      "explanation": "滚动计划使计划期限不断向前延伸，并根据变化调整近期安排。",
+      "tags": [
+        "计划、目标管理、滚动计划与PDCA",
+        "新增强化题"
+      ],
+      "difficulty": 2,
+      "source": "原创补充练习｜管理学核心知识点"
+    },
+    {
+      "id": "extra-05-03-j",
+      "chapterId": "ch5",
+      "type": "judge",
+      "stem": "判断：计划、目标管理、滚动计划与PDCA：根据执行情况和环境变化定期修订计划。",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": "A",
+      "explanation": "滚动计划使计划期限不断向前延伸，并根据变化调整近期安排。",
+      "tags": [
+        "计划、目标管理、滚动计划与PDCA",
+        "判断辨析"
+      ],
+      "difficulty": 2,
+      "source": "原创补充练习｜管理学核心知识点"
+    },
+    {
+      "id": "extra-05-04-s",
+      "chapterId": "ch5",
+      "type": "single",
+      "stem": "PDCA循环中的D代表？",
+      "options": [
+        {
+          "key": "A",
+          "text": "执行"
+        },
+        {
+          "key": "B",
+          "text": "计划"
+        },
+        {
+          "key": "C",
+          "text": "检查"
+        },
+        {
+          "key": "D",
+          "text": "处理"
+        }
+      ],
+      "answer": "A",
+      "explanation": "PDCA依次为计划、执行、检查、处理。",
+      "tags": [
+        "计划、目标管理、滚动计划与PDCA",
+        "新增强化题"
+      ],
+      "difficulty": 2,
+      "source": "原创补充练习｜管理学核心知识点"
+    },
+    {
+      "id": "extra-05-04-j",
+      "chapterId": "ch5",
+      "type": "judge",
+      "stem": "判断：计划、目标管理、滚动计划与PDCA：计划。",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": "B",
+      "explanation": "该表述混淆了相关概念。正确理解是：执行。PDCA依次为计划、执行、检查、处理。",
+      "tags": [
+        "计划、目标管理、滚动计划与PDCA",
+        "判断辨析"
+      ],
+      "difficulty": 2,
+      "source": "原创补充练习｜管理学核心知识点"
+    },
+    {
+      "id": "extra-05-05-s",
+      "chapterId": "ch5",
+      "type": "single",
+      "stem": "计划的灵活性原则要求？",
+      "options": [
+        {
+          "key": "A",
+          "text": "保留必要调整空间"
+        },
+        {
+          "key": "B",
+          "text": "计划内容绝对不可变"
+        },
+        {
+          "key": "C",
+          "text": "目标越多越好"
+        },
+        {
+          "key": "D",
+          "text": "不考虑环境变化"
+        }
+      ],
+      "answer": "A",
+      "explanation": "计划应保持方向稳定，同时对环境变化留有调整余地。",
+      "tags": [
+        "计划、目标管理、滚动计划与PDCA",
+        "新增强化题"
+      ],
+      "difficulty": 2,
+      "source": "原创补充练习｜管理学核心知识点"
+    },
+    {
+      "id": "extra-05-05-j",
+      "chapterId": "ch5",
+      "type": "judge",
+      "stem": "判断：计划、目标管理、滚动计划与PDCA：保留必要调整空间。",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": "A",
+      "explanation": "计划应保持方向稳定，同时对环境变化留有调整余地。",
+      "tags": [
+        "计划、目标管理、滚动计划与PDCA",
+        "判断辨析"
+      ],
+      "difficulty": 2,
+      "source": "原创补充练习｜管理学核心知识点"
+    },
+    {
+      "id": "extra-05-06-s",
+      "chapterId": "ch5",
+      "type": "single",
+      "stem": "战略计划通常由谁制定？",
+      "options": [
+        {
+          "key": "A",
+          "text": "高层管理者"
+        },
+        {
+          "key": "B",
+          "text": "一线员工单独制定"
+        },
+        {
+          "key": "C",
+          "text": "外部顾客制定"
+        },
+        {
+          "key": "D",
+          "text": "临时小组随机制定"
+        }
+      ],
+      "answer": "A",
+      "explanation": "战略计划涉及组织整体和长期方向，通常由高层主导。",
+      "tags": [
+        "计划、目标管理、滚动计划与PDCA",
+        "新增强化题"
+      ],
+      "difficulty": 2,
+      "source": "原创补充练习｜管理学核心知识点"
+    },
+    {
+      "id": "extra-05-06-j",
+      "chapterId": "ch5",
+      "type": "judge",
+      "stem": "判断：计划、目标管理、滚动计划与PDCA：一线员工单独制定。",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": "B",
+      "explanation": "该表述混淆了相关概念。正确理解是：高层管理者。战略计划涉及组织整体和长期方向，通常由高层主导。",
+      "tags": [
+        "计划、目标管理、滚动计划与PDCA",
+        "判断辨析"
+      ],
+      "difficulty": 2,
+      "source": "原创补充练习｜管理学核心知识点"
+    },
+    {
+      "id": "extra-05-07-s",
+      "chapterId": "ch5",
+      "type": "single",
+      "stem": "预算属于哪类计划工具？",
+      "options": [
+        {
+          "key": "A",
+          "text": "数字化的资源配置计划"
+        },
+        {
+          "key": "B",
+          "text": "非正式沟通渠道"
+        },
+        {
+          "key": "C",
+          "text": "组织文化符号"
+        },
+        {
+          "key": "D",
+          "text": "领导风格类型"
+        }
+      ],
+      "answer": "A",
+      "explanation": "预算以数字形式表达未来一定时期的资源安排和预期结果。",
+      "tags": [
+        "计划、目标管理、滚动计划与PDCA",
+        "新增强化题"
+      ],
+      "difficulty": 2,
+      "source": "原创补充练习｜管理学核心知识点"
+    },
+    {
+      "id": "extra-05-07-j",
+      "chapterId": "ch5",
+      "type": "judge",
+      "stem": "判断：计划、目标管理、滚动计划与PDCA：数字化的资源配置计划。",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": "A",
+      "explanation": "预算以数字形式表达未来一定时期的资源安排和预期结果。",
+      "tags": [
+        "计划、目标管理、滚动计划与PDCA",
+        "判断辨析"
+      ],
+      "difficulty": 2,
+      "source": "原创补充练习｜管理学核心知识点"
+    },
+    {
+      "id": "extra-05-08-s",
+      "chapterId": "ch5",
+      "type": "single",
+      "stem": "计划工作的基础之一是？",
+      "options": [
+        {
+          "key": "A",
+          "text": "预测未来环境和条件"
+        },
+        {
+          "key": "B",
+          "text": "完全忽略外部信息"
+        },
+        {
+          "key": "C",
+          "text": "只看过去结果"
+        },
+        {
+          "key": "D",
+          "text": "取消目标"
+        }
+      ],
+      "answer": "A",
+      "explanation": "计划需要对未来环境、需求和资源条件作出合理预测。",
+      "tags": [
+        "计划、目标管理、滚动计划与PDCA",
+        "新增强化题"
+      ],
+      "difficulty": 2,
+      "source": "原创补充练习｜管理学核心知识点"
+    },
+    {
+      "id": "extra-05-08-j",
+      "chapterId": "ch5",
+      "type": "judge",
+      "stem": "判断：计划、目标管理、滚动计划与PDCA：完全忽略外部信息。",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": "B",
+      "explanation": "该表述混淆了相关概念。正确理解是：预测未来环境和条件。计划需要对未来环境、需求和资源条件作出合理预测。",
+      "tags": [
+        "计划、目标管理、滚动计划与PDCA",
+        "判断辨析"
+      ],
+      "difficulty": 2,
+      "source": "原创补充练习｜管理学核心知识点"
+    },
+    {
+      "id": "extra-06-01-s",
+      "chapterId": "ch6",
+      "type": "single",
+      "stem": "组织设计首先要考虑？",
+      "options": [
+        {
+          "key": "A",
+          "text": "组织目标和战略"
+        },
+        {
+          "key": "B",
+          "text": "办公室装修风格"
+        },
+        {
+          "key": "C",
+          "text": "员工个人爱好"
+        },
+        {
+          "key": "D",
+          "text": "企业宣传口号"
+        }
+      ],
+      "answer": "A",
+      "explanation": "组织结构应服务于组织目标和战略实施。",
+      "tags": [
+        "组织结构、管理幅度、集权分权与整合",
+        "新增强化题"
+      ],
+      "difficulty": 2,
+      "source": "原创补充练习｜管理学核心知识点"
+    },
+    {
+      "id": "extra-06-01-j",
+      "chapterId": "ch6",
+      "type": "judge",
+      "stem": "判断：组织结构、管理幅度、集权分权与整合：组织目标和战略。",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": "A",
+      "explanation": "组织结构应服务于组织目标和战略实施。",
+      "tags": [
+        "组织结构、管理幅度、集权分权与整合",
+        "判断辨析"
+      ],
+      "difficulty": 2,
+      "source": "原创补充练习｜管理学核心知识点"
+    },
+    {
+      "id": "extra-06-02-s",
+      "chapterId": "ch6",
+      "type": "single",
+      "stem": "管理幅度是指？",
+      "options": [
+        {
+          "key": "A",
+          "text": "一名管理者直接有效管理的下属人数"
+        },
+        {
+          "key": "B",
+          "text": "组织的部门总数"
+        },
+        {
+          "key": "C",
+          "text": "员工的工作年限"
+        },
+        {
+          "key": "D",
+          "text": "组织的地理范围"
+        }
+      ],
+      "answer": "A",
+      "explanation": "管理幅度反映管理者直接管辖下属的数量。",
+      "tags": [
+        "组织结构、管理幅度、集权分权与整合",
+        "新增强化题"
+      ],
+      "difficulty": 2,
+      "source": "原创补充练习｜管理学核心知识点"
+    },
+    {
+      "id": "extra-06-02-j",
+      "chapterId": "ch6",
+      "type": "judge",
+      "stem": "判断：组织结构、管理幅度、集权分权与整合：组织的部门总数。",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": "B",
+      "explanation": "该表述混淆了相关概念。正确理解是：一名管理者直接有效管理的下属人数。管理幅度反映管理者直接管辖下属的数量。",
+      "tags": [
+        "组织结构、管理幅度、集权分权与整合",
+        "判断辨析"
+      ],
+      "difficulty": 2,
+      "source": "原创补充练习｜管理学核心知识点"
+    },
+    {
+      "id": "extra-06-03-s",
+      "chapterId": "ch6",
+      "type": "single",
+      "stem": "管理层次与管理幅度通常呈什么关系？",
+      "options": [
+        {
+          "key": "A",
+          "text": "在组织规模等条件相近时，幅度越大层次可能越少"
+        },
+        {
+          "key": "B",
+          "text": "幅度越大层次必然越多"
+        },
+        {
+          "key": "C",
+          "text": "二者完全无关"
+        },
+        {
+          "key": "D",
+          "text": "幅度越小层次必然越少"
+        }
+      ],
+      "answer": "A",
+      "explanation": "在管理任务和组织规模相近时，扩大管理幅度通常会减少管理层次。",
+      "tags": [
+        "组织结构、管理幅度、集权分权与整合",
+        "新增强化题"
+      ],
+      "difficulty": 2,
+      "source": "原创补充练习｜管理学核心知识点"
+    },
+    {
+      "id": "extra-06-03-j",
+      "chapterId": "ch6",
+      "type": "judge",
+      "stem": "判断：组织结构、管理幅度、集权分权与整合：在组织规模等条件相近时，幅度越大层次可能越少。",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": "A",
+      "explanation": "在管理任务和组织规模相近时，扩大管理幅度通常会减少管理层次。",
+      "tags": [
+        "组织结构、管理幅度、集权分权与整合",
+        "判断辨析"
+      ],
+      "difficulty": 2,
+      "source": "原创补充练习｜管理学核心知识点"
+    },
+    {
+      "id": "extra-06-04-s",
+      "chapterId": "ch6",
+      "type": "single",
+      "stem": "职能制组织结构按什么划分部门？",
+      "options": [
+        {
+          "key": "A",
+          "text": "专业职能"
+        },
+        {
+          "key": "B",
+          "text": "产品地区"
+        },
+        {
+          "key": "C",
+          "text": "顾客类别"
+        },
+        {
+          "key": "D",
+          "text": "项目期限"
+        }
+      ],
+      "answer": "A",
+      "explanation": "职能制按研发、生产、营销、财务等专业职能设置部门。",
+      "tags": [
+        "组织结构、管理幅度、集权分权与整合",
+        "新增强化题"
+      ],
+      "difficulty": 2,
+      "source": "原创补充练习｜管理学核心知识点"
+    },
+    {
+      "id": "extra-06-04-j",
+      "chapterId": "ch6",
+      "type": "judge",
+      "stem": "判断：组织结构、管理幅度、集权分权与整合：产品地区。",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": "B",
+      "explanation": "该表述混淆了相关概念。正确理解是：专业职能。职能制按研发、生产、营销、财务等专业职能设置部门。",
+      "tags": [
+        "组织结构、管理幅度、集权分权与整合",
+        "判断辨析"
+      ],
+      "difficulty": 2,
+      "source": "原创补充练习｜管理学核心知识点"
+    },
+    {
+      "id": "extra-06-05-s",
+      "chapterId": "ch6",
+      "type": "single",
+      "stem": "事业部制的典型特点是？",
+      "options": [
+        {
+          "key": "A",
+          "text": "集中决策、分散经营"
+        },
+        {
+          "key": "B",
+          "text": "所有经营权全部集中在总部"
+        },
+        {
+          "key": "C",
+          "text": "完全没有利润责任"
+        },
+        {
+          "key": "D",
+          "text": "只按员工专业分组"
+        }
+      ],
+      "answer": "A",
+      "explanation": "事业部通常具有相对独立经营责任，总部保留重大决策和控制。",
+      "tags": [
+        "组织结构、管理幅度、集权分权与整合",
+        "新增强化题"
+      ],
+      "difficulty": 2,
+      "source": "原创补充练习｜管理学核心知识点"
+    },
+    {
+      "id": "extra-06-05-j",
+      "chapterId": "ch6",
+      "type": "judge",
+      "stem": "判断：组织结构、管理幅度、集权分权与整合：集中决策、分散经营。",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": "A",
+      "explanation": "事业部通常具有相对独立经营责任，总部保留重大决策和控制。",
+      "tags": [
+        "组织结构、管理幅度、集权分权与整合",
+        "判断辨析"
+      ],
+      "difficulty": 2,
+      "source": "原创补充练习｜管理学核心知识点"
+    },
+    {
+      "id": "extra-06-06-s",
+      "chapterId": "ch6",
+      "type": "single",
+      "stem": "集权程度较高意味着？",
+      "options": [
+        {
+          "key": "A",
+          "text": "重要决策权集中在较高管理层"
+        },
+        {
+          "key": "B",
+          "text": "所有员工自行决定战略"
+        },
+        {
+          "key": "C",
+          "text": "基层拥有全部资源分配权"
+        },
+        {
+          "key": "D",
+          "text": "组织没有管理层级"
+        }
+      ],
+      "answer": "A",
+      "explanation": "集权是决策权较多集中于组织高层。",
+      "tags": [
+        "组织结构、管理幅度、集权分权与整合",
+        "新增强化题"
+      ],
+      "difficulty": 2,
+      "source": "原创补充练习｜管理学核心知识点"
+    },
+    {
+      "id": "extra-06-06-j",
+      "chapterId": "ch6",
+      "type": "judge",
+      "stem": "判断：组织结构、管理幅度、集权分权与整合：所有员工自行决定战略。",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": "B",
+      "explanation": "该表述混淆了相关概念。正确理解是：重要决策权集中在较高管理层。集权是决策权较多集中于组织高层。",
+      "tags": [
+        "组织结构、管理幅度、集权分权与整合",
+        "判断辨析"
+      ],
+      "difficulty": 2,
+      "source": "原创补充练习｜管理学核心知识点"
+    },
+    {
+      "id": "extra-06-07-s",
+      "chapterId": "ch6",
+      "type": "single",
+      "stem": "授权的含义是？",
+      "options": [
+        {
+          "key": "A",
+          "text": "管理者将一定职权交给下属并明确责任"
+        },
+        {
+          "key": "B",
+          "text": "管理者放弃全部责任"
+        },
+        {
+          "key": "C",
+          "text": "下属自行改变组织目标"
+        },
+        {
+          "key": "D",
+          "text": "取消监督与反馈"
+        }
+      ],
+      "answer": "A",
+      "explanation": "授权是授予一定职权，但管理者仍承担最终责任。",
+      "tags": [
+        "组织结构、管理幅度、集权分权与整合",
+        "新增强化题"
+      ],
+      "difficulty": 2,
+      "source": "原创补充练习｜管理学核心知识点"
+    },
+    {
+      "id": "extra-06-07-j",
+      "chapterId": "ch6",
+      "type": "judge",
+      "stem": "判断：组织结构、管理幅度、集权分权与整合：管理者将一定职权交给下属并明确责任。",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": "A",
+      "explanation": "授权是授予一定职权，但管理者仍承担最终责任。",
+      "tags": [
+        "组织结构、管理幅度、集权分权与整合",
+        "判断辨析"
+      ],
+      "difficulty": 2,
+      "source": "原创补充练习｜管理学核心知识点"
+    },
+    {
+      "id": "extra-06-08-s",
+      "chapterId": "ch6",
+      "type": "single",
+      "stem": "矩阵制组织结构的典型特征是？",
+      "options": [
+        {
+          "key": "A",
+          "text": "员工可能同时接受职能和项目双重领导"
+        },
+        {
+          "key": "B",
+          "text": "只有单一职能部门"
+        },
+        {
+          "key": "C",
+          "text": "完全没有项目负责人"
+        },
+        {
+          "key": "D",
+          "text": "按地区设置唯一部门"
+        }
+      ],
+      "answer": "A",
+      "explanation": "矩阵制结合职能和项目管理，可能形成双重指挥关系。",
+      "tags": [
+        "组织结构、管理幅度、集权分权与整合",
+        "新增强化题"
+      ],
+      "difficulty": 2,
+      "source": "原创补充练习｜管理学核心知识点"
+    },
+    {
+      "id": "extra-06-08-j",
+      "chapterId": "ch6",
+      "type": "judge",
+      "stem": "判断：组织结构、管理幅度、集权分权与整合：只有单一职能部门。",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": "B",
+      "explanation": "该表述混淆了相关概念。正确理解是：员工可能同时接受职能和项目双重领导。矩阵制结合职能和项目管理，可能形成双重指挥关系。",
+      "tags": [
+        "组织结构、管理幅度、集权分权与整合",
+        "判断辨析"
+      ],
+      "difficulty": 2,
+      "source": "原创补充练习｜管理学核心知识点"
+    },
+    {
+      "id": "extra-07-01-s",
+      "chapterId": "ch7",
+      "type": "single",
+      "stem": "人员配备的核心目标是？",
+      "options": [
+        {
+          "key": "A",
+          "text": "人岗匹配并满足组织发展需要"
+        },
+        {
+          "key": "B",
+          "text": "尽可能增加岗位数量"
+        },
+        {
+          "key": "C",
+          "text": "只选聘学历最高者"
+        },
+        {
+          "key": "D",
+          "text": "减少所有培训投入"
+        }
+      ],
+      "answer": "A",
+      "explanation": "人员配备要根据岗位要求选用合适人员，并促进人员发展。",
+      "tags": [
+        "选聘、考评、培训与人员发展",
+        "新增强化题"
+      ],
+      "difficulty": 2,
+      "source": "原创补充练习｜管理学核心知识点"
+    },
+    {
+      "id": "extra-07-01-j",
+      "chapterId": "ch7",
+      "type": "judge",
+      "stem": "判断：选聘、考评、培训与人员发展：人岗匹配并满足组织发展需要。",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": "A",
+      "explanation": "人员配备要根据岗位要求选用合适人员，并促进人员发展。",
+      "tags": [
+        "选聘、考评、培训与人员发展",
+        "判断辨析"
+      ],
+      "difficulty": 2,
+      "source": "原创补充练习｜管理学核心知识点"
+    },
+    {
+      "id": "extra-07-02-s",
+      "chapterId": "ch7",
+      "type": "single",
+      "stem": "内部招聘的优势通常是？",
+      "options": [
+        {
+          "key": "A",
+          "text": "熟悉组织且激励内部员工"
+        },
+        {
+          "key": "B",
+          "text": "候选人来源无限广泛"
+        },
+        {
+          "key": "C",
+          "text": "完全没有培训成本"
+        },
+        {
+          "key": "D",
+          "text": "一定能带来全新知识"
+        }
+      ],
+      "answer": "A",
+      "explanation": "内部招聘有利于发挥现有人才、缩短适应时间并形成激励。",
+      "tags": [
+        "选聘、考评、培训与人员发展",
+        "新增强化题"
+      ],
+      "difficulty": 2,
+      "source": "原创补充练习｜管理学核心知识点"
+    },
+    {
+      "id": "extra-07-02-j",
+      "chapterId": "ch7",
+      "type": "judge",
+      "stem": "判断：选聘、考评、培训与人员发展：候选人来源无限广泛。",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": "B",
+      "explanation": "该表述混淆了相关概念。正确理解是：熟悉组织且激励内部员工。内部招聘有利于发挥现有人才、缩短适应时间并形成激励。",
+      "tags": [
+        "选聘、考评、培训与人员发展",
+        "判断辨析"
+      ],
+      "difficulty": 2,
+      "source": "原创补充练习｜管理学核心知识点"
+    },
+    {
+      "id": "extra-07-03-s",
+      "chapterId": "ch7",
+      "type": "single",
+      "stem": "外部招聘的优势通常是？",
+      "options": [
+        {
+          "key": "A",
+          "text": "带来新的知识、经验和观念"
+        },
+        {
+          "key": "B",
+          "text": "员工完全无需适应"
+        },
+        {
+          "key": "C",
+          "text": "招聘成本必然更低"
+        },
+        {
+          "key": "D",
+          "text": "不会产生选拔风险"
+        }
+      ],
+      "answer": "A",
+      "explanation": "外部招聘有助于引入新技能和不同经验。",
+      "tags": [
+        "选聘、考评、培训与人员发展",
+        "新增强化题"
+      ],
+      "difficulty": 2,
+      "source": "原创补充练习｜管理学核心知识点"
+    },
+    {
+      "id": "extra-07-03-j",
+      "chapterId": "ch7",
+      "type": "judge",
+      "stem": "判断：选聘、考评、培训与人员发展：带来新的知识、经验和观念。",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": "A",
+      "explanation": "外部招聘有助于引入新技能和不同经验。",
+      "tags": [
+        "选聘、考评、培训与人员发展",
+        "判断辨析"
+      ],
+      "difficulty": 2,
+      "source": "原创补充练习｜管理学核心知识点"
+    },
+    {
+      "id": "extra-07-04-s",
+      "chapterId": "ch7",
+      "type": "single",
+      "stem": "人员选聘应重点依据？",
+      "options": [
+        {
+          "key": "A",
+          "text": "岗位职责和任职资格"
+        },
+        {
+          "key": "B",
+          "text": "与管理者的私人关系"
+        },
+        {
+          "key": "C",
+          "text": "年龄单一指标"
+        },
+        {
+          "key": "D",
+          "text": "个人兴趣而不看岗位"
+        }
+      ],
+      "answer": "A",
+      "explanation": "选聘应围绕岗位工作内容、能力要求和任职资格进行。",
+      "tags": [
+        "选聘、考评、培训与人员发展",
+        "新增强化题"
+      ],
+      "difficulty": 2,
+      "source": "原创补充练习｜管理学核心知识点"
+    },
+    {
+      "id": "extra-07-04-j",
+      "chapterId": "ch7",
+      "type": "judge",
+      "stem": "判断：选聘、考评、培训与人员发展：与管理者的私人关系。",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": "B",
+      "explanation": "该表述混淆了相关概念。正确理解是：岗位职责和任职资格。选聘应围绕岗位工作内容、能力要求和任职资格进行。",
+      "tags": [
+        "选聘、考评、培训与人员发展",
+        "判断辨析"
+      ],
+      "difficulty": 2,
+      "source": "原创补充练习｜管理学核心知识点"
+    },
+    {
+      "id": "extra-07-05-s",
+      "chapterId": "ch7",
+      "type": "single",
+      "stem": "绩效考评的主要作用不包括？",
+      "options": [
+        {
+          "key": "A",
+          "text": "替代所有日常管理"
+        },
+        {
+          "key": "B",
+          "text": "评价工作表现"
+        },
+        {
+          "key": "C",
+          "text": "为培训发展提供依据"
+        },
+        {
+          "key": "D",
+          "text": "支持薪酬和晋升决策"
+        }
+      ],
+      "answer": "A",
+      "explanation": "绩效考评用于评价、反馈和人事决策，不能替代日常管理。",
+      "tags": [
+        "选聘、考评、培训与人员发展",
+        "新增强化题"
+      ],
+      "difficulty": 2,
+      "source": "原创补充练习｜管理学核心知识点"
+    },
+    {
+      "id": "extra-07-05-j",
+      "chapterId": "ch7",
+      "type": "judge",
+      "stem": "判断：选聘、考评、培训与人员发展：替代所有日常管理。",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": "A",
+      "explanation": "绩效考评用于评价、反馈和人事决策，不能替代日常管理。",
+      "tags": [
+        "选聘、考评、培训与人员发展",
+        "判断辨析"
+      ],
+      "difficulty": 2,
+      "source": "原创补充练习｜管理学核心知识点"
+    },
+    {
+      "id": "extra-07-06-s",
+      "chapterId": "ch7",
+      "type": "single",
+      "stem": "培训需求分析通常包括？",
+      "options": [
+        {
+          "key": "A",
+          "text": "组织、任务和人员分析"
+        },
+        {
+          "key": "B",
+          "text": "只分析员工年龄"
+        },
+        {
+          "key": "C",
+          "text": "只分析培训场地"
+        },
+        {
+          "key": "D",
+          "text": "只分析讲师偏好"
+        }
+      ],
+      "answer": "A",
+      "explanation": "培训需求分析通常从组织、工作任务和人员三个层面展开。",
+      "tags": [
+        "选聘、考评、培训与人员发展",
+        "新增强化题"
+      ],
+      "difficulty": 2,
+      "source": "原创补充练习｜管理学核心知识点"
+    },
+    {
+      "id": "extra-07-06-j",
+      "chapterId": "ch7",
+      "type": "judge",
+      "stem": "判断：选聘、考评、培训与人员发展：只分析员工年龄。",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": "B",
+      "explanation": "该表述混淆了相关概念。正确理解是：组织、任务和人员分析。培训需求分析通常从组织、工作任务和人员三个层面展开。",
+      "tags": [
+        "选聘、考评、培训与人员发展",
+        "判断辨析"
+      ],
+      "difficulty": 2,
+      "source": "原创补充练习｜管理学核心知识点"
+    },
+    {
+      "id": "extra-07-07-s",
+      "chapterId": "ch7",
+      "type": "single",
+      "stem": "工作分析的主要成果通常包括？",
+      "options": [
+        {
+          "key": "A",
+          "text": "工作说明书和工作规范"
+        },
+        {
+          "key": "B",
+          "text": "年度利润表"
+        },
+        {
+          "key": "C",
+          "text": "市场营销计划"
+        },
+        {
+          "key": "D",
+          "text": "企业文化口号"
+        }
+      ],
+      "answer": "A",
+      "explanation": "工作分析形成岗位职责、工作条件及任职资格等信息。",
+      "tags": [
+        "选聘、考评、培训与人员发展",
+        "新增强化题"
+      ],
+      "difficulty": 2,
+      "source": "原创补充练习｜管理学核心知识点"
+    },
+    {
+      "id": "extra-07-07-j",
+      "chapterId": "ch7",
+      "type": "judge",
+      "stem": "判断：选聘、考评、培训与人员发展：工作说明书和工作规范。",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": "A",
+      "explanation": "工作分析形成岗位职责、工作条件及任职资格等信息。",
+      "tags": [
+        "选聘、考评、培训与人员发展",
+        "判断辨析"
+      ],
+      "difficulty": 2,
+      "source": "原创补充练习｜管理学核心知识点"
+    },
+    {
+      "id": "extra-07-08-s",
+      "chapterId": "ch7",
+      "type": "single",
+      "stem": "员工职业发展强调？",
+      "options": [
+        {
+          "key": "A",
+          "text": "个人发展与组织需要相结合"
+        },
+        {
+          "key": "B",
+          "text": "只由员工自行承担全部责任"
+        },
+        {
+          "key": "C",
+          "text": "只关注短期工资"
+        },
+        {
+          "key": "D",
+          "text": "与组织目标无关"
+        }
+      ],
+      "answer": "A",
+      "explanation": "有效职业发展兼顾个人能力成长和组织人才需求。",
+      "tags": [
+        "选聘、考评、培训与人员发展",
+        "新增强化题"
+      ],
+      "difficulty": 2,
+      "source": "原创补充练习｜管理学核心知识点"
+    },
+    {
+      "id": "extra-07-08-j",
+      "chapterId": "ch7",
+      "type": "judge",
+      "stem": "判断：选聘、考评、培训与人员发展：只由员工自行承担全部责任。",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": "B",
+      "explanation": "该表述混淆了相关概念。正确理解是：个人发展与组织需要相结合。有效职业发展兼顾个人能力成长和组织人才需求。",
+      "tags": [
+        "选聘、考评、培训与人员发展",
+        "判断辨析"
+      ],
+      "difficulty": 2,
+      "source": "原创补充练习｜管理学核心知识点"
+    },
+    {
+      "id": "extra-08-01-s",
+      "chapterId": "ch8",
+      "type": "single",
+      "stem": "组织文化的核心层通常是？",
+      "options": [
+        {
+          "key": "A",
+          "text": "共同价值观和基本假设"
+        },
+        {
+          "key": "B",
+          "text": "办公楼外观"
+        },
+        {
+          "key": "C",
+          "text": "员工制服颜色"
+        },
+        {
+          "key": "D",
+          "text": "产品包装"
+        }
+      ],
+      "answer": "A",
+      "explanation": "组织文化深层核心是成员共享的价值观、信念和基本假设。",
+      "tags": [
+        "组织文化构成、功能、塑造与反功能",
+        "新增强化题"
+      ],
+      "difficulty": 2,
+      "source": "原创补充练习｜管理学核心知识点"
+    },
+    {
+      "id": "extra-08-01-j",
+      "chapterId": "ch8",
+      "type": "judge",
+      "stem": "判断：组织文化构成、功能、塑造与反功能：共同价值观和基本假设。",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": "A",
+      "explanation": "组织文化深层核心是成员共享的价值观、信念和基本假设。",
+      "tags": [
+        "组织文化构成、功能、塑造与反功能",
+        "判断辨析"
+      ],
+      "difficulty": 2,
+      "source": "原创补充练习｜管理学核心知识点"
+    },
+    {
+      "id": "extra-08-02-s",
+      "chapterId": "ch8",
+      "type": "single",
+      "stem": "组织文化的表层表现不包括？",
+      "options": [
+        {
+          "key": "A",
+          "text": "深层基本假设"
+        },
+        {
+          "key": "B",
+          "text": "仪式活动"
+        },
+        {
+          "key": "C",
+          "text": "标识和象征"
+        },
+        {
+          "key": "D",
+          "text": "行为规范"
+        }
+      ],
+      "answer": "A",
+      "explanation": "基本假设属于深层文化，仪式、符号等是较易观察的表层表现。",
+      "tags": [
+        "组织文化构成、功能、塑造与反功能",
+        "新增强化题"
+      ],
+      "difficulty": 2,
+      "source": "原创补充练习｜管理学核心知识点"
+    },
+    {
+      "id": "extra-08-02-j",
+      "chapterId": "ch8",
+      "type": "judge",
+      "stem": "判断：组织文化构成、功能、塑造与反功能：仪式活动。",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": "B",
+      "explanation": "该表述混淆了相关概念。正确理解是：深层基本假设。基本假设属于深层文化，仪式、符号等是较易观察的表层表现。",
+      "tags": [
+        "组织文化构成、功能、塑造与反功能",
+        "判断辨析"
+      ],
+      "difficulty": 2,
+      "source": "原创补充练习｜管理学核心知识点"
+    },
+    {
+      "id": "extra-08-03-s",
+      "chapterId": "ch8",
+      "type": "single",
+      "stem": "组织文化的凝聚功能是指？",
+      "options": [
+        {
+          "key": "A",
+          "text": "增强成员认同并促进团结"
+        },
+        {
+          "key": "B",
+          "text": "使组织拒绝所有变化"
+        },
+        {
+          "key": "C",
+          "text": "完全取代正式制度"
+        },
+        {
+          "key": "D",
+          "text": "保证每项决策都正确"
+        }
+      ],
+      "answer": "A",
+      "explanation": "共同价值观能够增强归属感和群体凝聚力。",
+      "tags": [
+        "组织文化构成、功能、塑造与反功能",
+        "新增强化题"
+      ],
+      "difficulty": 2,
+      "source": "原创补充练习｜管理学核心知识点"
+    },
+    {
+      "id": "extra-08-03-j",
+      "chapterId": "ch8",
+      "type": "judge",
+      "stem": "判断：组织文化构成、功能、塑造与反功能：增强成员认同并促进团结。",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": "A",
+      "explanation": "共同价值观能够增强归属感和群体凝聚力。",
+      "tags": [
+        "组织文化构成、功能、塑造与反功能",
+        "判断辨析"
+      ],
+      "difficulty": 2,
+      "source": "原创补充练习｜管理学核心知识点"
+    },
+    {
+      "id": "extra-08-04-s",
+      "chapterId": "ch8",
+      "type": "single",
+      "stem": "组织文化塑造的重要方式是？",
+      "options": [
+        {
+          "key": "A",
+          "text": "领导示范、制度建设和文化传播"
+        },
+        {
+          "key": "B",
+          "text": "只更换企业标志"
+        },
+        {
+          "key": "C",
+          "text": "只增加会议次数"
+        },
+        {
+          "key": "D",
+          "text": "完全依靠口号"
+        }
+      ],
+      "answer": "A",
+      "explanation": "文化塑造需要领导行为、制度安排、培训和日常实践共同作用。",
+      "tags": [
+        "组织文化构成、功能、塑造与反功能",
+        "新增强化题"
+      ],
+      "difficulty": 2,
+      "source": "原创补充练习｜管理学核心知识点"
+    },
+    {
+      "id": "extra-08-04-j",
+      "chapterId": "ch8",
+      "type": "judge",
+      "stem": "判断：组织文化构成、功能、塑造与反功能：只更换企业标志。",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": "B",
+      "explanation": "该表述混淆了相关概念。正确理解是：领导示范、制度建设和文化传播。文化塑造需要领导行为、制度安排、培训和日常实践共同作用。",
+      "tags": [
+        "组织文化构成、功能、塑造与反功能",
+        "判断辨析"
+      ],
+      "difficulty": 2,
+      "source": "原创补充练习｜管理学核心知识点"
+    },
+    {
+      "id": "extra-08-05-s",
+      "chapterId": "ch8",
+      "type": "single",
+      "stem": "强文化可能产生的消极影响是？",
+      "options": [
+        {
+          "key": "A",
+          "text": "形成路径依赖并抵制变革"
+        },
+        {
+          "key": "B",
+          "text": "必然提高创新能力"
+        },
+        {
+          "key": "C",
+          "text": "完全消除内部冲突"
+        },
+        {
+          "key": "D",
+          "text": "使制度不再需要"
+        }
+      ],
+      "answer": "A",
+      "explanation": "过强且僵化的文化可能排斥新观念，阻碍组织适应环境。",
+      "tags": [
+        "组织文化构成、功能、塑造与反功能",
+        "新增强化题"
+      ],
+      "difficulty": 2,
+      "source": "原创补充练习｜管理学核心知识点"
+    },
+    {
+      "id": "extra-08-05-j",
+      "chapterId": "ch8",
+      "type": "judge",
+      "stem": "判断：组织文化构成、功能、塑造与反功能：形成路径依赖并抵制变革。",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": "A",
+      "explanation": "过强且僵化的文化可能排斥新观念，阻碍组织适应环境。",
+      "tags": [
+        "组织文化构成、功能、塑造与反功能",
+        "判断辨析"
+      ],
+      "difficulty": 2,
+      "source": "原创补充练习｜管理学核心知识点"
+    },
+    {
+      "id": "extra-08-06-s",
+      "chapterId": "ch8",
+      "type": "single",
+      "stem": "组织文化具有相对稳定性，但这意味着？",
+      "options": [
+        {
+          "key": "A",
+          "text": "文化可以调整，只是改变通常需要过程"
+        },
+        {
+          "key": "B",
+          "text": "文化永远不能改变"
+        },
+        {
+          "key": "C",
+          "text": "文化只由创始人决定"
+        },
+        {
+          "key": "D",
+          "text": "文化与外部环境无关"
+        }
+      ],
+      "answer": "A",
+      "explanation": "组织文化具有延续性，但可通过长期实践和变革逐步调整。",
+      "tags": [
+        "组织文化构成、功能、塑造与反功能",
+        "新增强化题"
+      ],
+      "difficulty": 2,
+      "source": "原创补充练习｜管理学核心知识点"
+    },
+    {
+      "id": "extra-08-06-j",
+      "chapterId": "ch8",
+      "type": "judge",
+      "stem": "判断：组织文化构成、功能、塑造与反功能：文化永远不能改变。",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": "B",
+      "explanation": "该表述混淆了相关概念。正确理解是：文化可以调整，只是改变通常需要过程。组织文化具有延续性，但可通过长期实践和变革逐步调整。",
+      "tags": [
+        "组织文化构成、功能、塑造与反功能",
+        "判断辨析"
+      ],
+      "difficulty": 2,
+      "source": "原创补充练习｜管理学核心知识点"
+    },
+    {
+      "id": "extra-08-07-s",
+      "chapterId": "ch8",
+      "type": "single",
+      "stem": "组织文化的适应功能主要表现为？",
+      "options": [
+        {
+          "key": "A",
+          "text": "帮助组织成员理解环境并形成共同应对方式"
+        },
+        {
+          "key": "B",
+          "text": "阻止组织接触外部环境"
+        },
+        {
+          "key": "C",
+          "text": "取消组织目标"
+        },
+        {
+          "key": "D",
+          "text": "让成员不再沟通"
+        }
+      ],
+      "answer": "A",
+      "explanation": "文化有助于形成共同解释框架，促进组织适应内外部环境。",
+      "tags": [
+        "组织文化构成、功能、塑造与反功能",
+        "新增强化题"
+      ],
+      "difficulty": 2,
+      "source": "原创补充练习｜管理学核心知识点"
+    },
+    {
+      "id": "extra-08-07-j",
+      "chapterId": "ch8",
+      "type": "judge",
+      "stem": "判断：组织文化构成、功能、塑造与反功能：帮助组织成员理解环境并形成共同应对方式。",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": "A",
+      "explanation": "文化有助于形成共同解释框架，促进组织适应内外部环境。",
+      "tags": [
+        "组织文化构成、功能、塑造与反功能",
+        "判断辨析"
+      ],
+      "difficulty": 2,
+      "source": "原创补充练习｜管理学核心知识点"
+    },
+    {
+      "id": "extra-08-08-s",
+      "chapterId": "ch8",
+      "type": "single",
+      "stem": "新员工社会化的作用是？",
+      "options": [
+        {
+          "key": "A",
+          "text": "帮助新成员理解并融入组织价值观和行为规范"
+        },
+        {
+          "key": "B",
+          "text": "让新员工立即改变组织战略"
+        },
+        {
+          "key": "C",
+          "text": "取消岗位培训"
+        },
+        {
+          "key": "D",
+          "text": "保证员工永不离职"
+        }
+      ],
+      "answer": "A",
+      "explanation": "社会化帮助新员工学习组织规范、角色要求并融入团队。",
+      "tags": [
+        "组织文化构成、功能、塑造与反功能",
+        "新增强化题"
+      ],
+      "difficulty": 2,
+      "source": "原创补充练习｜管理学核心知识点"
+    },
+    {
+      "id": "extra-08-08-j",
+      "chapterId": "ch8",
+      "type": "judge",
+      "stem": "判断：组织文化构成、功能、塑造与反功能：让新员工立即改变组织战略。",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": "B",
+      "explanation": "该表述混淆了相关概念。正确理解是：帮助新成员理解并融入组织价值观和行为规范。社会化帮助新员工学习组织规范、角色要求并融入团队。",
+      "tags": [
+        "组织文化构成、功能、塑造与反功能",
+        "判断辨析"
+      ],
+      "difficulty": 2,
+      "source": "原创补充练习｜管理学核心知识点"
+    },
+    {
+      "id": "extra-09-01-s",
+      "chapterId": "ch9",
+      "type": "single",
+      "stem": "领导与管理的关系通常是？",
+      "options": [
+        {
+          "key": "A",
+          "text": "领导是管理的重要职能之一"
+        },
+        {
+          "key": "B",
+          "text": "领导与管理完全相同"
+        },
+        {
+          "key": "C",
+          "text": "管理不需要领导"
+        },
+        {
+          "key": "D",
+          "text": "领导只存在于非正式组织"
+        }
+      ],
+      "answer": "A",
+      "explanation": "领导是管理职能的重要组成部分，侧重影响和引导成员实现目标。",
+      "tags": [
+        "领导权力、特质、行为、权变与路径目标",
+        "新增强化题"
+      ],
+      "difficulty": 2,
+      "source": "原创补充练习｜管理学核心知识点"
+    },
+    {
+      "id": "extra-09-01-j",
+      "chapterId": "ch9",
+      "type": "judge",
+      "stem": "判断：领导权力、特质、行为、权变与路径目标：领导是管理的重要职能之一。",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": "A",
+      "explanation": "领导是管理职能的重要组成部分，侧重影响和引导成员实现目标。",
+      "tags": [
+        "领导权力、特质、行为、权变与路径目标",
+        "判断辨析"
+      ],
+      "difficulty": 2,
+      "source": "原创补充练习｜管理学核心知识点"
+    },
+    {
+      "id": "extra-09-02-s",
+      "chapterId": "ch9",
+      "type": "single",
+      "stem": "职位权力主要来源于？",
+      "options": [
+        {
+          "key": "A",
+          "text": "组织正式职位赋予的权力"
+        },
+        {
+          "key": "B",
+          "text": "个人专业知识"
+        },
+        {
+          "key": "C",
+          "text": "人格魅力"
+        },
+        {
+          "key": "D",
+          "text": "下属自愿追随"
+        }
+      ],
+      "answer": "A",
+      "explanation": "职位权力来自组织正式授权，包括法定、奖赏和强制权力等。",
+      "tags": [
+        "领导权力、特质、行为、权变与路径目标",
+        "新增强化题"
+      ],
+      "difficulty": 2,
+      "source": "原创补充练习｜管理学核心知识点"
+    },
+    {
+      "id": "extra-09-02-j",
+      "chapterId": "ch9",
+      "type": "judge",
+      "stem": "判断：领导权力、特质、行为、权变与路径目标：个人专业知识。",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": "B",
+      "explanation": "该表述混淆了相关概念。正确理解是：组织正式职位赋予的权力。职位权力来自组织正式授权，包括法定、奖赏和强制权力等。",
+      "tags": [
+        "领导权力、特质、行为、权变与路径目标",
+        "判断辨析"
+      ],
+      "difficulty": 2,
+      "source": "原创补充练习｜管理学核心知识点"
+    },
+    {
+      "id": "extra-09-03-s",
+      "chapterId": "ch9",
+      "type": "single",
+      "stem": "专家权的基础是？",
+      "options": [
+        {
+          "key": "A",
+          "text": "专业知识和技能"
+        },
+        {
+          "key": "B",
+          "text": "正式职位等级"
+        },
+        {
+          "key": "C",
+          "text": "惩罚能力"
+        },
+        {
+          "key": "D",
+          "text": "资源占有数量"
+        }
+      ],
+      "answer": "A",
+      "explanation": "专家权源于被影响者对领导者专业知识和能力的认可。",
+      "tags": [
+        "领导权力、特质、行为、权变与路径目标",
+        "新增强化题"
+      ],
+      "difficulty": 2,
+      "source": "原创补充练习｜管理学核心知识点"
+    },
+    {
+      "id": "extra-09-03-j",
+      "chapterId": "ch9",
+      "type": "judge",
+      "stem": "判断：领导权力、特质、行为、权变与路径目标：专业知识和技能。",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": "A",
+      "explanation": "专家权源于被影响者对领导者专业知识和能力的认可。",
+      "tags": [
+        "领导权力、特质、行为、权变与路径目标",
+        "判断辨析"
+      ],
+      "difficulty": 2,
+      "source": "原创补充练习｜管理学核心知识点"
+    },
+    {
+      "id": "extra-09-04-s",
+      "chapterId": "ch9",
+      "type": "single",
+      "stem": "民主型领导通常强调？",
+      "options": [
+        {
+          "key": "A",
+          "text": "鼓励参与和共同讨论"
+        },
+        {
+          "key": "B",
+          "text": "所有决策由领导独断"
+        },
+        {
+          "key": "C",
+          "text": "完全放任不管"
+        },
+        {
+          "key": "D",
+          "text": "禁止员工表达意见"
+        }
+      ],
+      "answer": "A",
+      "explanation": "民主型领导鼓励成员参与决策并重视意见沟通。",
+      "tags": [
+        "领导权力、特质、行为、权变与路径目标",
+        "新增强化题"
+      ],
+      "difficulty": 2,
+      "source": "原创补充练习｜管理学核心知识点"
+    },
+    {
+      "id": "extra-09-04-j",
+      "chapterId": "ch9",
+      "type": "judge",
+      "stem": "判断：领导权力、特质、行为、权变与路径目标：所有决策由领导独断。",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": "B",
+      "explanation": "该表述混淆了相关概念。正确理解是：鼓励参与和共同讨论。民主型领导鼓励成员参与决策并重视意见沟通。",
+      "tags": [
+        "领导权力、特质、行为、权变与路径目标",
+        "判断辨析"
+      ],
+      "difficulty": 2,
+      "source": "原创补充练习｜管理学核心知识点"
+    },
+    {
+      "id": "extra-09-05-s",
+      "chapterId": "ch9",
+      "type": "single",
+      "stem": "路径—目标理论认为领导者应？",
+      "options": [
+        {
+          "key": "A",
+          "text": "帮助下属明确目标并清除实现目标的障碍"
+        },
+        {
+          "key": "B",
+          "text": "只关注自身权力"
+        },
+        {
+          "key": "C",
+          "text": "对所有员工采用完全相同方式"
+        },
+        {
+          "key": "D",
+          "text": "取消工作支持"
+        }
+      ],
+      "answer": "A",
+      "explanation": "路径—目标理论强调领导行为应帮助下属明确路径、获得支持并达成目标。",
+      "tags": [
+        "领导权力、特质、行为、权变与路径目标",
+        "新增强化题"
+      ],
+      "difficulty": 2,
+      "source": "原创补充练习｜管理学核心知识点"
+    },
+    {
+      "id": "extra-09-05-j",
+      "chapterId": "ch9",
+      "type": "judge",
+      "stem": "判断：领导权力、特质、行为、权变与路径目标：帮助下属明确目标并清除实现目标的障碍。",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": "A",
+      "explanation": "路径—目标理论强调领导行为应帮助下属明确路径、获得支持并达成目标。",
+      "tags": [
+        "领导权力、特质、行为、权变与路径目标",
+        "判断辨析"
+      ],
+      "difficulty": 2,
+      "source": "原创补充练习｜管理学核心知识点"
+    },
+    {
+      "id": "extra-09-06-s",
+      "chapterId": "ch9",
+      "type": "single",
+      "stem": "情境领导理论强调领导方式应考虑？",
+      "options": [
+        {
+          "key": "A",
+          "text": "下属的能力和意愿等成熟程度因素"
+        },
+        {
+          "key": "B",
+          "text": "领导者年龄"
+        },
+        {
+          "key": "C",
+          "text": "企业成立年份"
+        },
+        {
+          "key": "D",
+          "text": "办公室面积"
+        }
+      ],
+      "answer": "A",
+      "explanation": "情境领导强调根据下属能力、意愿或准备度调整指导与支持方式。",
+      "tags": [
+        "领导权力、特质、行为、权变与路径目标",
+        "新增强化题"
+      ],
+      "difficulty": 2,
+      "source": "原创补充练习｜管理学核心知识点"
+    },
+    {
+      "id": "extra-09-06-j",
+      "chapterId": "ch9",
+      "type": "judge",
+      "stem": "判断：领导权力、特质、行为、权变与路径目标：领导者年龄。",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": "B",
+      "explanation": "该表述混淆了相关概念。正确理解是：下属的能力和意愿等成熟程度因素。情境领导强调根据下属能力、意愿或准备度调整指导与支持方式。",
+      "tags": [
+        "领导权力、特质、行为、权变与路径目标",
+        "判断辨析"
+      ],
+      "difficulty": 2,
+      "source": "原创补充练习｜管理学核心知识点"
+    },
+    {
+      "id": "extra-09-07-s",
+      "chapterId": "ch9",
+      "type": "single",
+      "stem": "变革型领导更强调？",
+      "options": [
+        {
+          "key": "A",
+          "text": "塑造愿景、激发员工超越个人利益"
+        },
+        {
+          "key": "B",
+          "text": "只依赖奖惩交换"
+        },
+        {
+          "key": "C",
+          "text": "维持现状不作改变"
+        },
+        {
+          "key": "D",
+          "text": "只关注短期监督"
+        }
+      ],
+      "answer": "A",
+      "explanation": "变革型领导通过愿景、激励和个性化关怀促进深层变化。",
+      "tags": [
+        "领导权力、特质、行为、权变与路径目标",
+        "新增强化题"
+      ],
+      "difficulty": 2,
+      "source": "原创补充练习｜管理学核心知识点"
+    },
+    {
+      "id": "extra-09-07-j",
+      "chapterId": "ch9",
+      "type": "judge",
+      "stem": "判断：领导权力、特质、行为、权变与路径目标：塑造愿景、激发员工超越个人利益。",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": "A",
+      "explanation": "变革型领导通过愿景、激励和个性化关怀促进深层变化。",
+      "tags": [
+        "领导权力、特质、行为、权变与路径目标",
+        "判断辨析"
+      ],
+      "difficulty": 2,
+      "source": "原创补充练习｜管理学核心知识点"
+    },
+    {
+      "id": "extra-09-08-s",
+      "chapterId": "ch9",
+      "type": "single",
+      "stem": "领导效能通常受到什么影响？",
+      "options": [
+        {
+          "key": "A",
+          "text": "领导者、被领导者和环境情境"
+        },
+        {
+          "key": "B",
+          "text": "只有领导者性格"
+        },
+        {
+          "key": "C",
+          "text": "只有组织规模"
+        },
+        {
+          "key": "D",
+          "text": "只有薪酬水平"
+        }
+      ],
+      "answer": "A",
+      "explanation": "领导效果是领导者特征、下属特点和具体情境共同作用的结果。",
+      "tags": [
+        "领导权力、特质、行为、权变与路径目标",
+        "新增强化题"
+      ],
+      "difficulty": 2,
+      "source": "原创补充练习｜管理学核心知识点"
+    },
+    {
+      "id": "extra-09-08-j",
+      "chapterId": "ch9",
+      "type": "judge",
+      "stem": "判断：领导权力、特质、行为、权变与路径目标：只有领导者性格。",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": "B",
+      "explanation": "该表述混淆了相关概念。正确理解是：领导者、被领导者和环境情境。领导效果是领导者特征、下属特点和具体情境共同作用的结果。",
+      "tags": [
+        "领导权力、特质、行为、权变与路径目标",
+        "判断辨析"
+      ],
+      "difficulty": 2,
+      "source": "原创补充练习｜管理学核心知识点"
+    },
+    {
+      "id": "extra-10-01-s",
+      "chapterId": "ch10",
+      "type": "single",
+      "stem": "马斯洛需要层次理论中较低层次需要是？",
+      "options": [
+        {
+          "key": "A",
+          "text": "生理需要"
+        },
+        {
+          "key": "B",
+          "text": "尊重需要"
+        },
+        {
+          "key": "C",
+          "text": "自我实现需要"
+        },
+        {
+          "key": "D",
+          "text": "求知需要"
+        }
+      ],
+      "answer": "A",
+      "explanation": "马斯洛经典层次由生理、安全、社交、尊重到自我实现逐步上升。",
+      "tags": [
+        "需要层次、双因素、期望、公平、强化理论",
+        "新增强化题"
+      ],
+      "difficulty": 2,
+      "source": "原创补充练习｜管理学核心知识点"
+    },
+    {
+      "id": "extra-10-01-j",
+      "chapterId": "ch10",
+      "type": "judge",
+      "stem": "判断：需要层次、双因素、期望、公平、强化理论：生理需要。",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": "A",
+      "explanation": "马斯洛经典层次由生理、安全、社交、尊重到自我实现逐步上升。",
+      "tags": [
+        "需要层次、双因素、期望、公平、强化理论",
+        "判断辨析"
+      ],
+      "difficulty": 2,
+      "source": "原创补充练习｜管理学核心知识点"
+    },
+    {
+      "id": "extra-10-02-s",
+      "chapterId": "ch10",
+      "type": "single",
+      "stem": "赫茨伯格双因素理论中的保健因素主要作用是？",
+      "options": [
+        {
+          "key": "A",
+          "text": "防止员工产生不满"
+        },
+        {
+          "key": "B",
+          "text": "必然带来高度满意"
+        },
+        {
+          "key": "C",
+          "text": "直接等同于成就感"
+        },
+        {
+          "key": "D",
+          "text": "完全替代激励因素"
+        }
+      ],
+      "answer": "A",
+      "explanation": "工资、工作条件和人际关系等保健因素不足会引起不满，改善不一定带来强烈激励。",
+      "tags": [
+        "需要层次、双因素、期望、公平、强化理论",
+        "新增强化题"
+      ],
+      "difficulty": 2,
+      "source": "原创补充练习｜管理学核心知识点"
+    },
+    {
+      "id": "extra-10-02-j",
+      "chapterId": "ch10",
+      "type": "judge",
+      "stem": "判断：需要层次、双因素、期望、公平、强化理论：必然带来高度满意。",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": "B",
+      "explanation": "该表述混淆了相关概念。正确理解是：防止员工产生不满。工资、工作条件和人际关系等保健因素不足会引起不满，改善不一定带来强烈激励。",
+      "tags": [
+        "需要层次、双因素、期望、公平、强化理论",
+        "判断辨析"
+      ],
+      "difficulty": 2,
+      "source": "原创补充练习｜管理学核心知识点"
+    },
+    {
+      "id": "extra-10-03-s",
+      "chapterId": "ch10",
+      "type": "single",
+      "stem": "双因素理论中的激励因素通常包括？",
+      "options": [
+        {
+          "key": "A",
+          "text": "成就、认可和成长"
+        },
+        {
+          "key": "B",
+          "text": "公司政策和工作条件"
+        },
+        {
+          "key": "C",
+          "text": "人际关系和工资"
+        },
+        {
+          "key": "D",
+          "text": "工作安全和福利"
+        }
+      ],
+      "answer": "A",
+      "explanation": "成就、认可、工作本身、责任和成长等属于激励因素。",
+      "tags": [
+        "需要层次、双因素、期望、公平、强化理论",
+        "新增强化题"
+      ],
+      "difficulty": 2,
+      "source": "原创补充练习｜管理学核心知识点"
+    },
+    {
+      "id": "extra-10-03-j",
+      "chapterId": "ch10",
+      "type": "judge",
+      "stem": "判断：需要层次、双因素、期望、公平、强化理论：成就、认可和成长。",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": "A",
+      "explanation": "成就、认可、工作本身、责任和成长等属于激励因素。",
+      "tags": [
+        "需要层次、双因素、期望、公平、强化理论",
+        "判断辨析"
+      ],
+      "difficulty": 2,
+      "source": "原创补充练习｜管理学核心知识点"
+    },
+    {
+      "id": "extra-10-04-s",
+      "chapterId": "ch10",
+      "type": "single",
+      "stem": "期望理论中的激励力量通常取决于？",
+      "options": [
+        {
+          "key": "A",
+          "text": "期望值、工具性和效价"
+        },
+        {
+          "key": "B",
+          "text": "职位、年龄和工龄"
+        },
+        {
+          "key": "C",
+          "text": "工资、制度和文化"
+        },
+        {
+          "key": "D",
+          "text": "能力、性格和学历"
+        }
+      ],
+      "answer": "A",
+      "explanation": "期望理论强调努力—绩效、绩效—结果联系及结果吸引力。",
+      "tags": [
+        "需要层次、双因素、期望、公平、强化理论",
+        "新增强化题"
+      ],
+      "difficulty": 2,
+      "source": "原创补充练习｜管理学核心知识点"
+    },
+    {
+      "id": "extra-10-04-j",
+      "chapterId": "ch10",
+      "type": "judge",
+      "stem": "判断：需要层次、双因素、期望、公平、强化理论：职位、年龄和工龄。",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": "B",
+      "explanation": "该表述混淆了相关概念。正确理解是：期望值、工具性和效价。期望理论强调努力—绩效、绩效—结果联系及结果吸引力。",
+      "tags": [
+        "需要层次、双因素、期望、公平、强化理论",
+        "判断辨析"
+      ],
+      "difficulty": 2,
+      "source": "原创补充练习｜管理学核心知识点"
+    },
+    {
+      "id": "extra-10-05-s",
+      "chapterId": "ch10",
+      "type": "single",
+      "stem": "公平理论主要关注员工对什么的比较？",
+      "options": [
+        {
+          "key": "A",
+          "text": "投入产出比及参照对象"
+        },
+        {
+          "key": "B",
+          "text": "组织规模"
+        },
+        {
+          "key": "C",
+          "text": "产品价格"
+        },
+        {
+          "key": "D",
+          "text": "领导任期"
+        }
+      ],
+      "answer": "A",
+      "explanation": "员工会比较自身投入产出比与他人或参照标准，形成公平感。",
+      "tags": [
+        "需要层次、双因素、期望、公平、强化理论",
+        "新增强化题"
+      ],
+      "difficulty": 2,
+      "source": "原创补充练习｜管理学核心知识点"
+    },
+    {
+      "id": "extra-10-05-j",
+      "chapterId": "ch10",
+      "type": "judge",
+      "stem": "判断：需要层次、双因素、期望、公平、强化理论：投入产出比及参照对象。",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": "A",
+      "explanation": "员工会比较自身投入产出比与他人或参照标准，形成公平感。",
+      "tags": [
+        "需要层次、双因素、期望、公平、强化理论",
+        "判断辨析"
+      ],
+      "difficulty": 2,
+      "source": "原创补充练习｜管理学核心知识点"
+    },
+    {
+      "id": "extra-10-06-s",
+      "chapterId": "ch10",
+      "type": "single",
+      "stem": "强化理论强调通过什么影响行为？",
+      "options": [
+        {
+          "key": "A",
+          "text": "行为后果"
+        },
+        {
+          "key": "B",
+          "text": "员工人格类型"
+        },
+        {
+          "key": "C",
+          "text": "组织历史"
+        },
+        {
+          "key": "D",
+          "text": "市场份额"
+        }
+      ],
+      "answer": "A",
+      "explanation": "强化理论认为行为后果会影响行为再次发生的可能性。",
+      "tags": [
+        "需要层次、双因素、期望、公平、强化理论",
+        "新增强化题"
+      ],
+      "difficulty": 2,
+      "source": "原创补充练习｜管理学核心知识点"
+    },
+    {
+      "id": "extra-10-06-j",
+      "chapterId": "ch10",
+      "type": "judge",
+      "stem": "判断：需要层次、双因素、期望、公平、强化理论：员工人格类型。",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": "B",
+      "explanation": "该表述混淆了相关概念。正确理解是：行为后果。强化理论认为行为后果会影响行为再次发生的可能性。",
+      "tags": [
+        "需要层次、双因素、期望、公平、强化理论",
+        "判断辨析"
+      ],
+      "difficulty": 2,
+      "source": "原创补充练习｜管理学核心知识点"
+    },
+    {
+      "id": "extra-10-07-s",
+      "chapterId": "ch10",
+      "type": "single",
+      "stem": "正强化是指？",
+      "options": [
+        {
+          "key": "A",
+          "text": "行为后给予有利结果以增加行为发生概率"
+        },
+        {
+          "key": "B",
+          "text": "行为后撤去有利结果"
+        },
+        {
+          "key": "C",
+          "text": "给予惩罚以减少行为"
+        },
+        {
+          "key": "D",
+          "text": "对行为不作任何反应"
+        }
+      ],
+      "answer": "A",
+      "explanation": "正强化是在行为后提供积极刺激，从而增强该行为。",
+      "tags": [
+        "需要层次、双因素、期望、公平、强化理论",
+        "新增强化题"
+      ],
+      "difficulty": 2,
+      "source": "原创补充练习｜管理学核心知识点"
+    },
+    {
+      "id": "extra-10-07-j",
+      "chapterId": "ch10",
+      "type": "judge",
+      "stem": "判断：需要层次、双因素、期望、公平、强化理论：行为后给予有利结果以增加行为发生概率。",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": "A",
+      "explanation": "正强化是在行为后提供积极刺激，从而增强该行为。",
+      "tags": [
+        "需要层次、双因素、期望、公平、强化理论",
+        "判断辨析"
+      ],
+      "difficulty": 2,
+      "source": "原创补充练习｜管理学核心知识点"
+    },
+    {
+      "id": "extra-10-08-s",
+      "chapterId": "ch10",
+      "type": "single",
+      "stem": "内在激励更可能来自？",
+      "options": [
+        {
+          "key": "A",
+          "text": "工作本身的意义和成就感"
+        },
+        {
+          "key": "B",
+          "text": "单纯外部奖金"
+        },
+        {
+          "key": "C",
+          "text": "惩罚威胁"
+        },
+        {
+          "key": "D",
+          "text": "考勤扣款"
+        }
+      ],
+      "answer": "A",
+      "explanation": "内在激励来自工作本身带来的兴趣、意义、自主和成就体验。",
+      "tags": [
+        "需要层次、双因素、期望、公平、强化理论",
+        "新增强化题"
+      ],
+      "difficulty": 2,
+      "source": "原创补充练习｜管理学核心知识点"
+    },
+    {
+      "id": "extra-10-08-j",
+      "chapterId": "ch10",
+      "type": "judge",
+      "stem": "判断：需要层次、双因素、期望、公平、强化理论：单纯外部奖金。",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": "B",
+      "explanation": "该表述混淆了相关概念。正确理解是：工作本身的意义和成就感。内在激励来自工作本身带来的兴趣、意义、自主和成就体验。",
+      "tags": [
+        "需要层次、双因素、期望、公平、强化理论",
+        "判断辨析"
+      ],
+      "difficulty": 2,
+      "source": "原创补充练习｜管理学核心知识点"
+    },
+    {
+      "id": "extra-11-01-s",
+      "chapterId": "ch11",
+      "type": "single",
+      "stem": "沟通过程的基本要素不包括？",
+      "options": [
+        {
+          "key": "A",
+          "text": "生产设备"
+        },
+        {
+          "key": "B",
+          "text": "发送者"
+        },
+        {
+          "key": "C",
+          "text": "信息"
+        },
+        {
+          "key": "D",
+          "text": "接收者"
+        }
+      ],
+      "answer": "A",
+      "explanation": "沟通通常涉及发送者、编码、信息、渠道、接收者、解码和反馈等。",
+      "tags": [
+        "沟通过程、渠道、障碍与冲突管理",
+        "新增强化题"
+      ],
+      "difficulty": 2,
+      "source": "原创补充练习｜管理学核心知识点"
+    },
+    {
+      "id": "extra-11-01-j",
+      "chapterId": "ch11",
+      "type": "judge",
+      "stem": "判断：沟通过程、渠道、障碍与冲突管理：生产设备。",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": "A",
+      "explanation": "沟通通常涉及发送者、编码、信息、渠道、接收者、解码和反馈等。",
+      "tags": [
+        "沟通过程、渠道、障碍与冲突管理",
+        "判断辨析"
+      ],
+      "difficulty": 2,
+      "source": "原创补充练习｜管理学核心知识点"
+    },
+    {
+      "id": "extra-11-02-s",
+      "chapterId": "ch11",
+      "type": "single",
+      "stem": "反馈在沟通中的主要作用是？",
+      "options": [
+        {
+          "key": "A",
+          "text": "确认信息是否被理解"
+        },
+        {
+          "key": "B",
+          "text": "增加信息噪声"
+        },
+        {
+          "key": "C",
+          "text": "替代信息发送"
+        },
+        {
+          "key": "D",
+          "text": "阻止双向交流"
+        }
+      ],
+      "answer": "A",
+      "explanation": "反馈帮助发送者了解接收者是否正确理解信息。",
+      "tags": [
+        "沟通过程、渠道、障碍与冲突管理",
+        "新增强化题"
+      ],
+      "difficulty": 2,
+      "source": "原创补充练习｜管理学核心知识点"
+    },
+    {
+      "id": "extra-11-02-j",
+      "chapterId": "ch11",
+      "type": "judge",
+      "stem": "判断：沟通过程、渠道、障碍与冲突管理：增加信息噪声。",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": "B",
+      "explanation": "该表述混淆了相关概念。正确理解是：确认信息是否被理解。反馈帮助发送者了解接收者是否正确理解信息。",
+      "tags": [
+        "沟通过程、渠道、障碍与冲突管理",
+        "判断辨析"
+      ],
+      "difficulty": 2,
+      "source": "原创补充练习｜管理学核心知识点"
+    },
+    {
+      "id": "extra-11-03-s",
+      "chapterId": "ch11",
+      "type": "single",
+      "stem": "正式沟通通常依托？",
+      "options": [
+        {
+          "key": "A",
+          "text": "组织规定的层级和渠道"
+        },
+        {
+          "key": "B",
+          "text": "员工私人社交关系"
+        },
+        {
+          "key": "C",
+          "text": "偶然闲聊"
+        },
+        {
+          "key": "D",
+          "text": "非正式兴趣小组"
+        }
+      ],
+      "answer": "A",
+      "explanation": "正式沟通按照组织结构和制度规定的渠道进行。",
+      "tags": [
+        "沟通过程、渠道、障碍与冲突管理",
+        "新增强化题"
+      ],
+      "difficulty": 2,
+      "source": "原创补充练习｜管理学核心知识点"
+    },
+    {
+      "id": "extra-11-03-j",
+      "chapterId": "ch11",
+      "type": "judge",
+      "stem": "判断：沟通过程、渠道、障碍与冲突管理：组织规定的层级和渠道。",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": "A",
+      "explanation": "正式沟通按照组织结构和制度规定的渠道进行。",
+      "tags": [
+        "沟通过程、渠道、障碍与冲突管理",
+        "判断辨析"
+      ],
+      "difficulty": 2,
+      "source": "原创补充练习｜管理学核心知识点"
+    },
+    {
+      "id": "extra-11-04-s",
+      "chapterId": "ch11",
+      "type": "single",
+      "stem": "非正式沟通的特点之一是？",
+      "options": [
+        {
+          "key": "A",
+          "text": "传播较灵活但信息准确性可能不稳定"
+        },
+        {
+          "key": "B",
+          "text": "完全受正式制度控制"
+        },
+        {
+          "key": "C",
+          "text": "只允许纵向传递"
+        },
+        {
+          "key": "D",
+          "text": "信息必然真实"
+        }
+      ],
+      "answer": "A",
+      "explanation": "非正式沟通灵活迅速，但可能出现失真和谣言。",
+      "tags": [
+        "沟通过程、渠道、障碍与冲突管理",
+        "新增强化题"
+      ],
+      "difficulty": 2,
+      "source": "原创补充练习｜管理学核心知识点"
+    },
+    {
+      "id": "extra-11-04-j",
+      "chapterId": "ch11",
+      "type": "judge",
+      "stem": "判断：沟通过程、渠道、障碍与冲突管理：完全受正式制度控制。",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": "B",
+      "explanation": "该表述混淆了相关概念。正确理解是：传播较灵活但信息准确性可能不稳定。非正式沟通灵活迅速，但可能出现失真和谣言。",
+      "tags": [
+        "沟通过程、渠道、障碍与冲突管理",
+        "判断辨析"
+      ],
+      "difficulty": 2,
+      "source": "原创补充练习｜管理学核心知识点"
+    },
+    {
+      "id": "extra-11-05-s",
+      "chapterId": "ch11",
+      "type": "single",
+      "stem": "沟通中的语义障碍主要来自？",
+      "options": [
+        {
+          "key": "A",
+          "text": "词语理解和表达含义差异"
+        },
+        {
+          "key": "B",
+          "text": "网络带宽不足"
+        },
+        {
+          "key": "C",
+          "text": "组织规模过小"
+        },
+        {
+          "key": "D",
+          "text": "办公地点相同"
+        }
+      ],
+      "answer": "A",
+      "explanation": "同一词语可能因背景、经验不同而被赋予不同含义。",
+      "tags": [
+        "沟通过程、渠道、障碍与冲突管理",
+        "新增强化题"
+      ],
+      "difficulty": 2,
+      "source": "原创补充练习｜管理学核心知识点"
+    },
+    {
+      "id": "extra-11-05-j",
+      "chapterId": "ch11",
+      "type": "judge",
+      "stem": "判断：沟通过程、渠道、障碍与冲突管理：词语理解和表达含义差异。",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": "A",
+      "explanation": "同一词语可能因背景、经验不同而被赋予不同含义。",
+      "tags": [
+        "沟通过程、渠道、障碍与冲突管理",
+        "判断辨析"
+      ],
+      "difficulty": 2,
+      "source": "原创补充练习｜管理学核心知识点"
+    },
+    {
+      "id": "extra-11-06-s",
+      "chapterId": "ch11",
+      "type": "single",
+      "stem": "横向沟通主要发生在？",
+      "options": [
+        {
+          "key": "A",
+          "text": "同一层级或相近层级部门之间"
+        },
+        {
+          "key": "B",
+          "text": "组织最高层与基层之间"
+        },
+        {
+          "key": "C",
+          "text": "组织与政府之间"
+        },
+        {
+          "key": "D",
+          "text": "企业与顾客之间"
+        }
+      ],
+      "answer": "A",
+      "explanation": "横向沟通有助于同级部门协调任务和共享信息。",
+      "tags": [
+        "沟通过程、渠道、障碍与冲突管理",
+        "新增强化题"
+      ],
+      "difficulty": 2,
+      "source": "原创补充练习｜管理学核心知识点"
+    },
+    {
+      "id": "extra-11-06-j",
+      "chapterId": "ch11",
+      "type": "judge",
+      "stem": "判断：沟通过程、渠道、障碍与冲突管理：组织最高层与基层之间。",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": "B",
+      "explanation": "该表述混淆了相关概念。正确理解是：同一层级或相近层级部门之间。横向沟通有助于同级部门协调任务和共享信息。",
+      "tags": [
+        "沟通过程、渠道、障碍与冲突管理",
+        "判断辨析"
+      ],
+      "difficulty": 2,
+      "source": "原创补充练习｜管理学核心知识点"
+    },
+    {
+      "id": "extra-11-07-s",
+      "chapterId": "ch11",
+      "type": "single",
+      "stem": "建设性冲突可能带来的作用是？",
+      "options": [
+        {
+          "key": "A",
+          "text": "暴露问题并促进方案改进"
+        },
+        {
+          "key": "B",
+          "text": "必然破坏组织合作"
+        },
+        {
+          "key": "C",
+          "text": "使沟通完全中断"
+        },
+        {
+          "key": "D",
+          "text": "一定降低绩效"
+        }
+      ],
+      "answer": "A",
+      "explanation": "适度、围绕任务的冲突可能激发讨论并改善决策质量。",
+      "tags": [
+        "沟通过程、渠道、障碍与冲突管理",
+        "新增强化题"
+      ],
+      "difficulty": 2,
+      "source": "原创补充练习｜管理学核心知识点"
+    },
+    {
+      "id": "extra-11-07-j",
+      "chapterId": "ch11",
+      "type": "judge",
+      "stem": "判断：沟通过程、渠道、障碍与冲突管理：暴露问题并促进方案改进。",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": "A",
+      "explanation": "适度、围绕任务的冲突可能激发讨论并改善决策质量。",
+      "tags": [
+        "沟通过程、渠道、障碍与冲突管理",
+        "判断辨析"
+      ],
+      "difficulty": 2,
+      "source": "原创补充练习｜管理学核心知识点"
+    },
+    {
+      "id": "extra-11-08-s",
+      "chapterId": "ch11",
+      "type": "single",
+      "stem": "处理冲突时，合作策略强调？",
+      "options": [
+        {
+          "key": "A",
+          "text": "兼顾双方重要利益并共同寻找解决方案"
+        },
+        {
+          "key": "B",
+          "text": "一方强制另一方接受"
+        },
+        {
+          "key": "C",
+          "text": "双方都放弃需求"
+        },
+        {
+          "key": "D",
+          "text": "暂时回避所有问题"
+        }
+      ],
+      "answer": "A",
+      "explanation": "合作策略重视双方利益，通过沟通寻找双赢方案。",
+      "tags": [
+        "沟通过程、渠道、障碍与冲突管理",
+        "新增强化题"
+      ],
+      "difficulty": 2,
+      "source": "原创补充练习｜管理学核心知识点"
+    },
+    {
+      "id": "extra-11-08-j",
+      "chapterId": "ch11",
+      "type": "judge",
+      "stem": "判断：沟通过程、渠道、障碍与冲突管理：一方强制另一方接受。",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": "B",
+      "explanation": "该表述混淆了相关概念。正确理解是：兼顾双方重要利益并共同寻找解决方案。合作策略重视双方利益，通过沟通寻找双赢方案。",
+      "tags": [
+        "沟通过程、渠道、障碍与冲突管理",
+        "判断辨析"
+      ],
+      "difficulty": 2,
+      "source": "原创补充练习｜管理学核心知识点"
+    },
+    {
+      "id": "extra-12-01-s",
+      "chapterId": "ch12",
+      "type": "single",
+      "stem": "控制工作的主要目的在于？",
+      "options": [
+        {
+          "key": "A",
+          "text": "确保实际活动与计划目标相一致"
+        },
+        {
+          "key": "B",
+          "text": "取代计划工作"
+        },
+        {
+          "key": "C",
+          "text": "增加管理层级"
+        },
+        {
+          "key": "D",
+          "text": "消除所有不确定性"
+        }
+      ],
+      "answer": "A",
+      "explanation": "控制通过衡量和纠偏，保障组织活动按目标推进。",
+      "tags": [
+        "控制原则、前馈同期反馈及控制过程",
+        "新增强化题"
+      ],
+      "difficulty": 2,
+      "source": "原创补充练习｜管理学核心知识点"
+    },
+    {
+      "id": "extra-12-01-j",
+      "chapterId": "ch12",
+      "type": "judge",
+      "stem": "判断：控制原则、前馈同期反馈及控制过程：确保实际活动与计划目标相一致。",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": "A",
+      "explanation": "控制通过衡量和纠偏，保障组织活动按目标推进。",
+      "tags": [
+        "控制原则、前馈同期反馈及控制过程",
+        "判断辨析"
+      ],
+      "difficulty": 2,
+      "source": "原创补充练习｜管理学核心知识点"
+    },
+    {
+      "id": "extra-12-02-s",
+      "chapterId": "ch12",
+      "type": "single",
+      "stem": "前馈控制发生在？",
+      "options": [
+        {
+          "key": "A",
+          "text": "活动开始之前"
+        },
+        {
+          "key": "B",
+          "text": "活动进行过程中"
+        },
+        {
+          "key": "C",
+          "text": "活动结束之后"
+        },
+        {
+          "key": "D",
+          "text": "绩效评价之后"
+        }
+      ],
+      "answer": "A",
+      "explanation": "前馈控制事先识别风险并采取预防措施。",
+      "tags": [
+        "控制原则、前馈同期反馈及控制过程",
+        "新增强化题"
+      ],
+      "difficulty": 2,
+      "source": "原创补充练习｜管理学核心知识点"
+    },
+    {
+      "id": "extra-12-02-j",
+      "chapterId": "ch12",
+      "type": "judge",
+      "stem": "判断：控制原则、前馈同期反馈及控制过程：活动进行过程中。",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": "B",
+      "explanation": "该表述混淆了相关概念。正确理解是：活动开始之前。前馈控制事先识别风险并采取预防措施。",
+      "tags": [
+        "控制原则、前馈同期反馈及控制过程",
+        "判断辨析"
+      ],
+      "difficulty": 2,
+      "source": "原创补充练习｜管理学核心知识点"
+    },
+    {
+      "id": "extra-12-03-s",
+      "chapterId": "ch12",
+      "type": "single",
+      "stem": "同期控制发生在？",
+      "options": [
+        {
+          "key": "A",
+          "text": "工作活动进行过程中"
+        },
+        {
+          "key": "B",
+          "text": "工作开始之前"
+        },
+        {
+          "key": "C",
+          "text": "工作全部结束后"
+        },
+        {
+          "key": "D",
+          "text": "年度总结时"
+        }
+      ],
+      "answer": "A",
+      "explanation": "同期控制在活动进行过程中及时监测并纠正偏差。",
+      "tags": [
+        "控制原则、前馈同期反馈及控制过程",
+        "新增强化题"
+      ],
+      "difficulty": 2,
+      "source": "原创补充练习｜管理学核心知识点"
+    },
+    {
+      "id": "extra-12-03-j",
+      "chapterId": "ch12",
+      "type": "judge",
+      "stem": "判断：控制原则、前馈同期反馈及控制过程：工作活动进行过程中。",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": "A",
+      "explanation": "同期控制在活动进行过程中及时监测并纠正偏差。",
+      "tags": [
+        "控制原则、前馈同期反馈及控制过程",
+        "判断辨析"
+      ],
+      "difficulty": 2,
+      "source": "原创补充练习｜管理学核心知识点"
+    },
+    {
+      "id": "extra-12-04-s",
+      "chapterId": "ch12",
+      "type": "single",
+      "stem": "反馈控制主要依据？",
+      "options": [
+        {
+          "key": "A",
+          "text": "已经发生的工作结果"
+        },
+        {
+          "key": "B",
+          "text": "未来预测信息"
+        },
+        {
+          "key": "C",
+          "text": "尚未开始的活动"
+        },
+        {
+          "key": "D",
+          "text": "员工个人愿望"
+        }
+      ],
+      "answer": "A",
+      "explanation": "反馈控制通过事后结果评价，为后续改进提供依据。",
+      "tags": [
+        "控制原则、前馈同期反馈及控制过程",
+        "新增强化题"
+      ],
+      "difficulty": 2,
+      "source": "原创补充练习｜管理学核心知识点"
+    },
+    {
+      "id": "extra-12-04-j",
+      "chapterId": "ch12",
+      "type": "judge",
+      "stem": "判断：控制原则、前馈同期反馈及控制过程：未来预测信息。",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": "B",
+      "explanation": "该表述混淆了相关概念。正确理解是：已经发生的工作结果。反馈控制通过事后结果评价，为后续改进提供依据。",
+      "tags": [
+        "控制原则、前馈同期反馈及控制过程",
+        "判断辨析"
+      ],
+      "difficulty": 2,
+      "source": "原创补充练习｜管理学核心知识点"
+    },
+    {
+      "id": "extra-12-05-s",
+      "chapterId": "ch12",
+      "type": "single",
+      "stem": "控制过程通常包括？",
+      "options": [
+        {
+          "key": "A",
+          "text": "制定标准、衡量绩效、纠正偏差"
+        },
+        {
+          "key": "B",
+          "text": "确定愿景、招聘、培训"
+        },
+        {
+          "key": "C",
+          "text": "授权、激励、沟通"
+        },
+        {
+          "key": "D",
+          "text": "预测、营销、定价"
+        }
+      ],
+      "answer": "A",
+      "explanation": "控制基本过程是确立标准、衡量实际绩效并采取纠偏行动。",
+      "tags": [
+        "控制原则、前馈同期反馈及控制过程",
+        "新增强化题"
+      ],
+      "difficulty": 2,
+      "source": "原创补充练习｜管理学核心知识点"
+    },
+    {
+      "id": "extra-12-05-j",
+      "chapterId": "ch12",
+      "type": "judge",
+      "stem": "判断：控制原则、前馈同期反馈及控制过程：制定标准、衡量绩效、纠正偏差。",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": "A",
+      "explanation": "控制基本过程是确立标准、衡量实际绩效并采取纠偏行动。",
+      "tags": [
+        "控制原则、前馈同期反馈及控制过程",
+        "判断辨析"
+      ],
+      "difficulty": 2,
+      "source": "原创补充练习｜管理学核心知识点"
+    },
+    {
+      "id": "extra-12-06-s",
+      "chapterId": "ch12",
+      "type": "single",
+      "stem": "有效控制标准应具备？",
+      "options": [
+        {
+          "key": "A",
+          "text": "明确、可衡量并与目标相关"
+        },
+        {
+          "key": "B",
+          "text": "模糊且不可验证"
+        },
+        {
+          "key": "C",
+          "text": "越复杂越好"
+        },
+        {
+          "key": "D",
+          "text": "与组织目标无关"
+        }
+      ],
+      "answer": "A",
+      "explanation": "控制标准应清晰、可衡量、现实且能反映目标要求。",
+      "tags": [
+        "控制原则、前馈同期反馈及控制过程",
+        "新增强化题"
+      ],
+      "difficulty": 2,
+      "source": "原创补充练习｜管理学核心知识点"
+    },
+    {
+      "id": "extra-12-06-j",
+      "chapterId": "ch12",
+      "type": "judge",
+      "stem": "判断：控制原则、前馈同期反馈及控制过程：模糊且不可验证。",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": "B",
+      "explanation": "该表述混淆了相关概念。正确理解是：明确、可衡量并与目标相关。控制标准应清晰、可衡量、现实且能反映目标要求。",
+      "tags": [
+        "控制原则、前馈同期反馈及控制过程",
+        "判断辨析"
+      ],
+      "difficulty": 2,
+      "source": "原创补充练习｜管理学核心知识点"
+    },
+    {
+      "id": "extra-12-07-s",
+      "chapterId": "ch12",
+      "type": "single",
+      "stem": "例外管理强调？",
+      "options": [
+        {
+          "key": "A",
+          "text": "重点关注重大偏差"
+        },
+        {
+          "key": "B",
+          "text": "每件小事都由高层审批"
+        },
+        {
+          "key": "C",
+          "text": "取消绩效标准"
+        },
+        {
+          "key": "D",
+          "text": "只检查正常事项"
+        }
+      ],
+      "answer": "A",
+      "explanation": "例外管理把管理注意力集中于重要或超出标准的偏差。",
+      "tags": [
+        "控制原则、前馈同期反馈及控制过程",
+        "新增强化题"
+      ],
+      "difficulty": 2,
+      "source": "原创补充练习｜管理学核心知识点"
+    },
+    {
+      "id": "extra-12-07-j",
+      "chapterId": "ch12",
+      "type": "judge",
+      "stem": "判断：控制原则、前馈同期反馈及控制过程：重点关注重大偏差。",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": "A",
+      "explanation": "例外管理把管理注意力集中于重要或超出标准的偏差。",
+      "tags": [
+        "控制原则、前馈同期反馈及控制过程",
+        "判断辨析"
+      ],
+      "difficulty": 2,
+      "source": "原创补充练习｜管理学核心知识点"
+    },
+    {
+      "id": "extra-12-08-s",
+      "chapterId": "ch12",
+      "type": "single",
+      "stem": "控制的及时性意味着？",
+      "options": [
+        {
+          "key": "A",
+          "text": "信息和纠偏行动应在仍有价值时到达"
+        },
+        {
+          "key": "B",
+          "text": "必须等年度结束"
+        },
+        {
+          "key": "C",
+          "text": "只在事故发生后处理"
+        },
+        {
+          "key": "D",
+          "text": "信息越迟越准确"
+        }
+      ],
+      "answer": "A",
+      "explanation": "及时控制能够减少偏差扩大，提升纠偏效果。",
+      "tags": [
+        "控制原则、前馈同期反馈及控制过程",
+        "新增强化题"
+      ],
+      "difficulty": 2,
+      "source": "原创补充练习｜管理学核心知识点"
+    },
+    {
+      "id": "extra-12-08-j",
+      "chapterId": "ch12",
+      "type": "judge",
+      "stem": "判断：控制原则、前馈同期反馈及控制过程：必须等年度结束。",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": "B",
+      "explanation": "该表述混淆了相关概念。正确理解是：信息和纠偏行动应在仍有价值时到达。及时控制能够减少偏差扩大，提升纠偏效果。",
+      "tags": [
+        "控制原则、前馈同期反馈及控制过程",
+        "判断辨析"
+      ],
+      "difficulty": 2,
+      "source": "原创补充练习｜管理学核心知识点"
+    },
+    {
+      "id": "extra-13-01-s",
+      "chapterId": "ch13",
+      "type": "single",
+      "stem": "层级控制主要依靠？",
+      "options": [
+        {
+          "key": "A",
+          "text": "权威、规则和正式监督"
+        },
+        {
+          "key": "B",
+          "text": "市场价格信号"
+        },
+        {
+          "key": "C",
+          "text": "共同价值观"
+        },
+        {
+          "key": "D",
+          "text": "顾客自发评价"
+        }
+      ],
+      "answer": "A",
+      "explanation": "层级控制依托组织职位权威、制度和监督机制。",
+      "tags": [
+        "层级控制、市场控制、团体控制与质量管理",
+        "新增强化题"
+      ],
+      "difficulty": 2,
+      "source": "原创补充练习｜管理学核心知识点"
+    },
+    {
+      "id": "extra-13-01-j",
+      "chapterId": "ch13",
+      "type": "judge",
+      "stem": "判断：层级控制、市场控制、团体控制与质量管理：权威、规则和正式监督。",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": "A",
+      "explanation": "层级控制依托组织职位权威、制度和监督机制。",
+      "tags": [
+        "层级控制、市场控制、团体控制与质量管理",
+        "判断辨析"
+      ],
+      "difficulty": 2,
+      "source": "原创补充练习｜管理学核心知识点"
+    },
+    {
+      "id": "extra-13-02-s",
+      "chapterId": "ch13",
+      "type": "single",
+      "stem": "市场控制主要依据？",
+      "options": [
+        {
+          "key": "A",
+          "text": "价格、竞争和市场交易机制"
+        },
+        {
+          "key": "B",
+          "text": "行政命令"
+        },
+        {
+          "key": "C",
+          "text": "团队规范"
+        },
+        {
+          "key": "D",
+          "text": "员工情感"
+        }
+      ],
+      "answer": "A",
+      "explanation": "市场控制利用市场价格、竞争和交易关系引导资源配置。",
+      "tags": [
+        "层级控制、市场控制、团体控制与质量管理",
+        "新增强化题"
+      ],
+      "difficulty": 2,
+      "source": "原创补充练习｜管理学核心知识点"
+    },
+    {
+      "id": "extra-13-02-j",
+      "chapterId": "ch13",
+      "type": "judge",
+      "stem": "判断：层级控制、市场控制、团体控制与质量管理：行政命令。",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": "B",
+      "explanation": "该表述混淆了相关概念。正确理解是：价格、竞争和市场交易机制。市场控制利用市场价格、竞争和交易关系引导资源配置。",
+      "tags": [
+        "层级控制、市场控制、团体控制与质量管理",
+        "判断辨析"
+      ],
+      "difficulty": 2,
+      "source": "原创补充练习｜管理学核心知识点"
+    },
+    {
+      "id": "extra-13-03-s",
+      "chapterId": "ch13",
+      "type": "single",
+      "stem": "团体控制主要依靠？",
+      "options": [
+        {
+          "key": "A",
+          "text": "共享价值观和群体规范"
+        },
+        {
+          "key": "B",
+          "text": "正式职位权力"
+        },
+        {
+          "key": "C",
+          "text": "市场价格"
+        },
+        {
+          "key": "D",
+          "text": "外部法律处罚"
+        }
+      ],
+      "answer": "A",
+      "explanation": "团体控制通过组织文化、共同价值观和同伴压力影响行为。",
+      "tags": [
+        "层级控制、市场控制、团体控制与质量管理",
+        "新增强化题"
+      ],
+      "difficulty": 2,
+      "source": "原创补充练习｜管理学核心知识点"
+    },
+    {
+      "id": "extra-13-03-j",
+      "chapterId": "ch13",
+      "type": "judge",
+      "stem": "判断：层级控制、市场控制、团体控制与质量管理：共享价值观和群体规范。",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": "A",
+      "explanation": "团体控制通过组织文化、共同价值观和同伴压力影响行为。",
+      "tags": [
+        "层级控制、市场控制、团体控制与质量管理",
+        "判断辨析"
+      ],
+      "difficulty": 2,
+      "source": "原创补充练习｜管理学核心知识点"
+    },
+    {
+      "id": "extra-13-04-s",
+      "chapterId": "ch13",
+      "type": "single",
+      "stem": "全面质量管理强调？",
+      "options": [
+        {
+          "key": "A",
+          "text": "全员参与和持续改进"
+        },
+        {
+          "key": "B",
+          "text": "只由质检部门负责"
+        },
+        {
+          "key": "C",
+          "text": "只在产品完成后检查"
+        },
+        {
+          "key": "D",
+          "text": "只追求产量不看质量"
+        }
+      ],
+      "answer": "A",
+      "explanation": "全面质量管理要求全员、全过程参与，以顾客为中心持续改进。",
+      "tags": [
+        "层级控制、市场控制、团体控制与质量管理",
+        "新增强化题"
+      ],
+      "difficulty": 2,
+      "source": "原创补充练习｜管理学核心知识点"
+    },
+    {
+      "id": "extra-13-04-j",
+      "chapterId": "ch13",
+      "type": "judge",
+      "stem": "判断：层级控制、市场控制、团体控制与质量管理：只由质检部门负责。",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": "B",
+      "explanation": "该表述混淆了相关概念。正确理解是：全员参与和持续改进。全面质量管理要求全员、全过程参与，以顾客为中心持续改进。",
+      "tags": [
+        "层级控制、市场控制、团体控制与质量管理",
+        "判断辨析"
+      ],
+      "difficulty": 2,
+      "source": "原创补充练习｜管理学核心知识点"
+    },
+    {
+      "id": "extra-13-05-s",
+      "chapterId": "ch13",
+      "type": "single",
+      "stem": "PDCA中的C表示？",
+      "options": [
+        {
+          "key": "A",
+          "text": "检查"
+        },
+        {
+          "key": "B",
+          "text": "计划"
+        },
+        {
+          "key": "C",
+          "text": "执行"
+        },
+        {
+          "key": "D",
+          "text": "处理"
+        }
+      ],
+      "answer": "A",
+      "explanation": "C是Check，即检查实际结果与计划标准之间的差异。",
+      "tags": [
+        "层级控制、市场控制、团体控制与质量管理",
+        "新增强化题"
+      ],
+      "difficulty": 2,
+      "source": "原创补充练习｜管理学核心知识点"
+    },
+    {
+      "id": "extra-13-05-j",
+      "chapterId": "ch13",
+      "type": "judge",
+      "stem": "判断：层级控制、市场控制、团体控制与质量管理：检查。",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": "A",
+      "explanation": "C是Check，即检查实际结果与计划标准之间的差异。",
+      "tags": [
+        "层级控制、市场控制、团体控制与质量管理",
+        "判断辨析"
+      ],
+      "difficulty": 2,
+      "source": "原创补充练习｜管理学核心知识点"
+    },
+    {
+      "id": "extra-13-06-s",
+      "chapterId": "ch13",
+      "type": "single",
+      "stem": "质量管理中的顾客导向意味着？",
+      "options": [
+        {
+          "key": "A",
+          "text": "识别并满足顾客需求"
+        },
+        {
+          "key": "B",
+          "text": "只按管理者偏好生产"
+        },
+        {
+          "key": "C",
+          "text": "忽略顾客反馈"
+        },
+        {
+          "key": "D",
+          "text": "只关注内部流程"
+        }
+      ],
+      "answer": "A",
+      "explanation": "质量应围绕顾客需求和满意度展开。",
+      "tags": [
+        "层级控制、市场控制、团体控制与质量管理",
+        "新增强化题"
+      ],
+      "difficulty": 2,
+      "source": "原创补充练习｜管理学核心知识点"
+    },
+    {
+      "id": "extra-13-06-j",
+      "chapterId": "ch13",
+      "type": "judge",
+      "stem": "判断：层级控制、市场控制、团体控制与质量管理：只按管理者偏好生产。",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": "B",
+      "explanation": "该表述混淆了相关概念。正确理解是：识别并满足顾客需求。质量应围绕顾客需求和满意度展开。",
+      "tags": [
+        "层级控制、市场控制、团体控制与质量管理",
+        "判断辨析"
+      ],
+      "difficulty": 2,
+      "source": "原创补充练习｜管理学核心知识点"
+    },
+    {
+      "id": "extra-13-07-s",
+      "chapterId": "ch13",
+      "type": "single",
+      "stem": "标杆管理的主要做法是？",
+      "options": [
+        {
+          "key": "A",
+          "text": "比较优秀实践并借鉴改进"
+        },
+        {
+          "key": "B",
+          "text": "复制竞争者所有制度"
+        },
+        {
+          "key": "C",
+          "text": "只评价员工个人"
+        },
+        {
+          "key": "D",
+          "text": "取消内部标准"
+        }
+      ],
+      "answer": "A",
+      "explanation": "标杆管理通过识别先进实践、比较差距并推动改进提升绩效。",
+      "tags": [
+        "层级控制、市场控制、团体控制与质量管理",
+        "新增强化题"
+      ],
+      "difficulty": 2,
+      "source": "原创补充练习｜管理学核心知识点"
+    },
+    {
+      "id": "extra-13-07-j",
+      "chapterId": "ch13",
+      "type": "judge",
+      "stem": "判断：层级控制、市场控制、团体控制与质量管理：比较优秀实践并借鉴改进。",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": "A",
+      "explanation": "标杆管理通过识别先进实践、比较差距并推动改进提升绩效。",
+      "tags": [
+        "层级控制、市场控制、团体控制与质量管理",
+        "判断辨析"
+      ],
+      "difficulty": 2,
+      "source": "原创补充练习｜管理学核心知识点"
+    },
+    {
+      "id": "extra-13-08-s",
+      "chapterId": "ch13",
+      "type": "single",
+      "stem": "控制系统设计应避免？",
+      "options": [
+        {
+          "key": "A",
+          "text": "控制成本超过控制收益"
+        },
+        {
+          "key": "B",
+          "text": "标准明确"
+        },
+        {
+          "key": "C",
+          "text": "信息及时"
+        },
+        {
+          "key": "D",
+          "text": "责任清晰"
+        }
+      ],
+      "answer": "A",
+      "explanation": "控制本身也有成本，应权衡控制收益与投入。",
+      "tags": [
+        "层级控制、市场控制、团体控制与质量管理",
+        "新增强化题"
+      ],
+      "difficulty": 2,
+      "source": "原创补充练习｜管理学核心知识点"
+    },
+    {
+      "id": "extra-13-08-j",
+      "chapterId": "ch13",
+      "type": "judge",
+      "stem": "判断：层级控制、市场控制、团体控制与质量管理：标准明确。",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": "B",
+      "explanation": "该表述混淆了相关概念。正确理解是：控制成本超过控制收益。控制本身也有成本，应权衡控制收益与投入。",
+      "tags": [
+        "层级控制、市场控制、团体控制与质量管理",
+        "判断辨析"
+      ],
+      "difficulty": 2,
+      "source": "原创补充练习｜管理学核心知识点"
+    },
+    {
+      "id": "extra-14-01-s",
+      "chapterId": "ch14",
+      "type": "single",
+      "stem": "风险通常指？",
+      "options": [
+        {
+          "key": "A",
+          "text": "不确定性对目标产生影响的可能性"
+        },
+        {
+          "key": "B",
+          "text": "已经确定的收益"
+        },
+        {
+          "key": "C",
+          "text": "组织固定资产总额"
+        },
+        {
+          "key": "D",
+          "text": "员工日常工作量"
+        }
+      ],
+      "answer": "A",
+      "explanation": "风险与不确定性相关，可能带来损失，也可能包含机会。",
+      "tags": [
+        "风险识别、评估、控制及危机管理",
+        "新增强化题"
+      ],
+      "difficulty": 2,
+      "source": "原创补充练习｜管理学核心知识点"
+    },
+    {
+      "id": "extra-14-01-j",
+      "chapterId": "ch14",
+      "type": "judge",
+      "stem": "判断：风险识别、评估、控制及危机管理：不确定性对目标产生影响的可能性。",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": "A",
+      "explanation": "风险与不确定性相关，可能带来损失，也可能包含机会。",
+      "tags": [
+        "风险识别、评估、控制及危机管理",
+        "判断辨析"
+      ],
+      "difficulty": 2,
+      "source": "原创补充练习｜管理学核心知识点"
+    },
+    {
+      "id": "extra-14-02-s",
+      "chapterId": "ch14",
+      "type": "single",
+      "stem": "风险识别的主要任务是？",
+      "options": [
+        {
+          "key": "A",
+          "text": "发现可能影响目标的风险源和事件"
+        },
+        {
+          "key": "B",
+          "text": "直接确定最终利润"
+        },
+        {
+          "key": "C",
+          "text": "取消全部经营活动"
+        },
+        {
+          "key": "D",
+          "text": "只统计已经发生的损失"
+        }
+      ],
+      "answer": "A",
+      "explanation": "风险识别旨在系统发现风险来源、事件及潜在影响。",
+      "tags": [
+        "风险识别、评估、控制及危机管理",
+        "新增强化题"
+      ],
+      "difficulty": 2,
+      "source": "原创补充练习｜管理学核心知识点"
+    },
+    {
+      "id": "extra-14-02-j",
+      "chapterId": "ch14",
+      "type": "judge",
+      "stem": "判断：风险识别、评估、控制及危机管理：直接确定最终利润。",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": "B",
+      "explanation": "该表述混淆了相关概念。正确理解是：发现可能影响目标的风险源和事件。风险识别旨在系统发现风险来源、事件及潜在影响。",
+      "tags": [
+        "风险识别、评估、控制及危机管理",
+        "判断辨析"
+      ],
+      "difficulty": 2,
+      "source": "原创补充练习｜管理学核心知识点"
+    },
+    {
+      "id": "extra-14-03-s",
+      "chapterId": "ch14",
+      "type": "single",
+      "stem": "风险评估通常需要考虑？",
+      "options": [
+        {
+          "key": "A",
+          "text": "发生可能性和影响程度"
+        },
+        {
+          "key": "B",
+          "text": "员工人数和工龄"
+        },
+        {
+          "key": "C",
+          "text": "办公面积和设备数量"
+        },
+        {
+          "key": "D",
+          "text": "组织口号和标识"
+        }
+      ],
+      "answer": "A",
+      "explanation": "风险评估通常分析风险发生概率及其后果严重程度。",
+      "tags": [
+        "风险识别、评估、控制及危机管理",
+        "新增强化题"
+      ],
+      "difficulty": 2,
+      "source": "原创补充练习｜管理学核心知识点"
+    },
+    {
+      "id": "extra-14-03-j",
+      "chapterId": "ch14",
+      "type": "judge",
+      "stem": "判断：风险识别、评估、控制及危机管理：发生可能性和影响程度。",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": "A",
+      "explanation": "风险评估通常分析风险发生概率及其后果严重程度。",
+      "tags": [
+        "风险识别、评估、控制及危机管理",
+        "判断辨析"
+      ],
+      "difficulty": 2,
+      "source": "原创补充练习｜管理学核心知识点"
+    },
+    {
+      "id": "extra-14-04-s",
+      "chapterId": "ch14",
+      "type": "single",
+      "stem": "风险规避是指？",
+      "options": [
+        {
+          "key": "A",
+          "text": "停止或改变导致特定风险的活动"
+        },
+        {
+          "key": "B",
+          "text": "把风险转给保险公司"
+        },
+        {
+          "key": "C",
+          "text": "接受风险并不处理"
+        },
+        {
+          "key": "D",
+          "text": "降低风险发生概率但不改变活动"
+        }
+      ],
+      "answer": "A",
+      "explanation": "风险规避通过不开展或改变高风险活动来避免特定风险。",
+      "tags": [
+        "风险识别、评估、控制及危机管理",
+        "新增强化题"
+      ],
+      "difficulty": 2,
+      "source": "原创补充练习｜管理学核心知识点"
+    },
+    {
+      "id": "extra-14-04-j",
+      "chapterId": "ch14",
+      "type": "judge",
+      "stem": "判断：风险识别、评估、控制及危机管理：把风险转给保险公司。",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": "B",
+      "explanation": "该表述混淆了相关概念。正确理解是：停止或改变导致特定风险的活动。风险规避通过不开展或改变高风险活动来避免特定风险。",
+      "tags": [
+        "风险识别、评估、控制及危机管理",
+        "判断辨析"
+      ],
+      "difficulty": 2,
+      "source": "原创补充练习｜管理学核心知识点"
+    },
+    {
+      "id": "extra-14-05-s",
+      "chapterId": "ch14",
+      "type": "single",
+      "stem": "风险转移的常见方式是？",
+      "options": [
+        {
+          "key": "A",
+          "text": "购买保险或签订风险分担合同"
+        },
+        {
+          "key": "B",
+          "text": "增加内部检查"
+        },
+        {
+          "key": "C",
+          "text": "接受全部损失"
+        },
+        {
+          "key": "D",
+          "text": "停止所有业务"
+        }
+      ],
+      "answer": "A",
+      "explanation": "风险转移将部分财务后果或责任通过保险、合同等安排转移。",
+      "tags": [
+        "风险识别、评估、控制及危机管理",
+        "新增强化题"
+      ],
+      "difficulty": 2,
+      "source": "原创补充练习｜管理学核心知识点"
+    },
+    {
+      "id": "extra-14-05-j",
+      "chapterId": "ch14",
+      "type": "judge",
+      "stem": "判断：风险识别、评估、控制及危机管理：购买保险或签订风险分担合同。",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": "A",
+      "explanation": "风险转移将部分财务后果或责任通过保险、合同等安排转移。",
+      "tags": [
+        "风险识别、评估、控制及危机管理",
+        "判断辨析"
+      ],
+      "difficulty": 2,
+      "source": "原创补充练习｜管理学核心知识点"
+    },
+    {
+      "id": "extra-14-06-s",
+      "chapterId": "ch14",
+      "type": "single",
+      "stem": "危机管理的关键原则之一是？",
+      "options": [
+        {
+          "key": "A",
+          "text": "快速响应、信息透明并协调行动"
+        },
+        {
+          "key": "B",
+          "text": "隐瞒所有信息"
+        },
+        {
+          "key": "C",
+          "text": "等待危机自行消失"
+        },
+        {
+          "key": "D",
+          "text": "不同部门各自发布口径"
+        }
+      ],
+      "answer": "A",
+      "explanation": "危机中需要及时响应、统一协调并保持准确沟通。",
+      "tags": [
+        "风险识别、评估、控制及危机管理",
+        "新增强化题"
+      ],
+      "difficulty": 2,
+      "source": "原创补充练习｜管理学核心知识点"
+    },
+    {
+      "id": "extra-14-06-j",
+      "chapterId": "ch14",
+      "type": "judge",
+      "stem": "判断：风险识别、评估、控制及危机管理：隐瞒所有信息。",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": "B",
+      "explanation": "该表述混淆了相关概念。正确理解是：快速响应、信息透明并协调行动。危机中需要及时响应、统一协调并保持准确沟通。",
+      "tags": [
+        "风险识别、评估、控制及危机管理",
+        "判断辨析"
+      ],
+      "difficulty": 2,
+      "source": "原创补充练习｜管理学核心知识点"
+    },
+    {
+      "id": "extra-14-07-s",
+      "chapterId": "ch14",
+      "type": "single",
+      "stem": "应急预案的主要作用是？",
+      "options": [
+        {
+          "key": "A",
+          "text": "明确职责、流程和资源保障"
+        },
+        {
+          "key": "B",
+          "text": "保证危机绝不发生"
+        },
+        {
+          "key": "C",
+          "text": "替代日常经营计划"
+        },
+        {
+          "key": "D",
+          "text": "只用于事后追责"
+        }
+      ],
+      "answer": "A",
+      "explanation": "预案帮助组织在突发事件中快速组织人员、资源和行动。",
+      "tags": [
+        "风险识别、评估、控制及危机管理",
+        "新增强化题"
+      ],
+      "difficulty": 2,
+      "source": "原创补充练习｜管理学核心知识点"
+    },
+    {
+      "id": "extra-14-07-j",
+      "chapterId": "ch14",
+      "type": "judge",
+      "stem": "判断：风险识别、评估、控制及危机管理：明确职责、流程和资源保障。",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": "A",
+      "explanation": "预案帮助组织在突发事件中快速组织人员、资源和行动。",
+      "tags": [
+        "风险识别、评估、控制及危机管理",
+        "判断辨析"
+      ],
+      "difficulty": 2,
+      "source": "原创补充练习｜管理学核心知识点"
+    },
+    {
+      "id": "extra-14-08-s",
+      "chapterId": "ch14",
+      "type": "single",
+      "stem": "危机后的复盘重点应包括？",
+      "options": [
+        {
+          "key": "A",
+          "text": "原因分析、经验总结和改进措施"
+        },
+        {
+          "key": "B",
+          "text": "只寻找个人责任"
+        },
+        {
+          "key": "C",
+          "text": "立即恢复旧流程不作调整"
+        },
+        {
+          "key": "D",
+          "text": "删除所有记录"
+        }
+      ],
+      "answer": "A",
+      "explanation": "危机复盘应识别根因、评估响应效果并落实改进。",
+      "tags": [
+        "风险识别、评估、控制及危机管理",
+        "新增强化题"
+      ],
+      "difficulty": 2,
+      "source": "原创补充练习｜管理学核心知识点"
+    },
+    {
+      "id": "extra-14-08-j",
+      "chapterId": "ch14",
+      "type": "judge",
+      "stem": "判断：风险识别、评估、控制及危机管理：只寻找个人责任。",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": "B",
+      "explanation": "该表述混淆了相关概念。正确理解是：原因分析、经验总结和改进措施。危机复盘应识别根因、评估响应效果并落实改进。",
+      "tags": [
+        "风险识别、评估、控制及危机管理",
+        "判断辨析"
+      ],
+      "difficulty": 2,
+      "source": "原创补充练习｜管理学核心知识点"
+    },
+    {
+      "id": "extra-15-01-s",
+      "chapterId": "ch15",
+      "type": "single",
+      "stem": "管理创新主要是指？",
+      "options": [
+        {
+          "key": "A",
+          "text": "管理理念、制度、方法或流程的改进"
+        },
+        {
+          "key": "B",
+          "text": "只更换产品包装"
+        },
+        {
+          "key": "C",
+          "text": "单纯扩大办公面积"
+        },
+        {
+          "key": "D",
+          "text": "增加管理口号"
+        }
+      ],
+      "answer": "A",
+      "explanation": "管理创新通过新理念、新制度和新方法提升组织管理效能。",
+      "tags": [
+        "管理创新类型、动力、过程与管理",
+        "新增强化题"
+      ],
+      "difficulty": 2,
+      "source": "原创补充练习｜管理学核心知识点"
+    },
+    {
+      "id": "extra-15-01-j",
+      "chapterId": "ch15",
+      "type": "judge",
+      "stem": "判断：管理创新类型、动力、过程与管理：管理理念、制度、方法或流程的改进。",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": "A",
+      "explanation": "管理创新通过新理念、新制度和新方法提升组织管理效能。",
+      "tags": [
+        "管理创新类型、动力、过程与管理",
+        "判断辨析"
+      ],
+      "difficulty": 2,
+      "source": "原创补充练习｜管理学核心知识点"
+    },
+    {
+      "id": "extra-15-02-s",
+      "chapterId": "ch15",
+      "type": "single",
+      "stem": "管理创新的动力可能来自？",
+      "options": [
+        {
+          "key": "A",
+          "text": "技术进步、竞争压力和顾客需求变化"
+        },
+        {
+          "key": "B",
+          "text": "组织拒绝变化"
+        },
+        {
+          "key": "C",
+          "text": "信息完全封闭"
+        },
+        {
+          "key": "D",
+          "text": "环境长期不变"
+        }
+      ],
+      "answer": "A",
+      "explanation": "技术、市场、竞争和组织内部问题都可能推动管理创新。",
+      "tags": [
+        "管理创新类型、动力、过程与管理",
+        "新增强化题"
+      ],
+      "difficulty": 2,
+      "source": "原创补充练习｜管理学核心知识点"
+    },
+    {
+      "id": "extra-15-02-j",
+      "chapterId": "ch15",
+      "type": "judge",
+      "stem": "判断：管理创新类型、动力、过程与管理：组织拒绝变化。",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": "B",
+      "explanation": "该表述混淆了相关概念。正确理解是：技术进步、竞争压力和顾客需求变化。技术、市场、竞争和组织内部问题都可能推动管理创新。",
+      "tags": [
+        "管理创新类型、动力、过程与管理",
+        "判断辨析"
+      ],
+      "difficulty": 2,
+      "source": "原创补充练习｜管理学核心知识点"
+    },
+    {
+      "id": "extra-15-03-s",
+      "chapterId": "ch15",
+      "type": "single",
+      "stem": "渐进式创新通常表现为？",
+      "options": [
+        {
+          "key": "A",
+          "text": "在现有基础上持续小幅改进"
+        },
+        {
+          "key": "B",
+          "text": "彻底改变整个行业规则"
+        },
+        {
+          "key": "C",
+          "text": "完全取消原有业务"
+        },
+        {
+          "key": "D",
+          "text": "不产生任何变化"
+        }
+      ],
+      "answer": "A",
+      "explanation": "渐进式创新通常通过持续改良既有产品、流程或管理方式实现。",
+      "tags": [
+        "管理创新类型、动力、过程与管理",
+        "新增强化题"
+      ],
+      "difficulty": 2,
+      "source": "原创补充练习｜管理学核心知识点"
+    },
+    {
+      "id": "extra-15-03-j",
+      "chapterId": "ch15",
+      "type": "judge",
+      "stem": "判断：管理创新类型、动力、过程与管理：在现有基础上持续小幅改进。",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": "A",
+      "explanation": "渐进式创新通常通过持续改良既有产品、流程或管理方式实现。",
+      "tags": [
+        "管理创新类型、动力、过程与管理",
+        "判断辨析"
+      ],
+      "difficulty": 2,
+      "source": "原创补充练习｜管理学核心知识点"
+    },
+    {
+      "id": "extra-15-04-s",
+      "chapterId": "ch15",
+      "type": "single",
+      "stem": "突破式创新通常意味着？",
+      "options": [
+        {
+          "key": "A",
+          "text": "带来较大幅度的新变化"
+        },
+        {
+          "key": "B",
+          "text": "只调整细枝末节"
+        },
+        {
+          "key": "C",
+          "text": "重复原有流程"
+        },
+        {
+          "key": "D",
+          "text": "只增加日常检查"
+        }
+      ],
+      "answer": "A",
+      "explanation": "突破式创新可能改变技术路线、商业模式或组织管理逻辑。",
+      "tags": [
+        "管理创新类型、动力、过程与管理",
+        "新增强化题"
+      ],
+      "difficulty": 2,
+      "source": "原创补充练习｜管理学核心知识点"
+    },
+    {
+      "id": "extra-15-04-j",
+      "chapterId": "ch15",
+      "type": "judge",
+      "stem": "判断：管理创新类型、动力、过程与管理：只调整细枝末节。",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": "B",
+      "explanation": "该表述混淆了相关概念。正确理解是：带来较大幅度的新变化。突破式创新可能改变技术路线、商业模式或组织管理逻辑。",
+      "tags": [
+        "管理创新类型、动力、过程与管理",
+        "判断辨析"
+      ],
+      "difficulty": 2,
+      "source": "原创补充练习｜管理学核心知识点"
+    },
+    {
+      "id": "extra-15-05-s",
+      "chapterId": "ch15",
+      "type": "single",
+      "stem": "创新过程通常需要？",
+      "options": [
+        {
+          "key": "A",
+          "text": "创意产生、筛选、试验和推广"
+        },
+        {
+          "key": "B",
+          "text": "提出创意后立即全面铺开"
+        },
+        {
+          "key": "C",
+          "text": "只进行市场宣传"
+        },
+        {
+          "key": "D",
+          "text": "避免评估效果"
+        }
+      ],
+      "answer": "A",
+      "explanation": "创新通常经历创意形成、评价选择、试验实施和扩散推广。",
+      "tags": [
+        "管理创新类型、动力、过程与管理",
+        "新增强化题"
+      ],
+      "difficulty": 2,
+      "source": "原创补充练习｜管理学核心知识点"
+    },
+    {
+      "id": "extra-15-05-j",
+      "chapterId": "ch15",
+      "type": "judge",
+      "stem": "判断：管理创新类型、动力、过程与管理：创意产生、筛选、试验和推广。",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": "A",
+      "explanation": "创新通常经历创意形成、评价选择、试验实施和扩散推广。",
+      "tags": [
+        "管理创新类型、动力、过程与管理",
+        "判断辨析"
+      ],
+      "difficulty": 2,
+      "source": "原创补充练习｜管理学核心知识点"
+    },
+    {
+      "id": "extra-15-06-s",
+      "chapterId": "ch15",
+      "type": "single",
+      "stem": "创新管理中容忍合理失败的意义是？",
+      "options": [
+        {
+          "key": "A",
+          "text": "鼓励探索并从试验中学习"
+        },
+        {
+          "key": "B",
+          "text": "鼓励不负责任"
+        },
+        {
+          "key": "C",
+          "text": "取消风险控制"
+        },
+        {
+          "key": "D",
+          "text": "不再评价结果"
+        }
+      ],
+      "answer": "A",
+      "explanation": "合理试错为探索提供空间，但仍需复盘和控制风险。",
+      "tags": [
+        "管理创新类型、动力、过程与管理",
+        "新增强化题"
+      ],
+      "difficulty": 2,
+      "source": "原创补充练习｜管理学核心知识点"
+    },
+    {
+      "id": "extra-15-06-j",
+      "chapterId": "ch15",
+      "type": "judge",
+      "stem": "判断：管理创新类型、动力、过程与管理：鼓励不负责任。",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": "B",
+      "explanation": "该表述混淆了相关概念。正确理解是：鼓励探索并从试验中学习。合理试错为探索提供空间，但仍需复盘和控制风险。",
+      "tags": [
+        "管理创新类型、动力、过程与管理",
+        "判断辨析"
+      ],
+      "difficulty": 2,
+      "source": "原创补充练习｜管理学核心知识点"
+    },
+    {
+      "id": "extra-15-07-s",
+      "chapterId": "ch15",
+      "type": "single",
+      "stem": "开放式创新强调？",
+      "options": [
+        {
+          "key": "A",
+          "text": "利用组织内外部知识和资源"
+        },
+        {
+          "key": "B",
+          "text": "所有创新必须内部独立完成"
+        },
+        {
+          "key": "C",
+          "text": "拒绝外部合作"
+        },
+        {
+          "key": "D",
+          "text": "只保护既有流程"
+        }
+      ],
+      "answer": "A",
+      "explanation": "开放式创新通过合作、技术引进和知识共享拓展创新来源。",
+      "tags": [
+        "管理创新类型、动力、过程与管理",
+        "新增强化题"
+      ],
+      "difficulty": 2,
+      "source": "原创补充练习｜管理学核心知识点"
+    },
+    {
+      "id": "extra-15-07-j",
+      "chapterId": "ch15",
+      "type": "judge",
+      "stem": "判断：管理创新类型、动力、过程与管理：利用组织内外部知识和资源。",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": "A",
+      "explanation": "开放式创新通过合作、技术引进和知识共享拓展创新来源。",
+      "tags": [
+        "管理创新类型、动力、过程与管理",
+        "判断辨析"
+      ],
+      "difficulty": 2,
+      "source": "原创补充练习｜管理学核心知识点"
+    },
+    {
+      "id": "extra-15-08-s",
+      "chapterId": "ch15",
+      "type": "single",
+      "stem": "创新扩散关注？",
+      "options": [
+        {
+          "key": "A",
+          "text": "新理念或新做法在组织或社会中的传播采用"
+        },
+        {
+          "key": "B",
+          "text": "只关注创意数量"
+        },
+        {
+          "key": "C",
+          "text": "只关注专利申请"
+        },
+        {
+          "key": "D",
+          "text": "只关注研发费用"
+        }
+      ],
+      "answer": "A",
+      "explanation": "创新扩散研究创新如何传播，以及不同主体如何逐步采用。",
+      "tags": [
+        "管理创新类型、动力、过程与管理",
+        "新增强化题"
+      ],
+      "difficulty": 2,
+      "source": "原创补充练习｜管理学核心知识点"
+    },
+    {
+      "id": "extra-15-08-j",
+      "chapterId": "ch15",
+      "type": "judge",
+      "stem": "判断：管理创新类型、动力、过程与管理：只关注创意数量。",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": "B",
+      "explanation": "该表述混淆了相关概念。正确理解是：新理念或新做法在组织或社会中的传播采用。创新扩散研究创新如何传播，以及不同主体如何逐步采用。",
+      "tags": [
+        "管理创新类型、动力、过程与管理",
+        "判断辨析"
+      ],
+      "difficulty": 2,
+      "source": "原创补充练习｜管理学核心知识点"
+    },
+    {
+      "id": "extra-16-01-s",
+      "chapterId": "ch16",
+      "type": "single",
+      "stem": "组织变革的主要原因通常是？",
+      "options": [
+        {
+          "key": "A",
+          "text": "内外部环境变化和组织发展需要"
+        },
+        {
+          "key": "B",
+          "text": "组织必须定期改名"
+        },
+        {
+          "key": "C",
+          "text": "管理者个人偏好"
+        },
+        {
+          "key": "D",
+          "text": "员工数量固定"
+        }
+      ],
+      "answer": "A",
+      "explanation": "技术、市场、竞争、制度和组织内部问题都可能推动变革。",
+      "tags": [
+        "组织变革、结构创新与学习型组织",
+        "新增强化题"
+      ],
+      "difficulty": 2,
+      "source": "原创补充练习｜管理学核心知识点"
+    },
+    {
+      "id": "extra-16-01-j",
+      "chapterId": "ch16",
+      "type": "judge",
+      "stem": "判断：组织变革、结构创新与学习型组织：内外部环境变化和组织发展需要。",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": "A",
+      "explanation": "技术、市场、竞争、制度和组织内部问题都可能推动变革。",
+      "tags": [
+        "组织变革、结构创新与学习型组织",
+        "判断辨析"
+      ],
+      "difficulty": 2,
+      "source": "原创补充练习｜管理学核心知识点"
+    },
+    {
+      "id": "extra-16-02-s",
+      "chapterId": "ch16",
+      "type": "single",
+      "stem": "组织变革阻力可能来自？",
+      "options": [
+        {
+          "key": "A",
+          "text": "习惯、利益变化和对不确定性的担忧"
+        },
+        {
+          "key": "B",
+          "text": "目标明确"
+        },
+        {
+          "key": "C",
+          "text": "信息充分"
+        },
+        {
+          "key": "D",
+          "text": "员工参与"
+        }
+      ],
+      "answer": "A",
+      "explanation": "既有习惯、利益格局和不确定感是常见变革阻力。",
+      "tags": [
+        "组织变革、结构创新与学习型组织",
+        "新增强化题"
+      ],
+      "difficulty": 2,
+      "source": "原创补充练习｜管理学核心知识点"
+    },
+    {
+      "id": "extra-16-02-j",
+      "chapterId": "ch16",
+      "type": "judge",
+      "stem": "判断：组织变革、结构创新与学习型组织：目标明确。",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": "B",
+      "explanation": "该表述混淆了相关概念。正确理解是：习惯、利益变化和对不确定性的担忧。既有习惯、利益格局和不确定感是常见变革阻力。",
+      "tags": [
+        "组织变革、结构创新与学习型组织",
+        "判断辨析"
+      ],
+      "difficulty": 2,
+      "source": "原创补充练习｜管理学核心知识点"
+    },
+    {
+      "id": "extra-16-03-s",
+      "chapterId": "ch16",
+      "type": "single",
+      "stem": "降低变革阻力的有效方法之一是？",
+      "options": [
+        {
+          "key": "A",
+          "text": "沟通、参与和培训"
+        },
+        {
+          "key": "B",
+          "text": "突然取消所有制度"
+        },
+        {
+          "key": "C",
+          "text": "隐瞒变革原因"
+        },
+        {
+          "key": "D",
+          "text": "拒绝员工反馈"
+        }
+      ],
+      "answer": "A",
+      "explanation": "充分沟通、员工参与和能力培训有助于增强理解与支持。",
+      "tags": [
+        "组织变革、结构创新与学习型组织",
+        "新增强化题"
+      ],
+      "difficulty": 2,
+      "source": "原创补充练习｜管理学核心知识点"
+    },
+    {
+      "id": "extra-16-03-j",
+      "chapterId": "ch16",
+      "type": "judge",
+      "stem": "判断：组织变革、结构创新与学习型组织：沟通、参与和培训。",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": "A",
+      "explanation": "充分沟通、员工参与和能力培训有助于增强理解与支持。",
+      "tags": [
+        "组织变革、结构创新与学习型组织",
+        "判断辨析"
+      ],
+      "difficulty": 2,
+      "source": "原创补充练习｜管理学核心知识点"
+    },
+    {
+      "id": "extra-16-04-s",
+      "chapterId": "ch16",
+      "type": "single",
+      "stem": "学习型组织强调？",
+      "options": [
+        {
+          "key": "A",
+          "text": "持续学习、知识共享和适应变化"
+        },
+        {
+          "key": "B",
+          "text": "只依赖个人经验"
+        },
+        {
+          "key": "C",
+          "text": "禁止反思现有做法"
+        },
+        {
+          "key": "D",
+          "text": "知识只由高层掌握"
+        }
+      ],
+      "answer": "A",
+      "explanation": "学习型组织通过个人、团队和组织层面的持续学习提升适应能力。",
+      "tags": [
+        "组织变革、结构创新与学习型组织",
+        "新增强化题"
+      ],
+      "difficulty": 2,
+      "source": "原创补充练习｜管理学核心知识点"
+    },
+    {
+      "id": "extra-16-04-j",
+      "chapterId": "ch16",
+      "type": "judge",
+      "stem": "判断：组织变革、结构创新与学习型组织：只依赖个人经验。",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": "B",
+      "explanation": "该表述混淆了相关概念。正确理解是：持续学习、知识共享和适应变化。学习型组织通过个人、团队和组织层面的持续学习提升适应能力。",
+      "tags": [
+        "组织变革、结构创新与学习型组织",
+        "判断辨析"
+      ],
+      "difficulty": 2,
+      "source": "原创补充练习｜管理学核心知识点"
+    },
+    {
+      "id": "extra-16-05-s",
+      "chapterId": "ch16",
+      "type": "single",
+      "stem": "组织结构创新的目的之一是？",
+      "options": [
+        {
+          "key": "A",
+          "text": "提高协作效率和环境适应能力"
+        },
+        {
+          "key": "B",
+          "text": "增加不必要层级"
+        },
+        {
+          "key": "C",
+          "text": "阻止信息流动"
+        },
+        {
+          "key": "D",
+          "text": "固定所有岗位不变"
+        }
+      ],
+      "answer": "A",
+      "explanation": "结构创新旨在改善协调、决策和组织对环境变化的响应。",
+      "tags": [
+        "组织变革、结构创新与学习型组织",
+        "新增强化题"
+      ],
+      "difficulty": 2,
+      "source": "原创补充练习｜管理学核心知识点"
+    },
+    {
+      "id": "extra-16-05-j",
+      "chapterId": "ch16",
+      "type": "judge",
+      "stem": "判断：组织变革、结构创新与学习型组织：提高协作效率和环境适应能力。",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": "A",
+      "explanation": "结构创新旨在改善协调、决策和组织对环境变化的响应。",
+      "tags": [
+        "组织变革、结构创新与学习型组织",
+        "判断辨析"
+      ],
+      "difficulty": 2,
+      "source": "原创补充练习｜管理学核心知识点"
+    },
+    {
+      "id": "extra-16-06-s",
+      "chapterId": "ch16",
+      "type": "single",
+      "stem": "扁平化组织通常表现为？",
+      "options": [
+        {
+          "key": "A",
+          "text": "减少管理层次并扩大管理幅度"
+        },
+        {
+          "key": "B",
+          "text": "增加大量中间层级"
+        },
+        {
+          "key": "C",
+          "text": "取消所有管理职责"
+        },
+        {
+          "key": "D",
+          "text": "只按地区划分部门"
+        }
+      ],
+      "answer": "A",
+      "explanation": "扁平化通过减少层次缩短信息传递链条，但也提高管理者幅度。",
+      "tags": [
+        "组织变革、结构创新与学习型组织",
+        "新增强化题"
+      ],
+      "difficulty": 2,
+      "source": "原创补充练习｜管理学核心知识点"
+    },
+    {
+      "id": "extra-16-06-j",
+      "chapterId": "ch16",
+      "type": "judge",
+      "stem": "判断：组织变革、结构创新与学习型组织：增加大量中间层级。",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": "B",
+      "explanation": "该表述混淆了相关概念。正确理解是：减少管理层次并扩大管理幅度。扁平化通过减少层次缩短信息传递链条，但也提高管理者幅度。",
+      "tags": [
+        "组织变革、结构创新与学习型组织",
+        "判断辨析"
+      ],
+      "difficulty": 2,
+      "source": "原创补充练习｜管理学核心知识点"
+    },
+    {
+      "id": "extra-16-07-s",
+      "chapterId": "ch16",
+      "type": "single",
+      "stem": "网络型组织的特点之一是？",
+      "options": [
+        {
+          "key": "A",
+          "text": "通过合作网络整合外部资源"
+        },
+        {
+          "key": "B",
+          "text": "所有活动都必须内部完成"
+        },
+        {
+          "key": "C",
+          "text": "完全依靠行政层级"
+        },
+        {
+          "key": "D",
+          "text": "不与外部主体合作"
+        }
+      ],
+      "answer": "A",
+      "explanation": "网络型组织通过伙伴关系和外部协作整合资源与能力。",
+      "tags": [
+        "组织变革、结构创新与学习型组织",
+        "新增强化题"
+      ],
+      "difficulty": 2,
+      "source": "原创补充练习｜管理学核心知识点"
+    },
+    {
+      "id": "extra-16-07-j",
+      "chapterId": "ch16",
+      "type": "judge",
+      "stem": "判断：组织变革、结构创新与学习型组织：通过合作网络整合外部资源。",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": "A",
+      "explanation": "网络型组织通过伙伴关系和外部协作整合资源与能力。",
+      "tags": [
+        "组织变革、结构创新与学习型组织",
+        "判断辨析"
+      ],
+      "difficulty": 2,
+      "source": "原创补充练习｜管理学核心知识点"
+    },
+    {
+      "id": "extra-16-08-s",
+      "chapterId": "ch16",
+      "type": "single",
+      "stem": "组织变革成功的重要条件是？",
+      "options": [
+        {
+          "key": "A",
+          "text": "明确愿景、领导支持和持续推进"
+        },
+        {
+          "key": "B",
+          "text": "只发布一次通知"
+        },
+        {
+          "key": "C",
+          "text": "忽略组织文化"
+        },
+        {
+          "key": "D",
+          "text": "不评估变革效果"
+        }
+      ],
+      "answer": "A",
+      "explanation": "变革需要方向、领导承诺、员工参与和持续跟进。",
+      "tags": [
+        "组织变革、结构创新与学习型组织",
+        "新增强化题"
+      ],
+      "difficulty": 2,
+      "source": "原创补充练习｜管理学核心知识点"
+    },
+    {
+      "id": "extra-16-08-j",
+      "chapterId": "ch16",
+      "type": "judge",
+      "stem": "判断：组织变革、结构创新与学习型组织：只发布一次通知。",
+      "options": [
+        {
+          "key": "A",
+          "text": "正确"
+        },
+        {
+          "key": "B",
+          "text": "错误"
+        }
+      ],
+      "answer": "B",
+      "explanation": "该表述混淆了相关概念。正确理解是：明确愿景、领导支持和持续推进。变革需要方向、领导承诺、员工参与和持续跟进。",
+      "tags": [
+        "组织变革、结构创新与学习型组织",
+        "判断辨析"
+      ],
+      "difficulty": 2,
+      "source": "原创补充练习｜管理学核心知识点"
     }
   ]
 }

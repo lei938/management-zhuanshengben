@@ -26,6 +26,22 @@ jobs:
           node-version: 20
       - name: Extract project archive
         run: unzip -oq management-zhuanshengben-final.zip
+      - name: Use standalone question bank when populated
+        working-directory: management-zhuanshengben
+        run: |
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          source = Path("../question-bank.json")
+          bank = json.loads(source.read_text(encoding="utf-8"))
+          if isinstance(bank.get("chapters"), list) and isinstance(bank.get("questions"), list) and bank["questions"]:
+              target = Path("public/sample-questions.json")
+              target.parent.mkdir(parents=True, exist_ok=True)
+              target.write_text(json.dumps(bank, ensure_ascii=False, indent=2) + "\\n", encoding="utf-8")
+              print(f"Using standalone question bank: {len(bank['questions'])} questions")
+          else:
+              print("Standalone bank is empty; keep the project's bundled question bank.")
+          PY
       - name: Fix Dexie transaction typing
         working-directory: management-zhuanshengben
         run: |

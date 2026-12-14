@@ -136,7 +136,7 @@ const generated = window.COMPUTER_EXTRA_FACTS.flatMap((q,i) =>
       level:v===0?"基础":(v<4?"巩固":"辨析")
     };
   })
-).slice(0,756);
+).slice(0,754);
 if (!window.COMPUTER_DATA || window.COMPUTER_DATA.questions.length !== 46) {
   throw new Error("原始题库数量异常，已停止追加，避免覆盖或重复导入。");
 }

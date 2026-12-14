@@ -77,15 +77,6 @@ jobs:
           p.write_text(s, encoding="utf-8")
           print("Removed full-page reload after question bank import.")
           PY
-      - name: Inspect file import implementation
-        working-directory: management-zhuanshengben
-        run: |
-          echo '--- importExport.ts ---'
-          cat src/utils/importExport.ts
-          echo '--- question bank page ---'
-          sed -n '1,100p' src/pages/Pages.tsx
-          echo '--- router and base path references ---'
-          grep -R -n -E 'BrowserRouter|HashRouter|createBrowserRouter|basename|location\.|window\.location|FileReader|file\.text|URL\.createObjectURL' src || true
       - name: Use hash routing for GitHub Pages and mobile Safari
         working-directory: management-zhuanshengben
         run: |
@@ -102,24 +93,35 @@ jobs:
           if not changed:
               raise SystemExit('No BrowserRouter found; refusing to deploy an unverified patch')
           PY
-      - name: Diagnose bundled question bank initialization
+      - name: Automatically seed bundled question bank on first visit
         working-directory: management-zhuanshengben
         run: |
-          echo '--- source files ---'
-          find src -type f | sort
-          echo '--- startup and question bank loading ---'
-          grep -R -n -E 'ensureDefaults|sample-questions|bulkPut|bulkAdd|importBank|FileReader|location.reload|type="file"|onChange.*file' src || true
-          echo '--- package scripts ---'
-          cat package.json
-      - name: Inspect database schema and startup entry
-        working-directory: management-zhuanshengben
-        run: |
-          echo '--- src/db/index.ts ---'
-          cat src/db/index.ts
-          echo '--- src/main.tsx ---'
-          cat src/main.tsx
-          echo '--- importExport.ts ---'
-          cat src/utils/importExport.ts
+          python - <<'PY'
+          from pathlib import Path
+          p = Path("src/db/index.ts")
+          s = p.read_text(encoding="utf-8")
+          old = "export async function ensureDefaults(){ if(!(await db.settings.get(1))) await db.settings.put({id:1,examDate:'2027-03-21',dailyTarget:30,theme:'light'}); }"
+          new = """export async function ensureDefaults(){
+            if(!(await db.settings.get(1))) await db.settings.put({id:1,examDate:'2027-03-21',dailyTarget:30,theme:'light'});
+            if((await db.questions.count())===0){
+              const response=await fetch(import.meta.env.BASE_URL+'sample-questions.json',{cache:'no-store'});
+              if(!response.ok) throw new Error('题库文件加载失败：'+response.status);
+              const bank=await response.json() as {chapters?:Chapter[];questions?:Question[]};
+              if(Array.isArray(bank.questions)&&bank.questions.length){
+                await db.transaction('rw',[db.chapters,db.questions],async()=>{
+                  if((await db.questions.count())===0){
+                    if(Array.isArray(bank.chapters)&&bank.chapters.length) await db.chapters.bulkPut(bank.chapters);
+                    await db.questions.bulkPut(bank.questions);
+                  }
+                });
+              }
+            }
+          }"""
+          if old not in s:
+              raise SystemExit("Could not find ensureDefaults() exactly; refusing to patch")
+          p.write_text(s.replace(old,new,1),encoding="utf-8")
+          print("Added first-visit IndexedDB seed from bundled question bank.")
+          PY
       - name: Install dependencies and build
         working-directory: management-zhuanshengben
         run: |

@@ -26,6 +26,31 @@ jobs:
           node-version: 20
       - name: Extract project archive
         run: unzip -oq management-zhuanshengben-final.zip
+      - name: Exclude standalone computer pages from management PWA fallback
+        working-directory: management-zhuanshengben
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          candidates = list(Path('.').glob('vite.config.*'))
+          if not candidates:
+              raise SystemExit('vite.config.* not found; refusing to deploy without fixing PWA routing')
+          p = candidates[0]
+          s = p.read_text(encoding='utf-8')
+          needle = 'VitePWA({'
+          if needle not in s:
+              raise SystemExit('VitePWA({ not found in ' + str(p))
+          if 'navigateFallbackDenylist' in s:
+              raise SystemExit('navigateFallbackDenylist already exists; inspect config before patching')
+          replacement = """VitePWA({
+              workbox: {
+                navigateFallbackDenylist: [
+                  /^\\/management-zhuanshengben\\/computer-study\\.html$/,
+                  /^\\/management-zhuanshengben\\/computer\\//,
+                ],
+              },"""
+          p.write_text(s.replace(needle, replacement, 1), encoding='utf-8')
+          print('PWA navigation fallback now bypasses standalone computer pages.')
+          PY
       - name: Diagnose question bank startup wiring
         working-directory: management-zhuanshengben
         run: |

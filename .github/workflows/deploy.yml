@@ -73,7 +73,7 @@ jobs:
           s = p.read_text(encoding="utf-8")
           if "location.reload()" not in s:
               raise SystemExit("Expected location.reload() not found; refusing to patch")
-          s = s.replace("location.reload()", "", 1)
+          s = s.replace("location.reload()", "void 0", 1)
           p.write_text(s, encoding="utf-8")
           print("Removed full-page reload after question bank import.")
           PY

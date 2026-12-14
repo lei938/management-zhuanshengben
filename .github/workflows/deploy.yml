@@ -102,6 +102,15 @@ jobs:
           if not changed:
               raise SystemExit('No BrowserRouter found; refusing to deploy an unverified patch')
           PY
+      - name: Diagnose bundled question bank initialization
+        working-directory: management-zhuanshengben
+        run: |
+          echo '--- source files ---'
+          find src -type f | sort
+          echo '--- startup and question bank loading ---'
+          grep -R -n -E 'ensureDefaults|sample-questions|bulkPut|bulkAdd|importBank|FileReader|location.reload|type="file"|onChange.*file' src || true
+          echo '--- package scripts ---'
+          cat package.json
       - name: Install dependencies and build
         working-directory: management-zhuanshengben
         run: |

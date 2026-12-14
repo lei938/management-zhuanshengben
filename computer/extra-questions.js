@@ -110,3 +110,37 @@ window.COMPUTER_EXTRA_FACTS = [
 ["c11","区块链特征","区块链常用于增强记录的（ ）。","可追溯性和防篡改能力","图像分辨率","音频采样频率","CPU散热能力","链式哈希和共识机制可提高记录篡改难度并支持追溯。"],
 ["c11","边缘计算","将部分数据处理放在靠近数据产生端的位置执行，称为（ ）。","边缘计算","批量打印","磁盘清理","字符编码","边缘计算靠近终端或数据源处理数据，可降低时延和回传压力。"]
 ];
+const extraTemplates = [
+  q => q[2],
+  q => `关于“${q[1]}”，下列说法正确的是（ ）。`,
+  q => `复习“${q[1]}”时，以下哪项表述准确？`,
+  q => `若题目考查“${q[1]}”，应选择符合基本原理的一项（ ）。`,
+  q => `下列哪项能够正确概括“${q[1]}”这一考点？`,
+  q => `针对“${q[1]}”，以下哪项结论正确？`,
+  q => `关于“${q[1]}”的基础知识，应该选择哪一项？`
+];
+const generated = window.COMPUTER_EXTRA_FACTS.flatMap((q,i) =>
+  extraTemplates.map((make,v) => {
+    const base=[q[3],q[4],q[5],q[6]];
+    const shift=(i+v)%4;
+    const options=base.slice(shift).concat(base.slice(0,shift));
+    return {
+      id:"IT"+String(45+i*7+v).padStart(3,"0"),
+      chapterId:q[0],
+      type:"单选题",
+      stem:make(q),
+      options,
+      answer:options.indexOf(q[3]),
+      explanation:q[7],
+      tag:q[1],
+      level:v===0?"基础":(v<4?"巩固":"辨析")
+    };
+  })
+).slice(0,756);
+if (!window.COMPUTER_DATA || window.COMPUTER_DATA.questions.length !== 44) {
+  throw new Error("原始题库数量异常，已停止追加，避免覆盖或重复导入。");
+}
+window.COMPUTER_DATA.questions.push(...generated);
+if (window.COMPUTER_DATA.questions.length !== 800) {
+  throw new Error("题库数量校验失败：" + window.COMPUTER_DATA.questions.length);
+}

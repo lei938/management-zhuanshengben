@@ -125,7 +125,7 @@ const generated = window.COMPUTER_EXTRA_FACTS.flatMap((q,i) =>
     const shift=(i+v)%4;
     const options=base.slice(shift).concat(base.slice(0,shift));
     return {
-      id:"IT"+String(45+i*7+v).padStart(3,"0"),
+      id:"IT"+String(47+i*7+v).padStart(3,"0"),
       chapterId:q[0],
       type:"单选题",
       stem:make(q),
@@ -137,7 +137,7 @@ const generated = window.COMPUTER_EXTRA_FACTS.flatMap((q,i) =>
     };
   })
 ).slice(0,756);
-if (!window.COMPUTER_DATA || window.COMPUTER_DATA.questions.length !== 44) {
+if (!window.COMPUTER_DATA || window.COMPUTER_DATA.questions.length !== 46) {
   throw new Error("原始题库数量异常，已停止追加，避免覆盖或重复导入。");
 }
 window.COMPUTER_DATA.questions.push(...generated);

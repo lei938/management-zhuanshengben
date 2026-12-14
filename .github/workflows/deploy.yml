@@ -93,7 +93,7 @@ jobs:
           if not changed:
               raise SystemExit('No BrowserRouter found; refusing to deploy an unverified patch')
           PY
-      - name: Automatically seed bundled question bank on first visit
+      - name: Sync bundled question bank on every app start
         working-directory: management-zhuanshengben
         run: |
           python - <<'PY'
@@ -103,25 +103,20 @@ jobs:
           old = "export async function ensureDefaults(){ if(!(await db.settings.get(1))) await db.settings.put({id:1,examDate:'2027-03-21',dailyTarget:30,theme:'light'}); }"
           new = """export async function ensureDefaults(){
             if(!(await db.settings.get(1))) await db.settings.put({id:1,examDate:'2027-03-21',dailyTarget:30,theme:'light'});
-            if((await db.questions.count())===0){
-              const response=await fetch('./sample-questions.json',{cache:'no-store'});
-              if(!response.ok) throw new Error('题库文件加载失败：'+response.status);
-              const bank=await response.json() as {chapters?:Chapter[];questions?:Question[]};
-              const questions=bank.questions;
-              if(Array.isArray(questions)&&questions.length){
-                await db.transaction('rw',[db.chapters,db.questions],async()=>{
-                  if((await db.questions.count())===0){
-                    if(Array.isArray(bank.chapters)&&bank.chapters.length) await db.chapters.bulkPut(bank.chapters);
-                    await db.questions.bulkPut(questions);
-                  }
-                });
-              }
+            const response=await fetch('./sample-questions.json',{cache:'no-store'});
+            if(!response.ok) throw new Error('题库文件加载失败：'+response.status);
+            const bank=await response.json() as {chapters?:Chapter[];questions?:Question[]};
+            if(Array.isArray(bank.questions)&&bank.questions.length){
+              await db.transaction('rw',[db.chapters,db.questions],async()=>{
+                if(Array.isArray(bank.chapters)&&bank.chapters.length) await db.chapters.bulkPut(bank.chapters);
+                await db.questions.bulkPut(bank.questions);
+              });
             }
           }"""
           if old not in s:
               raise SystemExit("Could not find ensureDefaults() exactly; refusing to patch")
           p.write_text(s.replace(old,new,1),encoding="utf-8")
-          print("Added first-visit IndexedDB seed from bundled question bank.")
+          print("Question bank sync enabled: bulkPut updates/adds by ID and preserves study records.")
           PY
       - name: Install dependencies and build
         working-directory: management-zhuanshengben

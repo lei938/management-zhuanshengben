@@ -86,6 +86,22 @@ jobs:
           sed -n '1,100p' src/pages/Pages.tsx
           echo '--- router and base path references ---'
           grep -R -n -E 'BrowserRouter|HashRouter|createBrowserRouter|basename|location\.|window\.location|FileReader|file\.text|URL\.createObjectURL' src || true
+      - name: Use hash routing for GitHub Pages and mobile Safari
+        working-directory: management-zhuanshengben
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          files = list(Path('src').rglob('*.tsx')) + list(Path('src').rglob('*.ts'))
+          changed = []
+          for p in files:
+              s = p.read_text(encoding='utf-8')
+              if 'BrowserRouter' in s:
+                  p.write_text(s.replace('BrowserRouter', 'HashRouter'), encoding='utf-8')
+                  changed.append(str(p))
+          print('HashRouter replacements:', changed)
+          if not changed:
+              raise SystemExit('No BrowserRouter found; refusing to deploy an unverified patch')
+          PY
       - name: Install dependencies and build
         working-directory: management-zhuanshengben
         run: |

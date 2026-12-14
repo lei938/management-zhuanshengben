@@ -26,6 +26,19 @@ jobs:
           node-version: 20
       - name: Extract project archive
         run: unzip -oq management-zhuanshengben-final.zip
+      - name: Fix Dexie transaction typing
+        working-directory: management-zhuanshengben
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          p = Path("src/pages/Pages.tsx")
+          s = p.read_text()
+          old = "db.transaction('rw',db.chapters,db.questions,db.attempts,db.wrongQuestions,db.favorites,db.plans,async()=>"
+          new = "db.transaction('rw',[db.chapters,db.questions,db.attempts,db.wrongQuestions,db.favorites,db.plans],async()=>"
+          if old not in s:
+              raise SystemExit("Expected transaction call not found; refusing to patch")
+          p.write_text(s.replace(old, new, 1))
+          PY
       - name: Install dependencies and build
         working-directory: management-zhuanshengben
         run: |

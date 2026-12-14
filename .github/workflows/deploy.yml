@@ -6,6 +6,7 @@ on:
     paths:
       - 'management-zhuanshengben-final.zip'
       - '.github/workflows/deploy.yml'
+      - 'management-zhuanshengben/**'
   workflow_dispatch:
 
 permissions:
@@ -28,10 +29,9 @@ jobs:
         uses: actions/setup-node@v4
         with:
           node-version: 20
-          cache: ''
 
       - name: Extract project archive
-        run: unzip -q management-zhuanshengben-final.zip
+        run: unzip -oq management-zhuanshengben-final.zip
 
       - name: Install dependencies and build
         working-directory: management-zhuanshengben

@@ -26,21 +26,30 @@ jobs:
           node-version: 20
       - name: Extract project archive
         run: unzip -oq management-zhuanshengben-final.zip
-      - name: Use standalone question bank when populated
+      - name: Merge standalone JSON question bank
         working-directory: management-zhuanshengben
         run: |
           python - <<'PY'
           import json
           from pathlib import Path
           source = Path("../question-bank.json")
-          bank = json.loads(source.read_text(encoding="utf-8"))
-          if isinstance(bank.get("chapters"), list) and isinstance(bank.get("questions"), list) and bank["questions"]:
-              target = Path("public/sample-questions.json")
+          target = Path("public/sample-questions.json")
+          extra = json.loads(source.read_text(encoding="utf-8"))
+          if not isinstance(extra.get("chapters"), list) or not isinstance(extra.get("questions"), list):
+              raise SystemExit("question-bank.json must contain chapters[] and questions[]")
+          if extra["questions"]:
+              base = json.loads(target.read_text(encoding="utf-8")) if target.exists() else {"version": 1, "chapters": [], "questions": []}
+              chapters = {item["id"]: item for item in base.get("chapters", [])}
+              chapters.update({item["id"]: item for item in extra["chapters"]})
+              questions = {item["id"]: item for item in base.get("questions", [])}
+              questions.update({item["id"]: item for item in extra["questions"]})
+              merged = {"version": max(base.get("version", 1), extra.get("version", 1)),
+                        "chapters": list(chapters.values()), "questions": list(questions.values())}
               target.parent.mkdir(parents=True, exist_ok=True)
-              target.write_text(json.dumps(bank, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-              print(f"Using standalone question bank: {len(bank['questions'])} questions")
+              target.write_text(json.dumps(merged, ensure_ascii=False, indent=2) + "\\n", encoding="utf-8")
+              print(f"Merged standalone bank: {len(merged['questions'])} total questions")
           else:
-              print("Standalone bank is empty; keep the project's bundled question bank.")
+              print("Standalone bank is empty; keep the bundled question bank.")
           PY
       - name: Fix Dexie transaction typing
         working-directory: management-zhuanshengben

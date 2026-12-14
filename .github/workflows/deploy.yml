@@ -77,6 +77,15 @@ jobs:
           p.write_text(s, encoding="utf-8")
           print("Removed full-page reload after question bank import.")
           PY
+      - name: Inspect file import implementation
+        working-directory: management-zhuanshengben
+        run: |
+          echo '--- importExport.ts ---'
+          cat src/utils/importExport.ts
+          echo '--- question bank page ---'
+          sed -n '1,100p' src/pages/Pages.tsx
+          echo '--- router and base path references ---'
+          grep -R -n -E 'BrowserRouter|HashRouter|createBrowserRouter|basename|location\.|window\.location|FileReader|file\.text|URL\.createObjectURL' src || true
       - name: Install dependencies and build
         working-directory: management-zhuanshengben
         run: |

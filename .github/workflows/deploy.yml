@@ -133,6 +133,7 @@ jobs:
               raise SystemExit("Could not find ensureDefaults() exactly; refusing to patch")
           p.write_text(s.replace(old,new,1),encoding="utf-8")
           print("Question bank sync enabled: bulkPut updates/adds by ID and preserves study records.")
+          PY
 
       - name: Wait for question bank sync before rendering
         working-directory: management-zhuanshengben
@@ -147,7 +148,6 @@ jobs:
               raise SystemExit("Expected startup initialization call not found; refusing to patch")
           p.write_text(s.replace(old, new, 1), encoding="utf-8")
           print("App rendering now waits for question bank synchronization.")
-          PY
           PY
       - name: Install dependencies and build
         working-directory: management-zhuanshengben

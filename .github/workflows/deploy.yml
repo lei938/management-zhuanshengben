@@ -26,6 +26,17 @@ jobs:
           node-version: 20
       - name: Extract project archive
         run: unzip -oq management-zhuanshengben-final.zip
+      - name: Fix exam result calls
+        working-directory: management-zhuanshengben
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          p = Path("src/pages/Pages.tsx")
+          s = p.read_text()
+          s = s.replace("normalizeAnswer(a)===normalizeAnswer(q.answer));", "normalizeAnswer(a)===normalizeAnswer(q.answer),0);")
+          s = s.replace("recordResult(q,a,ok);", "recordResult(q,a,ok,0);")
+          p.write_text(s)
+          PY
       - name: Install dependencies and build
         working-directory: management-zhuanshengben
         run: |

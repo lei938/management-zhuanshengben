@@ -29,10 +29,12 @@ jobs:
       - name: Inspect import implementation
         working-directory: management-zhuanshengben
         run: |
-          echo '--- importExport.ts ---'
-          sed -n '1,260p' src/utils/importExport.ts
-          echo '--- file input references ---'
-          grep -R -n -E 'type=["'"']file|onChange=.*file|Import|import' src/components src/pages | head -160 || true
+          echo '--- file input matches ---'
+          grep -R -n 'type="file"' src || true
+          echo '--- importBank call sites ---'
+          grep -R -n 'importBank' src || true
+          echo '--- forms and submit buttons ---'
+          grep -R -n 'onSubmit\|type="submit"' src || true
       - name: Merge standalone JSON question bank
         working-directory: management-zhuanshengben
         run: |

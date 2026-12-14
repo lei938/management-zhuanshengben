@@ -37,7 +37,7 @@ jobs:
           if isinstance(bank.get("chapters"), list) and isinstance(bank.get("questions"), list) and bank["questions"]:
               target = Path("public/sample-questions.json")
               target.parent.mkdir(parents=True, exist_ok=True)
-              target.write_text(json.dumps(bank, ensure_ascii=False, indent=2) + "\\n", encoding="utf-8")
+              target.write_text(json.dumps(bank, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
               print(f"Using standalone question bank: {len(bank['questions'])} questions")
           else:
               print("Standalone bank is empty; keep the project's bundled question bank.")

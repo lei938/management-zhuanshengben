@@ -119,13 +119,12 @@ const extraTemplates = [
   q => `针对“${q[1]}”，以下哪项结论正确？`,
   q => `关于“${q[1]}”的基础知识，应该选择哪一项？`
 ];
-const generated = window.COMPUTER_EXTRA_FACTS.flatMap((q,i) =>
+const generatedAll = window.COMPUTER_EXTRA_FACTS.flatMap((q,i) =>
   extraTemplates.map((make,v) => {
     const base=[q[3],q[4],q[5],q[6]];
     const shift=(i+v)%4;
     const options=base.slice(shift).concat(base.slice(0,shift));
     return {
-      id:"IT"+String(47+i*7+v).padStart(3,"0"),
       chapterId:q[0],
       type:"单选题",
       stem:make(q),
@@ -136,7 +135,12 @@ const generated = window.COMPUTER_EXTRA_FACTS.flatMap((q,i) =>
       level:v===0?"基础":(v<4?"巩固":"辨析")
     };
   })
-).slice(0,754);
+);
+const chapterTargets={c1:69,c2:69,c3:69,c4:69,c5:69,c6:69,c7:68,c8:68,c9:68,c10:68,c11:68};
+const chapterUsed={c1:0,c2:0,c3:0,c4:0,c5:0,c6:0,c7:0,c8:0,c9:0,c10:0,c11:0};
+const generated=generatedAll
+  .filter(q=>chapterUsed[q.chapterId]++ < chapterTargets[q.chapterId])
+  .map((q,i)=>({...q,id:"IT"+String(47+i).padStart(3,"0")}));
 if (!window.COMPUTER_DATA || window.COMPUTER_DATA.questions.length !== 46) {
   throw new Error("原始题库数量异常，已停止追加，避免覆盖或重复导入。");
 }

@@ -26,6 +26,22 @@ jobs:
           node-version: 20
       - name: Extract project archive
         run: unzip -oq management-zhuanshengben-final.zip
+      - name: Diagnose question bank startup wiring
+        working-directory: management-zhuanshengben
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          for name in ['src/main.tsx','src/App.tsx','src/db/index.ts']:
+              p=Path(name)
+              if p.exists():
+                  print('\\n===== '+name+' =====')
+                  lines=p.read_text(encoding='utf-8').splitlines()
+                  for i,line in enumerate(lines,1):
+                      if any(k in line for k in ['ensureDefaults','createRoot','StrictMode','render(','db.open','sample-questions','serviceWorker','registerSW']):
+                          lo=max(1,i-3); hi=min(len(lines),i+4)
+                          print('--- lines',lo,'-',hi,'---')
+                          for n in range(lo,hi+1): print(f'{n}: {lines[n-1]}')
+          PY
       - name: Merge standalone JSON question bank
         working-directory: management-zhuanshengben
         run: |

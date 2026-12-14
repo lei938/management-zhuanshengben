@@ -172,7 +172,7 @@ jobs:
       - name: Package UP Computer app
         run: |
           mkdir -p management-zhuanshengben/dist/computer
-          cp computer/index.html computer/data.js management-zhuanshengben/dist/computer/
+          cp computer/index.html computer/data.js computer/extra-questions.js management-zhuanshengben/dist/computer/
       - name: Configure GitHub Pages
         uses: actions/configure-pages@v5
         with:

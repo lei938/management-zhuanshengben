@@ -104,14 +104,15 @@ jobs:
           new = """export async function ensureDefaults(){
             if(!(await db.settings.get(1))) await db.settings.put({id:1,examDate:'2027-03-21',dailyTarget:30,theme:'light'});
             if((await db.questions.count())===0){
-              const response=await fetch(import.meta.env.BASE_URL+'sample-questions.json',{cache:'no-store'});
+              const response=await fetch('./sample-questions.json',{cache:'no-store'});
               if(!response.ok) throw new Error('题库文件加载失败：'+response.status);
               const bank=await response.json() as {chapters?:Chapter[];questions?:Question[]};
-              if(Array.isArray(bank.questions)&&bank.questions.length){
+              const questions=bank.questions;
+              if(Array.isArray(questions)&&questions.length){
                 await db.transaction('rw',[db.chapters,db.questions],async()=>{
                   if((await db.questions.count())===0){
                     if(Array.isArray(bank.chapters)&&bank.chapters.length) await db.chapters.bulkPut(bank.chapters);
-                    await db.questions.bulkPut(bank.questions);
+                    await db.questions.bulkPut(questions);
                   }
                 });
               }

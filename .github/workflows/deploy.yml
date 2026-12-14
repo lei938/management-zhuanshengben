@@ -173,6 +173,7 @@ jobs:
         run: |
           mkdir -p management-zhuanshengben/dist/computer
           cp computer/index.html computer/data.js computer/extra-questions.js management-zhuanshengben/dist/computer/
+          cp computer-study.html management-zhuanshengben/dist/computer-study.html
       - name: Configure GitHub Pages
         uses: actions/configure-pages@v5
         with:

@@ -149,6 +149,21 @@ jobs:
           p.write_text(s.replace(old, new, 1), encoding="utf-8")
           print("App rendering now waits for question bank synchronization.")
           PY
+      - name: Wrap app render after async question bank sync
+        working-directory: management-zhuanshengben
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          p = Path("src/main.tsx")
+          lines = p.read_text(encoding="utf-8").splitlines()
+          idx = next((i for i,line in enumerate(lines) if line.strip() == "await ensureDefaults();"), None)
+          if idx is None or idx + 1 >= len(lines) or "ReactDOM.createRoot" not in lines[idx + 1]:
+              raise SystemExit("Expected startup await/render sequence not found")
+          lines[idx] = "void ensureDefaults().then(()=>{"
+          lines.insert(idx + 2, "}).catch(error=>{console.error(error);const root=document.getElementById('root');if(root)root.textContent='题库加载失败，请刷新重试';});")
+          p.write_text("\n".join(lines) + "\n", encoding="utf-8")
+          print("React render now runs after question bank sync without top-level await.")
+          PY
       - name: Install dependencies and build
         working-directory: management-zhuanshengben
         run: |

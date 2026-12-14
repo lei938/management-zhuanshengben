@@ -46,7 +46,7 @@ jobs:
               merged = {"version": max(base.get("version", 1), extra.get("version", 1)),
                         "chapters": list(chapters.values()), "questions": list(questions.values())}
               target.parent.mkdir(parents=True, exist_ok=True)
-              target.write_text(json.dumps(merged, ensure_ascii=False, indent=2) + "\\n", encoding="utf-8")
+              target.write_text(json.dumps(merged, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
               print(f"Merged standalone bank: {len(merged['questions'])} total questions")
           else:
               print("Standalone bank is empty; keep the bundled question bank.")

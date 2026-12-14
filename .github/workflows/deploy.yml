@@ -26,15 +26,6 @@ jobs:
           node-version: 20
       - name: Extract project archive
         run: unzip -oq management-zhuanshengben-final.zip
-      - name: Inspect import implementation
-        working-directory: management-zhuanshengben
-        run: |
-          echo '--- file input matches ---'
-          grep -R -n 'type="file"' src || true
-          echo '--- importBank call sites ---'
-          grep -R -n 'importBank' src || true
-          echo '--- forms and submit buttons ---'
-          grep -R -n 'onSubmit\|type="submit"' src || true
       - name: Merge standalone JSON question bank
         working-directory: management-zhuanshengben
         run: |
@@ -72,6 +63,19 @@ jobs:
           if old not in s:
               raise SystemExit("Expected transaction call not found; refusing to patch")
           p.write_text(s.replace(old, new, 1))
+          PY
+      - name: Fix mobile question bank import reload
+        working-directory: management-zhuanshengben
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          p = Path("src/pages/Pages.tsx")
+          s = p.read_text(encoding="utf-8")
+          if "location.reload()" not in s:
+              raise SystemExit("Expected location.reload() not found; refusing to patch")
+          s = s.replace("location.reload()", "", 1)
+          p.write_text(s, encoding="utf-8")
+          print("Removed full-page reload after question bank import.")
           PY
       - name: Install dependencies and build
         working-directory: management-zhuanshengben

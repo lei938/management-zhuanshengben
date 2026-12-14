@@ -111,6 +111,15 @@ jobs:
           grep -R -n -E 'ensureDefaults|sample-questions|bulkPut|bulkAdd|importBank|FileReader|location.reload|type="file"|onChange.*file' src || true
           echo '--- package scripts ---'
           cat package.json
+      - name: Inspect database schema and startup entry
+        working-directory: management-zhuanshengben
+        run: |
+          echo '--- src/db/index.ts ---'
+          cat src/db/index.ts
+          echo '--- src/main.tsx ---'
+          cat src/main.tsx
+          echo '--- importExport.ts ---'
+          cat src/utils/importExport.ts
       - name: Install dependencies and build
         working-directory: management-zhuanshengben
         run: |

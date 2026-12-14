@@ -109,7 +109,7 @@ jobs:
             if(Array.isArray(bank.questions)&&bank.questions.length){
               await db.transaction('rw',[db.chapters,db.questions],async()=>{
                 if(Array.isArray(bank.chapters)&&bank.chapters.length) await db.chapters.bulkPut(bank.chapters);
-                await db.questions.bulkPut(bank.questions);
+                await db.questions.bulkPut(bank.questions!);
               });
             }
           }"""

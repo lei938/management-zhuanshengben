@@ -207,6 +207,7 @@ jobs:
           test -s computer/english.html
           test -s sw.js
           cp computer/english.html english.html
+          cp computer/english.html computer/up-english.html
           # An old offline shell may have answered a first visit with the management app.
           # Retry only the explicit recovery link, once, without touching any storage.
           cat >> sw.js <<'JS'
@@ -217,9 +218,11 @@ jobs:
               const openTabs = await self.clients.matchAll({type:'window',includeUncontrolled:true});
               for (const tab of openTabs) {
                 const page = new URL(tab.url);
-                if (page.origin !== entry.origin || page.pathname !== entry.pathname ||
-                    page.search !== '?open=927' || page.hash) continue;
-                try { await tab.navigate(entry.href); } catch (_) {}
+                const alias = new URL('computer/up-english.html', self.registration.scope);
+                if (page.origin !== entry.origin || page.search !== '?open=927' || page.hash) continue;
+                if (page.pathname !== entry.pathname && page.pathname !== alias.pathname) continue;
+                // A navigation may wait for activation itself. Do not await it here.
+                tab.navigate(alias.href).catch(() => {});
               }
             })());
           });

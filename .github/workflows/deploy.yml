@@ -26,7 +26,7 @@ jobs:
           node-version: 20
       - name: Extract project archive
         run: unzip -oq management-zhuanshengben-final.zip
-      - name: Exclude standalone computer pages from management PWA fallback
+      - name: Keep standalone English and computer pages out of the management app
         working-directory: management-zhuanshengben
         run: |
           python - <<'PY'
@@ -43,13 +43,15 @@ jobs:
               raise SystemExit('navigateFallbackDenylist already exists; inspect config before patching')
           replacement = """VitePWA({
               workbox: {
+                skipWaiting: true,
                 navigateFallbackDenylist: [
+                  /^\\/management-zhuanshengben\\/english\\.html(?:[?]|$)/,
                   /^\\/management-zhuanshengben\\/computer-study\\.html$/,
                   /^\\/management-zhuanshengben\\/computer\\//,
                 ],
               },"""
           p.write_text(s.replace(needle, replacement, 1), encoding='utf-8')
-          print('PWA navigation fallback now bypasses standalone computer pages.')
+          print('PWA navigation fallback now bypasses English and computer pages.')
           PY
       - name: Diagnose question bank startup wiring
         working-directory: management-zhuanshengben
@@ -199,6 +201,29 @@ jobs:
           mkdir -p management-zhuanshengben/dist/computer
           cp computer/index.html computer/data.js computer/extra-questions.js management-zhuanshengben/dist/computer/
           cp computer-study.html management-zhuanshengben/dist/computer-study.html
+      - name: Publish a direct English entry and recover stale English navigations
+        working-directory: management-zhuanshengben/dist
+        run: |
+          test -s computer/english.html
+          test -s sw.js
+          cp computer/english.html english.html
+          # An old offline shell may have answered a first visit with the management app.
+          # Retry only the explicit recovery link, once, without touching any storage.
+          cat >> sw.js <<'JS'
+
+          ;self.addEventListener('activate', event => {
+            event.waitUntil((async () => {
+              const entry = new URL('english.html', self.registration.scope);
+              const openTabs = await self.clients.matchAll({type:'window',includeUncontrolled:true});
+              for (const tab of openTabs) {
+                const page = new URL(tab.url);
+                if (page.origin !== entry.origin || page.pathname !== entry.pathname ||
+                    page.search !== '?open=927' || page.hash) continue;
+                try { await tab.navigate(entry.href); } catch (_) {}
+              }
+            })());
+          });
+          JS
       - name: Configure GitHub Pages
         uses: actions/configure-pages@v5
         with:
